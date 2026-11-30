@@ -62,7 +62,7 @@
     .checklist { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 24px; margin-top: 16px; }
     .checklist ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
     .checklist li { color: var(--muted); font-size: 0.95rem; padding-left: 22px; position: relative; }
-    .checklist li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
+    .checklist li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent); font-weight: 800; }
     table { width: 100%; border-collapse: collapse; margin-top: 16px; background: var(--surface); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
     th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
     th { background: var(--slate); color: #fff; font-weight: 700; }
@@ -147,10 +147,10 @@
           },
           {
             "@type": "Question",
-            "name": "How much does a typical AC or furnace repair cost in the U.S.?",
+            "name": "How are HVAC repair and replacement estimates determined?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Common HVAC repairs such as capacitor replacements, thermostat fixes, or ignitor replacements typically range from $150 to $500, while refrigerant leak repairs or blower motor replacements often range from $450 to $1,200+."
+              "text": "Estimates depend on the diagnostic findings, equipment age and brand, required parts or refrigerant, ductwork or installation complexity, local permit rules, and scheduling timing. The responding provider shares quote details directly."
             }
           },
           {
@@ -195,7 +195,7 @@
     <h1>AC Blowing Warm Air or Furnace Out? Get Local HVAC Help Fast</h1>
     <p>Speak directly with available local heating and cooling providers across the U.S. for emergency AC repairs, furnace diagnostics, heat pump service, and replacement estimates.</p>
     <a class="cta-btn" href="tel:+18005550199">Tap to Call U.S. Dispatch: (800) 555-0199</a>
-    <span class="sub-cta">Direct phone connection for homeowners &bull; Upfront service quotes from responding providers</span>
+    <span class="sub-cta">Direct phone connection for homeowners &bull; Service estimates provided by responding local pros</span>
   </header>
 
   <div class="breadcrumb" aria-label="Breadcrumb">
@@ -219,8 +219,8 @@
         </div>
         <div class="card">
           <h3>Tune-Ups &amp; System Replacement</h3>
-          <p>Preventive spring and fall seasonal inspections, smart thermostat installation, ductwork airflow balancing, and replacement quotes for aging 10&ndash;15+ year old HVAC systems.</p>
-          <a class="card-link" href="https://www.usaservicesdispatcher.site/hvac/hvac-tune-up-vs-system-replacement-cost.html">Repair vs. replacement cost guide &rarr;</a>
+          <p>Preventive spring and fall seasonal inspections, smart thermostat installation, ductwork airflow balancing, and replacement quotes for aging HVAC systems.</p>
+          <a class="card-link" href="https://www.usaservicesdispatcher.site/hvac/hvac-tune-up-vs-system-replacement-cost.html">Repair vs. replacement guide &rarr;</a>
         </div>
       </div>
     </section>
@@ -233,8 +233,8 @@
           <li><strong>Warm Air on Cooling Mode:</strong> Often points to low refrigerant, a tripped outdoor breaker, or a failed compressor capacitor.</li>
           <li><strong>Ice on Indoor Coils or Copper Lines:</strong> Usually caused by restricted airflow from dirty filters or low refrigerant pressure.</li>
           <li><strong>Furnace Clicking Without Heat:</strong> Commonly linked to a dirty flame sensor, faulty hot surface ignitor, or gas valve issue.</li>
-          <li><strong>Frequent On-and-Off Short Cycling:</strong> Indicates thermostat miscalibration, overheating limits, or an oversized/clogged system.</li>
-          <li><strong>Musty or Burning Odors from Vents:</strong> Can signal mold in condensate pans, dusty heat strips, or overheated blower motor wiring.</li>
+          <li><strong>Frequent On-and-Off Short Cycling:</strong> Indicates thermostat miscalibration, overheating limits, or an airflow/system issue.</li>
+          <li><strong>Musty or Burning Odors from Vents:</strong> Can signal moisture in condensate pans, dusty heat strips, or overheated blower motor wiring.</li>
           <li><strong>Sudden Spike in Electric or Gas Bills:</strong> Suggests declining system efficiency, leaky ductwork, or a stuck auxiliary heat strip.</li>
         </ul>
       </div>
@@ -252,43 +252,43 @@
           <p>Share whether you have central air, a split heat pump, or a gas furnace, and note symptoms like clicking, ice buildup, or no power.</p>
         </div>
         <div class="card">
-          <h3>3. Scheduling Preference</h3>
-          <p>Let the coordinator know whether you need same-day urgent repair or a scheduled diagnostic appointment.</p>
+          <h3>3. Scheduling &amp; Estimate Details</h3>
+          <p>Confirm arrival timing, service call or diagnostic terms, and repair or replacement options directly with the responding provider.</p>
         </div>
       </div>
     </section>
 
     <section style="margin-top: 44px;">
-      <h2>Typical U.S. Residential HVAC Repair Cost Guide</h2>
-      <p class="section-intro">Final repair pricing depends on equipment brand, warranty coverage, part availability, and local labor rates, but homeowners typically see these national averages:</p>
+      <h2>What Shapes an HVAC Service Estimate?</h2>
+      <p class="section-intro">Because every home&rsquo;s equipment and local requirements differ, responding HVAC providers share estimates based on what diagnostics uncover:</p>
       <table>
         <thead>
           <tr>
-            <th>HVAC Service</th>
-            <th>Typical Cost Range</th>
-            <th>Common Symptoms</th>
+            <th>HVAC Service Area</th>
+            <th>Key Factors That Affect Scope</th>
+            <th>Helpful Details to Share When Calling</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong>AC Capacitor or Contactor Repair</strong></td>
-            <td>$150 &ndash; $400</td>
-            <td>Outdoor fan hums but won't start, or AC trips breaker</td>
+            <td><strong>Cooling &amp; AC Diagnostics</strong></td>
+            <td>Whether the issue is a capacitor/contactor, coil airflow restriction, drain blockage, or refrigerant leak</td>
+            <td>Whether air is warm or weak, if ice is visible on lines, and if the outdoor unit runs</td>
           </tr>
           <tr>
-            <td><strong>Furnace Ignitor or Flame Sensor Fix</strong></td>
-            <td>$180 &ndash; $450</td>
-            <td>Furnace clicks repeatedly without lighting or shuts off early</td>
+            <td><strong>Heating, Furnace &amp; Heat Pump</strong></td>
+            <td>System fuel/heat type, ignitor or sensor condition, blower/limit components, and safety checks</td>
+            <td>Whether you hear clicking or smell unusual odors, and what your thermostat displays</td>
           </tr>
           <tr>
-            <td><strong>Refrigerant Recharge &amp; Leak Check</strong></td>
-            <td>$250 &ndash; $750</td>
-            <td>Ice buildup on copper lines and warm air from vents</td>
+            <td><strong>Maintenance &amp; Upgrades</strong></td>
+            <td>Number of units, filter/coil condition, thermostat compatibility, and home layout</td>
+            <td>Approximate system age, whether you want a tune-up or replacement options, and room comfort issues</td>
           </tr>
           <tr>
-            <td><strong>Blower Motor Replacement</strong></td>
-            <td>$450 &ndash; $1,100</td>
-            <td>Weak or zero airflow through indoor supply vents</td>
+            <td><strong>Dispatch &amp; Timing</strong></td>
+            <td>Local labor rates, service call/diagnostic policies, and standard vs. urgent scheduling windows</td>
+            <td>Your ZIP code, indoor temperature/urgency, and preferred appointment window</td>
           </tr>
         </tbody>
       </table>
@@ -308,8 +308,8 @@
         <p>Yes. Participating local HVAC providers handle central air conditioners, gas and electric furnaces, heat pumps, thermostats, and airflow issues depending on active service availability in your area.</p>
       </div>
       <div class="faq-item">
-        <strong>How much does a typical AC or furnace repair cost in the U.S.?</strong>
-        <p>Common HVAC repairs such as capacitor replacements, thermostat fixes, or ignitor replacements typically range from $150 to $500, while refrigerant leak repairs or blower motor replacements often range from $450 to $1,200+.</p>
+        <strong>How are HVAC repair and replacement estimates determined?</strong>
+        <p>Estimates depend on the diagnostic findings, equipment age and brand, required parts or refrigerant, ductwork or installation complexity, local permit rules, and scheduling timing. The responding provider shares quote details directly.</p>
       </div>
       <div class="faq-item">
         <strong>Can I call for a seasonal tune-up or a system replacement quote?</strong>
