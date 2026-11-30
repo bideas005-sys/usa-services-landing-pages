@@ -43,9 +43,11 @@
     h2 { font-size: 1.55rem; margin-bottom: 14px; color: var(--text); }
     .section-intro { color: var(--muted); margin-bottom: 20px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; margin-top: 16px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 22px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
     .card h3 { color: var(--gold); margin-bottom: 8px; font-size: 1.15rem; }
-    .card p { color: var(--muted); font-size: 0.96rem; }
+    .card p { color: var(--muted); font-size: 0.96rem; margin-bottom: 14px; }
+    .guide-link { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 0.94rem; }
+    .guide-link:hover { text-decoration: underline; }
     table { width: 100%; border-collapse: collapse; margin-top: 16px; background: var(--surface); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
     th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
     th { background: #14171d; color: var(--gold); font-weight: 700; }
@@ -73,7 +75,7 @@
         "@id": "https://www.usaservicesdispatcher.site/electrical.html",
         "url": "https://www.usaservicesdispatcher.site/electrical.html",
         "name": "24/7 Local Electrician & Breaker Panel Repair | USA Home Services Dispatches",
-        "dateModified": "2026-11-28"
+        "dateModified": "2026-11-30"
       },
       {
         "@type": "Service",
@@ -149,6 +151,9 @@
     <a href="https://www.usaservicesdispatcher.site/plumbing.html">Plumbing</a>
     <a href="https://www.usaservicesdispatcher.site/hvac.html">HVAC</a>
     <a href="https://www.usaservicesdispatcher.site/electrical.html"><strong>Electrical</strong></a>
+    <a href="https://www.usaservicesdispatcher.site/tripping-circuit-breaker-repair.html">Breaker Guide</a>
+    <a href="https://www.usaservicesdispatcher.site/dead-outlet-gfci-not-resetting.html">Outlet &amp; GFCI Guide</a>
+    <a href="https://www.usaservicesdispatcher.site/flickering-lights-partial-power-loss.html">Flickering Lights Guide</a>
     <a href="https://www.usaservicesdispatcher.site/privacy.html">Privacy Policy</a>
     <a href="https://www.usaservicesdispatcher.site/terms.html">Terms</a>
   </nav>
@@ -163,20 +168,54 @@
 
   <main class="container">
     <section>
+      <h2>Electrical Troubleshooting &amp; Problem-Solving Guides</h2>
+      <p class="section-intro">Not sure whether an electrical issue is a quick reset or a sign of faulty wiring? Start with our targeted homeowner guides below, or call dispatch to speak with a local provider right away:</p>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>Circuit Breaker Keeps Tripping When Reset</h3>
+            <p>Learn how to tell an overloaded circuit apart from a short circuit or ground fault, what safe checks you can do first, and when to stop resetting a hot or snapping breaker.</p>
+          </div>
+          <a class="guide-link" href="https://www.usaservicesdispatcher.site/tripping-circuit-breaker-repair.html">Read Breaker Troubleshooting Guide &rarr;</a>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Dead Outlet or GFCI Won&rsquo;t Reset</h3>
+            <p>Find out why kitchen, bathroom, and garage outlets lose power or refuse to click back on, including tripped upstream GFCIs, loose backstabbed wires, and worn receptacles.</p>
+          </div>
+          <a class="guide-link" href="https://www.usaservicesdispatcher.site/dead-outlet-gfci-not-resetting.html">Read Outlet &amp; GFCI Guide &rarr;</a>
+        </div>
+        <div class="card">
+          <div>
+            <h3>Flickering Lights &amp; Half-House Power Loss</h3>
+            <p>Understand what dimming bulbs, buzzing fixtures, or losing power on one leg of your home can mean—from loose neutral connections to main panel or service drop issues.</p>
+          </div>
+          <a class="guide-link" href="https://www.usaservicesdispatcher.site/flickering-lights-partial-power-loss.html">Read Power Loss &amp; Flicker Guide &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top: 44px;">
       <h2>Common Residential Electrical Services</h2>
       <p class="section-intro">Ignoring flickering lights, warm wall plates, or overloaded circuits can damage appliances and increase fire risk. Call to connect with an electrician equipped for:</p>
       <div class="grid">
         <div class="card">
-          <h3>Circuit Breakers &amp; Main Panels</h3>
-          <p>Diagnostics for breakers that trip repeatedly, buzzing or warm service panels, fuse-to-breaker conversions, and 100A to 200A panel upgrades.</p>
+          <div>
+            <h3>Circuit Breakers &amp; Main Panels</h3>
+            <p>Diagnostics for breakers that trip repeatedly, buzzing or warm service panels, fuse-to-breaker conversions, and 100A to 200A panel upgrades.</p>
+          </div>
         </div>
         <div class="card">
-          <h3>Outlets, Switches &amp; GFCI Repairs</h3>
-          <p>Repairing dead wall receptacles, loose plugs, kitchen and bathroom GFCI outlets that refuse to reset, and faulty dimmer or three-way switches.</p>
+          <div>
+            <h3>Outlets, Switches &amp; GFCI Repairs</h3>
+            <p>Repairing dead wall receptacles, loose plugs, kitchen and bathroom GFCI outlets that refuse to reset, and faulty dimmer or three-way switches.</p>
+          </div>
         </div>
         <div class="card">
-          <h3>Lighting, Fans &amp; Dedicated Circuits</h3>
-          <p>Installation and troubleshooting for recessed lighting, outdoor security fixtures, ceiling fans, whole-home surge protection, and Level 2 EV charger circuits.</p>
+          <div>
+            <h3>Lighting, Fans &amp; Dedicated Circuits</h3>
+            <p>Installation and troubleshooting for recessed lighting, outdoor security fixtures, ceiling fans, whole-home surge protection, and Level 2 EV charger circuits.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -185,16 +224,22 @@
       <h2>How Call Dispatch Works</h2>
       <div class="grid">
         <div class="card">
-          <h3>1. Describe Your Electrical Issue</h3>
-          <p>Call our dispatch line and share your ZIP code along with the problem (such as partial power loss, a tripping breaker, or an outlet repair).</p>
+          <div>
+            <h3>1. Describe Your Electrical Issue</h3>
+            <p>Call our dispatch line and share your ZIP code along with the problem (such as partial power loss, a tripping breaker, or an outlet repair).</p>
+          </div>
         </div>
         <div class="card">
-          <h3>2. Match With a Local Provider</h3>
-          <p>Your call is routed to an available electrical service provider covering your area during active dispatch hours.</p>
+          <div>
+            <h3>2. Match With a Local Provider</h3>
+            <p>Your call is routed to an available electrical service provider covering your area during active dispatch hours.</p>
+          </div>
         </div>
         <div class="card">
-          <h3>3. Schedule Service &amp; Get a Quote</h3>
-          <p>Discuss arrival availability, diagnostic fees, and repair pricing directly with the responding electrician before work begins.</p>
+          <div>
+            <h3>3. Schedule Service &amp; Get a Quote</h3>
+            <p>Discuss arrival availability, diagnostic fees, and repair pricing directly with the responding electrician before work begins.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -275,6 +320,9 @@
         <a href="https://www.usaservicesdispatcher.site/plumbing.html">Plumbing</a>
         <a href="https://www.usaservicesdispatcher.site/hvac.html">HVAC</a>
         <a href="https://www.usaservicesdispatcher.site/electrical.html">Electrical</a>
+        <a href="https://www.usaservicesdispatcher.site/tripping-circuit-breaker-repair.html">Breaker Guide</a>
+        <a href="https://www.usaservicesdispatcher.site/dead-outlet-gfci-not-resetting.html">Outlet &amp; GFCI Guide</a>
+        <a href="https://www.usaservicesdispatcher.site/flickering-lights-partial-power-loss.html">Flickering Lights Guide</a>
         <a href="https://www.usaservicesdispatcher.site/privacy.html">Privacy Policy</a>
         <a href="https://www.usaservicesdispatcher.site/terms.html">Terms of Service</a>
       </div>
