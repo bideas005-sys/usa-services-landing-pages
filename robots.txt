@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.usaservicesdispatcher.site/sitemap.xml
+Sitemap: https://usaservicesdispatcher.site/sitemap.xml
