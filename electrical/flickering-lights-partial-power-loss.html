@@ -40,10 +40,10 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; padding-bottom: 72px; }
     .topbar { background: #090a0d; color: var(--muted); padding: 10px 20px; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; border-bottom: 1px solid var(--border); }
     .topbar a { color: var(--gold); text-decoration: none; font-weight: 700; }
+    .nav-bar { background: #14171d; padding: 10px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; font-size: 0.9rem; }
+    .nav-bar a { color: var(--text); text-decoration: none; }
+    .nav-bar a:hover { color: var(--gold); }
     .hero { padding: 48px 20px; text-align: center; background: radial-gradient(circle at top, #272c36, var(--bg)); border-bottom: 1px solid var(--border); }
-    .breadcrumb { font-size: 0.85rem; color: var(--muted); margin-bottom: 12px; }
-    .breadcrumb a { color: var(--gold); text-decoration: none; }
-    .breadcrumb a:hover { text-decoration: underline; }
     .hero-badge { display: inline-block; background: rgba(234, 179, 8, 0.14); color: var(--gold); border: 1px solid rgba(234, 179, 8, 0.35); padding: 4px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 14px; }
     .hero h1 { font-size: clamp(1.75rem, 3.8vw, 2.6rem); max-width: 820px; margin: 0 auto 14px; line-height: 1.22; }
     .hero p { max-width: 680px; margin: 0 auto 22px; color: var(--muted); font-size: 1.03rem; }
@@ -124,10 +124,16 @@
     <span>24/7 Dispatch Line: <a href="tel:+18338591449">(833) 859-1449</a></span>
   </div>
 
+  <nav class="nav-bar" aria-label="Primary Navigation">
+    <a href="https://usaservicesdispatcher.site/">Home</a>
+    <a href="../plumbing.html">Plumbing</a>
+    <a href="../hvac.html">HVAC</a>
+    <a href="../electrical.html"><strong>Electrical</strong></a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="../terms.html">Terms</a>
+  </nav>
+
   <header class="hero">
-    <div class="breadcrumb">
-      <a href="../electrical.html">&larr; Back to All Electrical Services</a>
-    </div>
     <span class="hero-badge">24/7 Outlet &amp; GFCI Troubleshooting &bull; United States</span>
     <h1>Dead Outlet or GFCI Won&rsquo;t Reset? Common Causes &amp; Fixes</h1>
     <p>When a wall plug stops working or a GFCI outlet refuses to click back into place, the issue may be right at the receptacle&mdash;or hidden at another outlet or breaker upstream.</p>
