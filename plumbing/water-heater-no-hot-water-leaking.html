@@ -237,5 +237,19 @@
   <div class="sticky-call">
     <a href="tel:+18449872008">Call 24/7 U.S. Water Heater Dispatch: (844) 987-2008</a>
   </div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (typeof gtag === 'function') {
+            gtag('event', 'phone_call_click', {
+              phone_number: link.getAttribute('href').replace('tel:', ''),
+              page_path: window.location.pathname
+            });
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
