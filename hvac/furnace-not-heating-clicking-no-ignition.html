@@ -41,12 +41,12 @@
     body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding-bottom: 72px; }
     .topbar { background: var(--slate); color: #fff; padding: 10px 20px; font-size: 0.9rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
     .topbar a { color: #fdba74; text-decoration: none; font-weight: 700; }
+    .nav-bar { background: #111827; padding: 10px 20px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; font-size: 0.9rem; }
+    .nav-bar a { color: #f3f4f6; text-decoration: none; }
+    .nav-bar a:hover { color: #fdba74; }
     .breadcrumb { max-width: 1000px; margin: 14px auto 0; padding: 0 20px; font-size: 0.85rem; color: var(--muted); }
     .breadcrumb a { color: var(--accent-dark); text-decoration: none; }
     .hero { background: linear-gradient(120deg, var(--slate), var(--accent)); color: #fff; padding: 48px 20px; text-align: center; }
-    .hero-back { display: inline-block; margin-bottom: 14px; font-size: 0.88rem; }
-    .hero-back a { color: #ffedd5; text-decoration: none; font-weight: 600; }
-    .hero-back a:hover { text-decoration: underline; }
     .hero h1 { font-size: clamp(1.75rem, 3.8vw, 2.6rem); max-width: 820px; margin: 0 auto 14px; line-height: 1.2; }
     .hero p { max-width: 700px; margin: 0 auto 22px; color: #fff7ed; font-size: 1.03rem; }
     .cta-btn { display: inline-block; background: #fff; color: var(--accent); font-weight: 800; font-size: 1.02rem; text-decoration: none; padding: 14px 28px; border-radius: 6px; transition: background 0.2s; }
@@ -128,10 +128,16 @@
     <span>24/7 Dispatch Line: <a href="tel:+18337262668">(833) 726-2668</a></span>
   </div>
 
+  <nav class="nav-bar" aria-label="Primary Navigation">
+    <a href="https://usaservicesdispatcher.site/">Home</a>
+    <a href="../plumbing.html">Plumbing</a>
+    <a href="../hvac.html" aria-current="page"><strong>HVAC</strong></a>
+    <a href="../electrical.html">Electrical</a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="../terms.html">Terms</a>
+  </nav>
+
   <header class="hero">
-    <div class="hero-back">
-      <a href="../hvac.html">&larr; Back to All HVAC Services</a>
-    </div>
     <h1>Furnace Not Heating, Clicking, or Blowing Cold Air?</h1>
     <p>Identify common gas furnace, heat pump, and electric heater problems safely, know what to check first, and connect 24/7 with local U.S. heating technicians.</p>
     <a class="cta-btn" href="tel:+18337262668">Call 24/7 U.S. Heating Dispatch: (833) 726-2668</a>
