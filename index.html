@@ -61,6 +61,9 @@
     .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; }
     .card h3 { font-size: 1.2rem; margin-bottom: 8px; color: var(--ink); }
     .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 18px; }
+    .guide-list { list-style: none; display: grid; gap: 8px; }
+    .guide-list a { color: var(--ink); font-weight: 600; font-size: 0.94rem; text-decoration: none; }
+    .guide-list a:hover { text-decoration: underline; }
     .btn { display: inline-block; text-decoration: none; background: var(--ink); color: #fff; padding: 11px 16px; border-radius: 6px; font-weight: 600; text-align: center; transition: background 0.2s; }
     .btn:hover { background: var(--accent-hover); }
     .step-badge { display: inline-block; background: var(--badge-bg); color: var(--ink); font-weight: 700; font-size: 0.8rem; padding: 3px 10px; border-radius: 4px; margin-bottom: 10px; width: fit-content; }
@@ -91,7 +94,8 @@
         "@type": "WebSite",
         "name": "USA Home Services Dispatches",
         "url": "https://usaservicesdispatcher.site/",
-        "inLanguage": "en-US"
+        "inLanguage": "en-US",
+        "dateModified": "2026-12-01"
       },
       {
         "@type": "FAQPage",
@@ -180,6 +184,35 @@
           </div>
           <a class="btn" href="./electrical.html">Explore Electrical Dispatch</a>
         </article>
+      </div>
+    </section>
+
+    <section style="margin-top: 48px;">
+      <h2>Common Home Repair Guides &amp; Troubleshooting</h2>
+      <p class="section-intro">Jump directly to focused troubleshooting guides by symptom before calling a local service provider:</p>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <h3>HVAC Guides</h3>
+            <p>Diagnose heating and airflow symptoms or compare repair costs against full system replacement.</p>
+          </div>
+          <ul class="guide-list">
+            <li><a href="./hvac/furnace-not-heating-clicking-no-ignition.html">&rarr; Furnace Not Heating, Clicking or Cold Air</a></li>
+            <li><a href="./hvac/hvac-tune-up-vs-system-replacement-cost.html">&rarr; HVAC Tune-Up vs. System Replacement</a></li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div>
+            <h3>Plumbing Guides</h3>
+            <p>Follow safe water shut-off steps, spot main sewer backups, and troubleshoot hot water issues.</p>
+          </div>
+          <ul class="guide-list">
+            <li><a href="./plumbing/burst-pipe-shut-off-repair.html">&rarr; Burst Pipe Shut-Off &amp; Leak Repair</a></li>
+            <li><a href="./plumbing/clogged-drain-sewer-backup-help.html">&rarr; Clogged Drain vs. Main Sewer Backup</a></li>
+            <li><a href="./plumbing/water-heater-no-hot-water-leaking.html">&rarr; No Hot Water or Leaking Water Heater</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
