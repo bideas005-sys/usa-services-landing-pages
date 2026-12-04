@@ -42,6 +42,7 @@
     .dropdown a{display:flex;flex-direction:column;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--navy);font-weight:750}
     .dropdown a span{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
     .dropdown a:hover{background:var(--paper);color:var(--blue)}
+    .dropdown-empty{padding:9px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
     .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s;flex-shrink:0}.nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
     .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 15%,#2e628b 0,transparent 28%),linear-gradient(120deg,#10243a 0%,#173b5c 65%,#1c5276 100%);color:white;padding:78px 0 68px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-300px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#bfe2fb;font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:#5bd39a;border-radius:50%;box-shadow:0 0 0 5px #5bd39a20}h1{font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-1.8px;margin:18px 0 20px}.hero p{font-size:18px;color:#d8e6f1;max-width:650px;margin:0 0 26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn-secondary{background:#ffffff12;border-color:#ffffff48;color:white}.hero-note{font-size:12px;color:#b9cddd;margin-top:16px}.hero-card{border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 24px 55px #071a2b55}.hero-visual-img{width:100%;height:220px;object-fit:cover;display:block}.hero-card-body{padding:22px}.hero-card-body strong{font-size:17px;color:var(--navy);display:block}.hero-card-body p{font-size:13.5px;color:var(--muted);margin:7px 0 0}
     .breadcrumb{font-size:12px;color:#a9bfd0;margin-bottom:12px}.breadcrumb a{color:#d4e5f2}.strip{border-bottom:1px solid var(--line);background:#fff}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:19px 0}.strip-item{display:flex;justify-content:center;align-items:center;gap:9px;color:#425469;font-size:13.5px;font-weight:750;text-align:center}.strip-item span{font-size:18px}
@@ -156,13 +157,13 @@
       <div class="nav-item">
         <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
         <div class="dropdown" aria-label="Plumbing sub-services">
-          <a href="./plumbing.html">Plumbing Services Overview<span>Browse plumbing help &amp; guides</span></a>
+          <div class="dropdown-empty">Sub-services coming soon</div>
         </div>
       </div>
       <div class="nav-item">
         <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
         <div class="dropdown" aria-label="HVAC sub-services">
-          <a href="./hvac.html">HVAC Services Overview<span>Browse heating &amp; cooling help</span></a>
+          <div class="dropdown-empty">Sub-services coming soon</div>
         </div>
       </div>
       <div class="nav-item">
@@ -282,11 +283,11 @@
 
     <section>
       <div class="wrap">
-        <div class="section-head"><div class="kicker">OTHER HOME SERVICES</div><h2>Need Plumbing or HVAC Help Instead?</h2><p>Browse our other residential service directories and troubleshooting guides.</p></div>
+        <div class="section-head"><div class="kicker">OTHER HOME SERVICES</div><h2>Explore Other Service Categories</h2><p>Browse our main residential service categories.</p></div>
         <div class="cards">
-          <article class="card"><div class="card-icon">🔧</div><h3>Plumbing Service Directory</h3><p>Find burst pipe shut-off steps, clogged drain vs. sewer backup signs, and water heater troubleshooting.</p><a class="btn btn-secondary" href="./plumbing.html">Visit Plumbing Directory →</a></article>
-          <article class="card"><div class="card-icon">❄️</div><h3>HVAC Service Directory</h3><p>Review warm AC and frozen coil checks, furnace no-ignition guides, and tune-up vs. replacement comparisons.</p><a class="btn btn-secondary" href="./hvac.html">Visit HVAC Directory →</a></article>
-          <article class="card"><div class="card-icon">⌂</div><h3>Home Services Directory</h3><p>Go back to the homepage to view all available residential service categories and guides.</p><a class="btn btn-secondary" href="./index.html">Visit Homepage →</a></article>
+          <article class="card"><div class="card-icon">🔧</div><h3>Plumbing Near Me</h3><p>Explore residential plumbing services and homeowner information.</p><a class="btn btn-secondary" href="./plumbing.html">Visit Plumbing Near Me →</a></article>
+          <article class="card"><div class="card-icon">❄️</div><h3>HVAC Near Me</h3><p>Explore residential heating and cooling services and homeowner information.</p><a class="btn btn-secondary" href="./hvac.html">Visit HVAC Near Me →</a></article>
+          <article class="card"><div class="card-icon">⌂</div><h3>Home Services Directory</h3><p>Return to the homepage to browse all available residential service categories.</p><a class="btn btn-secondary" href="./index.html">Visit Homepage →</a></article>
         </div>
       </div>
     </section>
