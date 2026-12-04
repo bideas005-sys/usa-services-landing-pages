@@ -11,17 +11,17 @@
   </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Residential Electrical Repairs | Outlets, Breakers, Switches &amp; Wiring</title>
-  <meta name="description" content="Connect 24/7 with an independent local electrician for residential electrical repairs including faulty outlets, tripping breakers, switches, lighting, and home wiring issues.">
+  <title>24/7 Electrician &amp; Home Electrical Services | Breakers, Panels &amp; Outlets</title>
+  <meta name="description" content="Connect 24/7 with an independent local electrician for tripping circuit breakers, panel upgrades, dead GFCI outlets, lighting, and wiring help across supported U.S. ZIP codes.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="geo.region" content="US">
-  <link rel="canonical" href="https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html">
-  <link rel="alternate" hreflang="en-us" href="https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html">
+  <link rel="canonical" href="https://usaservicesdispatcher.site/electrical.html">
+  <link rel="alternate" hreflang="en-us" href="https://usaservicesdispatcher.site/electrical.html">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Residential Electrical Repairs | Outlets, Breakers, Switches &amp; Wiring">
-  <meta property="og:description" content="Practical homeowner guide for everyday home electrical repairs—from dead outlets and worn switches to tripping breakers—plus 24/7 local electrician call connection.">
-  <meta property="og:url" content="https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html">
+  <meta property="og:title" content="24/7 Electrician &amp; Home Electrical Services | Breakers, Panels &amp; Outlets">
+  <meta property="og:description" content="Explore residential electrical services, sub-service guides, and 24/7 call connection with independent local electricians in supported U.S. ZIP codes.">
+  <meta property="og:url" content="https://usaservicesdispatcher.site/electrical.html">
   <meta property="og:site_name" content="USA Home Services Dispatches">
   <meta property="og:image" content="https://usaservicesdispatcher.site/images/Electrical-hero.webp">
   <meta name="theme-color" content="#10243a">
@@ -42,22 +42,22 @@
     .dropdown a{display:flex;flex-direction:column;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--navy);font-weight:750}
     .dropdown a span{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
     .dropdown a:hover{background:var(--paper);color:var(--blue)}
-    .dropdown-divider{height:1px;background:var(--line);margin:6px 10px}
-    .dropdown-label{padding:4px 12px;font-size:10.5px;font-weight:850;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}
+    .dropdown-empty{padding:9px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
     .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s;flex-shrink:0}.nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
-    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 15%,#2e628b 0,transparent 28%),linear-gradient(120deg,#10243a 0%,#173b5c 65%,#1c5276 100%);color:white;padding:74px 0 64px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-300px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#bfe2fb;font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:#5bd39a;border-radius:50%;box-shadow:0 0 0 5px #5bd39a20}h1{font-size:clamp(32px,4.4vw,50px);line-height:1.09;letter-spacing:-1.6px;margin:16px 0 18px}.hero p{font-size:17.5px;color:#d8e6f1;max-width:650px;margin:0 0 24px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn-secondary{background:#ffffff12;border-color:#ffffff48;color:white}.hero-note{font-size:12px;color:#b9cddd;margin-top:16px}.hero-card{border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 24px 55px #071a2b55}.hero-visual-img{width:100%;height:220px;object-fit:cover;display:block}.hero-card-body{padding:22px}.hero-card-body strong{font-size:17px;color:var(--navy);display:block}.hero-card-body p{font-size:13.5px;color:var(--muted);margin:7px 0 0}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 15%,#2e628b 0,transparent 28%),linear-gradient(120deg,#10243a 0%,#173b5c 65%,#1c5276 100%);color:white;padding:78px 0 68px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-300px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#bfe2fb;font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:#5bd39a;border-radius:50%;box-shadow:0 0 0 5px #5bd39a20}h1{font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-1.8px;margin:18px 0 20px}.hero p{font-size:18px;color:#d8e6f1;max-width:650px;margin:0 0 26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn-secondary{background:#ffffff12;border-color:#ffffff48;color:white}.hero-note{font-size:12px;color:#b9cddd;margin-top:16px}.hero-card{border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 24px 55px #071a2b55}.hero-visual-img{width:100%;height:220px;object-fit:cover;display:block}.hero-card-body{padding:22px}.hero-card-body strong{font-size:17px;color:var(--navy);display:block}.hero-card-body p{font-size:13.5px;color:var(--muted);margin:7px 0 0}
     .breadcrumb{font-size:12px;color:#a9bfd0;margin-bottom:12px}.breadcrumb a{color:#d4e5f2}.strip{border-bottom:1px solid var(--line);background:#fff}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:19px 0}.strip-item{display:flex;justify-content:center;align-items:center;gap:9px;color:#425469;font-size:13.5px;font-weight:750;text-align:center}.strip-item span{font-size:18px}
-    section{padding:70px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}h2{font-size:clamp(27px,3.2vw,38px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:10px 0 12px}.section-head p{color:var(--muted);margin:0;font-size:16px}.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 12px}.card ul{padding-left:18px;margin:0 0 16px;color:#45586b;font-size:13.5px}.card li{margin:6px 0}.card-link{color:var(--blue);font-size:13.5px;font-weight:800;margin-top:auto;display:inline-flex;gap:6px;align-items:center}.card-link:hover{text-decoration:underline}
-    .split-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.info-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}.info-box h3{font-size:19px;color:var(--navy);margin:0 0 12px}.info-box p{font-size:14.5px;color:var(--muted);margin:0 0 12px}.info-box ul{padding-left:18px;margin:0;color:#45586b;font-size:14px}.info-box li{margin:8px 0}
+    section{padding:72px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}h2{font-size:clamp(28px,3.3vw,39px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:10px 0 12px}.section-head p{color:var(--muted);margin:0;font-size:16px}.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 12px}.card ul{padding-left:18px;margin:0 0 16px;color:#45586b;font-size:13.5px}.card li{margin:6px 0}.card li a{color:var(--navy);font-weight:650}.card li a:hover{color:var(--blue);text-decoration:underline}.card-link{color:var(--blue);font-size:13.5px;font-weight:800;margin-top:auto;display:inline-flex;gap:6px;align-items:center}.card-link:hover{text-decoration:underline}
+    .mobile-sublinks{display:none;margin-top:20px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}.mobile-sublinks h3{font-size:14px;color:var(--navy);margin:0 0 10px}.mobile-sublinks-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mobile-sublinks-grid a{font-size:13px;font-weight:700;color:var(--blue);padding:6px 8px;background:#fff;border:1px solid var(--line);border-radius:10px}
     .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}.num{width:38px;height:38px;border-radius:12px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:850;margin-bottom:15px}.step h3{font-size:18px;color:var(--navy);margin:0 0 10px}.step p{font-size:14.5px;color:var(--muted);margin:0}
     .safety{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:19px 22px;color:#74501f;font-size:14px;margin-top:26px;line-height:1.6}.safety strong{color:#694315}
+    .guide-section{background:var(--paper)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.guide{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}.guide h3{font-size:18px;color:var(--navy);margin:0 0 10px}.guide p{font-size:14.5px;color:var(--muted);margin:0 0 10px}.guide p:last-child{margin-bottom:0}.guide a{color:var(--blue);font-weight:700;font-size:13.5px}
     .callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.callout{background:linear-gradient(145deg,#10243a,#1b496d);color:white;border-radius:22px;padding:28px}.callout h3{font-size:23px;margin:0 0 12px}.callout p{font-size:14px;color:#d4e1eb}.callout .disclosure{border-top:1px solid #ffffff2b;padding-top:14px;margin-top:18px;font-size:12px;color:#b9ccda}.tips{padding:10px 0}.tips h3{color:var(--navy);font-size:22px;margin:0 0 15px}.tips ul{padding:0;list-style:none;display:grid;gap:13px}.tips li{display:flex;gap:11px;font-size:14.5px;color:#45586b}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:#e7f5ed;color:var(--green);display:grid;place-items:center;font-weight:900}
     .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}
     footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     @media(max-width:940px){.links{gap:12px;font-size:13px}}
     @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:580px}.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){.wrap{width:calc(100% - 30px)}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:68px}.links{display:none}.brand{font-size:13px}.brand-logo{width:37px;height:37px;border-radius:11px}.nav-cta{font-size:12px;padding:10px}.hero{padding:55px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}.strip .wrap{grid-template-columns:1fr;gap:10px}.strip-item{justify-content:flex-start;text-align:left}section{padding:55px 0}.cards,.split-grid,.process-grid,.callout-grid{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+    @media(max-width:620px){.wrap{width:calc(100% - 30px)}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:68px}.links{display:none}.mobile-sublinks{display:block}.mobile-sublinks-grid{grid-template-columns:1fr}.brand{font-size:13px}.brand-logo{width:37px;height:37px;border-radius:11px}.nav-cta{font-size:12px;padding:10px}.hero{padding:55px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}.strip .wrap{grid-template-columns:1fr;gap:10px}.strip-item{justify-content:flex-start;text-align:left}section{padding:55px 0}.cards,.process-grid,.guide-grid,.callout-grid{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
   </style>
   <script type="application/ld+json">
   {
@@ -65,9 +65,9 @@
     "@graph": [
       {
         "@type": "WebPage",
-        "name": "Residential Electrical Repairs | Outlets, Breakers, Switches & Wiring",
-        "url": "https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html",
-        "description": "Connect 24/7 with an independent local electrician for residential electrical repairs including faulty outlets, tripping breakers, switches, lighting, and home wiring issues.",
+        "name": "24/7 Electrician & Home Electrical Services | Breakers, Panels & Outlets",
+        "url": "https://usaservicesdispatcher.site/electrical.html",
+        "description": "Connect 24/7 with an independent local electrician for tripping circuit breakers, panel upgrades, dead GFCI outlets, lighting, and wiring help across supported U.S. ZIP codes.",
         "isPartOf": {
           "@type": "WebSite",
           "name": "USA Home Services Dispatches",
@@ -88,12 +88,6 @@
             "position": 2,
             "name": "Electrician Near Me",
             "item": "https://usaservicesdispatcher.site/electrical.html"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "Residential Electrical Repairs",
-            "item": "https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html"
           }
         ]
       },
@@ -102,42 +96,50 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What types of home issues fall under residential electrical repairs?",
+            "name": "Does USA Home Services Dispatches perform electrical repairs directly?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Residential electrical repairs commonly include dead or loose outlets, GFCI outlets that will not reset, malfunctioning light switches or dimmers, repeatedly tripping circuit breakers, flickering lights, and localized indoor wiring faults."
+              "text": "No. USA Home Services Dispatches is an informational homeowner resource and 24/7 call-connection directory. Independent local electrical contractors are responsible for on-site diagnostics, upfront estimates, scheduling, and completed electrical work."
             }
           },
           {
             "@type": "Question",
-            "name": "When should I call an electrician instead of resetting a breaker or outlet again?",
+            "name": "Can I call 24/7 to connect with a local electrician for a breaker, outlet, or panel issue?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "If a breaker or GFCI trips right away after unplugging appliances, or if you notice warm cover plates, buzzing sounds, flickering across multiple fixtures, or discoloration around an outlet, stop resetting it and have an independent licensed electrician inspect the circuit."
+              "text": "Yes. Call (833) 859-1449 anytime to check local electrician availability in your U.S. ZIP code. Response times, diagnostic fees, and service availability depend on participating independent electricians in your area."
             }
           },
           {
             "@type": "Question",
-            "name": "Does USA Home Services Dispatches perform residential electrical repairs directly?",
+            "name": "What sub-services can homeowners look for under residential electrical help?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. USA Home Services Dispatches is an informational homeowner resource and 24/7 call-connection directory. Independent local electrical businesses handle on-site troubleshooting, estimates, scheduling, and all repair work."
+              "text": "Homeowners commonly seek help with residential electrical repairs, circuit breaker issues, outlets, switches, GFCI receptacles, and lighting or wiring concerns. Confirm specific offerings with the responding local electrician."
             }
           },
           {
             "@type": "Question",
-            "name": "How much do residential electrical repairs typically cost?",
+            "name": "How much does residential electrical service or troubleshooting usually cost?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Repair costs depend on how quickly the fault is isolated, whether outlets, switches, breakers, or wiring sections need replacement, local permit rules, labor rates, and time of service. Ask about diagnostic or trip fees and request a clear estimate before authorizing repairs."
+              "text": "Pricing depends on the underlying fault, panel or wiring condition, replacement breakers or parts, permit requirements, labor rates, and time of call. Ask about diagnostic fees and request a clear estimate before authorizing work."
             }
           },
           {
             "@type": "Question",
-            "name": "What should I do if I smell burning plastic or see sparks from an outlet or panel?",
+            "name": "Do you cover every city and ZIP code across the United States?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Do not touch the outlet, switch, or breaker panel. Move everyone to a safe distance and call 911 or your electric utility emergency line immediately."
+              "text": "No. Local coverage depends on participating independent electrical businesses and their active service areas. Confirm ZIP code availability directly with the responding provider."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I do if I smell burning plastic, see sparks, or spot a downed power line?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Do not touch switches, breakers, or wiring, and stay well clear of downed lines or standing water near electrical equipment. Move to a safe location and call 911 or your electric utility emergency line immediately."
             }
           }
         ]
@@ -147,45 +149,27 @@
   </script>
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>24/7 Residential Electrical Repairs &amp; Homeowner Guides</span><span>24/7 Dispatch Line: <a href="tel:+18338591449">(833) 859-1449</a></span></div></div>
+  <div class="topbar"><div class="wrap"><span>24/7 Residential Electrical Services &amp; Guides</span><span>24/7 Dispatch Line: <a href="tel:+18338591449">(833) 859-1449</a></span></div></div>
   <header><div class="wrap nav">
-    <a class="brand" href="../index.html" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="../images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
+    <a class="brand" href="./index.html" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
     <nav class="links" aria-label="Main navigation">
-      <a href="../index.html">Home</a>
+      <a href="./index.html">Home</a>
       <div class="nav-item">
-        <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
-        <div class="dropdown" aria-label="Plumbing services submenu">
-          <div class="dropdown-label">Plumbing Services</div>
-          <a href="../plumbing.html">All Plumbing Services<span>Overview &amp; emergency dispatch</span></a>
-          <div class="dropdown-divider"></div>
-          <div class="dropdown-label">Troubleshooting Guides</div>
-          <a href="../plumbing/burst-pipe-shut-off-water-main.html">Burst Pipe &amp; Shut-Off Guide<span>Stop leaks &amp; protect your home</span></a>
-          <a href="../plumbing/clogged-drain-vs-sewer-line-backup.html">Clogged Drain vs. Sewer Backup<span>Spot main-line warning signs</span></a>
-          <a href="../plumbing/water-heater-leaking-no-hot-water.html">Water Heater Leak &amp; No Hot Water<span>Tank &amp; heating troubleshooting</span></a>
+        <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Plumbing sub-services">
+          <div class="dropdown-empty">Sub-services coming soon</div>
         </div>
       </div>
       <div class="nav-item">
-        <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
-        <div class="dropdown" aria-label="HVAC services submenu">
-          <div class="dropdown-label">HVAC Services</div>
-          <a href="../hvac.html">All HVAC Services<span>Heating &amp; cooling overview</span></a>
-          <div class="dropdown-divider"></div>
-          <div class="dropdown-label">Troubleshooting Guides</div>
-          <a href="../hvac/ac-blowing-warm-air-frozen-coil.html">AC Blowing Warm Air / Frozen Coil<span>Cooling &amp; airflow checks</span></a>
-          <a href="../hvac/furnace-clicking-no-heat-troubleshooting.html">Furnace Clicking / No Heat<span>Ignition &amp; heating steps</span></a>
-          <a href="../hvac/hvac-tune-up-vs-system-replacement-cost.html">Tune-Up vs. System Replacement<span>Compare repair &amp; upgrade factors</span></a>
+        <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="HVAC sub-services">
+          <div class="dropdown-empty">Sub-services coming soon</div>
         </div>
       </div>
       <div class="nav-item">
-        <a class="nav-trigger active" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
-        <div class="dropdown" aria-label="Electrical services submenu">
-          <div class="dropdown-label">Electrical Sub-Services</div>
-          <a href="./residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
-          <div class="dropdown-divider"></div>
-          <div class="dropdown-label">Troubleshooting Guides</div>
-          <a href="./tripping-circuit-breaker-repair.html">Tripping Breaker Guide<span>Safe reset &amp; load basics</span></a>
-          <a href="./dead-outlet-gfci-not-resetting.html">Dead Outlet &amp; GFCI Guide<span>Reset checks &amp; warning signs</span></a>
-          <a href="./flickering-lights-partial-power-loss.html">Flickering Lights &amp; Power Loss<span>Spot localized vs. circuit faults</span></a>
+        <a class="nav-trigger active" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Electrical sub-services">
+          <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
         </div>
       </div>
     </nav>
@@ -196,136 +180,140 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../electrical.html">Electrician Near Me</a> / Residential Electrical Repairs</div>
-          <div class="eyebrow"><span class="dot"></span> 24/7 HOME ELECTRICAL REPAIR DISPATCH</div>
-          <h1>Residential Electrical Repairs for Outlets, Breakers, Switches &amp; Wiring</h1>
-          <p>Small electrical problems at home—like a wall outlet that suddenly stops working, a switch that crackles, or a breaker that trips under everyday use—deserve prompt, safe attention. Review what local electricians repair and call 24/7 to check availability in your U.S. ZIP code.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="tel:+18338591449">Call 24/7 Electrical Dispatch <span>→</span></a><a class="btn btn-secondary" href="#repair-scope">See Common Home Repairs</a></div>
-          <div class="hero-note">Independent local electricians · Availability varies by ZIP code · Confirm estimates upfront</div>
+          <div class="breadcrumb"><a href="./index.html">Home</a> / Electrician Near Me</div>
+          <div class="eyebrow"><span class="dot"></span> 24/7 RESIDENTIAL ELECTRICAL SERVICES &amp; GUIDES</div>
+          <h1>24/7 Electrician &amp; Home Electrical Help: Breakers, Outlets &amp; Panels</h1>
+          <p>Dealing with a tripping breaker, a dead GFCI outlet, flickering lights, or partial power loss? Browse our electrical services and guides below, or call 24/7 to check availability with an independent local electrician in your U.S. ZIP code.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="tel:+18338591449">Call 24/7 Electrician Dispatch <span>→</span></a><a class="btn btn-secondary" href="#electrical-options">Browse Electrical Services</a></div>
+          <div class="hero-note">Independent local electricians · Service availability varies by ZIP code · Confirm estimates directly</div>
         </div>
         <div class="hero-card">
-          <img class="hero-visual-img" src="../images/Electrical-hero.webp" alt="Licensed residential electrician inspecting home wiring and electrical components" width="600" height="360" loading="eager">
-          <div class="hero-card-body"><strong>Don&rsquo;t ignore recurring electrical symptoms</strong><p>Loose connections, worn receptacles, and overloaded circuits rarely fix themselves—a targeted inspection helps prevent heat buildup and surprise outages.</p></div>
+          <img class="hero-visual-img" src="images/Electrical-hero.webp" alt="Electrician inspecting a residential electrical breaker panel and circuit wiring" width="600" height="360" loading="eager">
+          <div class="hero-card-body"><strong>Check symptoms before you call</strong><p>Note which rooms, outlets, or breakers are affected, avoid forcing a breaker that keeps tripping, and confirm service fees before work starts.</p></div>
         </div>
       </div>
     </section>
 
-    <div class="strip"><div class="wrap"><div class="strip-item"><span>🔌</span> Dead outlets, GFCI &amp; worn switches</div><div class="strip-item"><span>⚡</span> Tripping breakers &amp; circuit faults</div><div class="strip-item"><span>💡</span> Flickering fixtures &amp; indoor wiring</div></div></div>
+    <div class="strip"><div class="wrap"><div class="strip-item"><span>⚡</span> Tripping breakers &amp; electrical panels</div><div class="strip-item"><span>🔌</span> Dead outlets, switches &amp; GFCI</div><div class="strip-item"><span>💡</span> Flickering lights &amp; partial power loss</div></div></div>
 
-    <section class="services" id="repair-scope">
+    <section class="services" id="electrical-options">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">WHAT RESIDENTIAL REPAIRS COVER</div><h2>Common Home Electrical Repairs Handled by Local Electricians</h2><p>Whether one room lost power or an older fixture started acting up, independent local electricians diagnose and repair everyday household faults.</p></div>
+        <div class="section-head"><div class="kicker">ELECTRICAL SERVICES &amp; GUIDES</div><h2>Residential Electrical Topics &amp; Sub-Services</h2><p>Select the area that matches your home&rsquo;s electrical need, or call anytime to check local electrician availability in your ZIP code.</p></div>
         <div class="cards">
           <article class="card">
-            <div class="card-icon">🔌</div>
-            <h3>Outlets, GFCI &amp; Wall Switches</h3>
-            <p>Loose plugs, dead receptacles, and unresponsive switches are among the most common indoor electrical repair calls.</p>
+            <div class="card-icon">⚡</div>
+            <h3>Residential Electrical Repairs</h3>
+            <p>Get help with everyday home electrical repairs, overloaded circuits, recurring breaker trips, and panel questions.</p>
             <ul>
-              <li>Dead standard or duplex wall outlets</li>
-              <li>GFCI outlets in kitchens, baths, garages &amp; patios</li>
-              <li>Faulty single-pole, three-way &amp; dimmer switches</li>
-              <li>Warm, discolored, or loose receptacle replacements</li>
+              <li><a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a></li>
+              <li>Repeatedly tripping circuit breakers</li>
+              <li>Dedicated circuits for heavy appliances</li>
+              <li>Warm or buzzing panel checks</li>
             </ul>
-            <a class="card-link" href="./dead-outlet-gfci-not-resetting.html">Read dead outlet &amp; GFCI guide →</a>
+            <a class="card-link" href="./electrical/tripping-circuit-breaker-repair.html">Tripping breaker troubleshooting guide →</a>
           </article>
           <article class="card">
-            <div class="card-icon">⚡</div>
-            <h3>Circuit Breakers &amp; Overloaded Lines</h3>
-            <p>When a circuit trips repeatedly or struggles to support modern household appliances, careful testing keeps your home safe.</p>
+            <div class="card-icon">🔌</div>
+            <h3>Outlets, Switches &amp; GFCI</h3>
+            <p>Find practical help when wall outlets lose power, a GFCI outlet will not reset, or switches and receptacles feel worn.</p>
             <ul>
-              <li>Repeatedly tripping standard, AFCI, or GFCI breakers</li>
-              <li>Worn or loose breaker connections inside the panel</li>
-              <li>Short-circuit and ground-fault tracing</li>
-              <li>Evaluating circuits for high-draw appliances</li>
+              <li><a href="./electrical/residential-electrical-repairs.html">Outlets, Switches &amp; GFCI Repairs</a></li>
+              <li>Dead wall outlets &amp; tripped GFCI resets</li>
+              <li>Loose, worn, or warm receptacles</li>
+              <li>Wall switch &amp; safety outlet checks</li>
             </ul>
-            <a class="card-link" href="./tripping-circuit-breaker-repair.html">Read tripping breaker guide →</a>
+            <a class="card-link" href="./electrical/dead-outlet-gfci-not-resetting.html">Dead outlet &amp; GFCI guide →</a>
           </article>
           <article class="card">
             <div class="card-icon">💡</div>
-            <h3>Lighting Fixtures &amp; Indoor Wiring</h3>
-            <p>Flickering lights or partial power loss in part of a room often point to a loose neutral, tired switch, or junction box issue.</p>
+            <h3>Lighting, Wiring &amp; Power Loss</h3>
+            <p>Understand fixture and dimmer issues, indoor wiring faults, voltage dips, and partial power loss across rooms or circuits.</p>
             <ul>
-              <li>Flickering, buzzing, or dimming ceiling fixtures</li>
-              <li>Recessed lighting &amp; ceiling fan wiring faults</li>
-              <li>Partial power loss across outlets on one circuit</li>
-              <li>Damaged or aging indoor branch-circuit wiring</li>
+              <li><a href="./electrical/residential-electrical-repairs.html">Lighting &amp; Wiring Troubleshooting</a></li>
+              <li>Flickering or dimming indoor lights</li>
+              <li>Partial power loss in rooms or circuits</li>
+              <li>Circuit &amp; connection diagnostics</li>
             </ul>
-            <a class="card-link" href="./flickering-lights-partial-power-loss.html">Read flickering lights &amp; power loss guide →</a>
+            <a class="card-link" href="./electrical/flickering-lights-partial-power-loss.html">Flickering lights &amp; power loss guide →</a>
           </article>
         </div>
-      </div>
-    </section>
 
-    <section>
-      <div class="wrap">
-        <div class="section-head"><div class="kicker">WARNING SIGNS &amp; SAFE FIRST STEPS</div><h2>When to Call an Electrician Right Away</h2><p>Knowing what to check safely—and when to stop—protects both your home and your appliances.</p></div>
-        <div class="split-grid">
-          <div class="info-box">
-            <h3>Signs a Circuit Needs Professional Repair</h3>
-            <p>Schedule an inspection rather than living around the problem if you notice any of these symptoms:</p>
-            <ul>
-              <li>A breaker or GFCI trips again shortly after being reset with devices unplugged.</li>
-              <li>Outlets or switches feel warm to the touch, buzz, or hold plugs loosely.</li>
-              <li>Lights flicker or dim noticeably when everyday appliances turn on.</li>
-              <li>One room or wall section has lost power even though no breaker appears tripped.</li>
-              <li>Older two-prong outlets or aging wiring lack modern grounding protection.</li>
-            </ul>
-          </div>
-          <div class="info-box">
-            <h3>Safe Checks Before You Pick Up the Phone</h3>
-            <p>A couple of quick, hands-off observations can help the responding electrician prepare:</p>
-            <ul>
-              <li>Unplug space heaters, microwaves, or hair dryers from the affected circuit.</li>
-              <li>Check whether a nearby GFCI reset button in a bathroom, kitchen, or garage tripped.</li>
-              <li>Look at your main breaker panel to see if a handle sits in the middle tripped position.</li>
-              <li>Note which specific rooms, outlets, or lights stopped working and when it started.</li>
-              <li>Avoid opening cover plates, junction boxes, or panel doors yourself.</li>
-            </ul>
+        <div class="mobile-sublinks" aria-label="Electrical sub-services and guides">
+          <h3>Electrical Sub-Services &amp; Guides</h3>
+          <div class="mobile-sublinks-grid">
+            <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
+            <a href="./electrical/tripping-circuit-breaker-repair.html">Tripping Breaker Guide</a>
+            <a href="./electrical/dead-outlet-gfci-not-resetting.html">Dead Outlet &amp; GFCI Guide</a>
+            <a href="./electrical/flickering-lights-partial-power-loss.html">Flickering Lights &amp; Power Loss</a>
           </div>
         </div>
-        <div class="safety"><strong>Important Electrical Safety Warning:</strong> Never pry open electrical panels, outlets, or switch boxes for DIY repairs, and do not force a breaker that refuses to stay on. If you smell burning plastic or wiring, see sparks, smoke, or scorch marks, or spot water near electrical equipment, move to a safe distance and call 911 or your electric utility emergency line immediately.</div>
       </div>
     </section>
 
-    <section class="services" id="how-it-works">
+    <section id="how-it-works">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">HOW IT WORKS</div><h2>Three Steps to Connect With a Local Electrician</h2><p>We provide homeowner electrical guides and 24/7 call connection; independent local electricians diagnose, quote, and complete repairs.</p></div>
+        <div class="section-head"><div class="kicker">HOW IT WORKS</div><h2>Three Steps to Connect With a Local Electrician</h2><p>We share homeowner troubleshooting guides and 24/7 call connection; independent local electricians inspect, quote, and complete electrical work.</p></div>
         <div class="process-grid">
-          <article class="step"><div class="num">1</div><h3>Note the Affected Room or Circuit</h3><p>Write down which outlets, switches, lights, or breakers are acting up and unplug heavy appliances on that circuit if safe to do so.</p></article>
-          <article class="step"><div class="num">2</div><h3>Call &amp; Check ZIP Code Coverage</h3><p>Call our 24/7 dispatch line at <a href="tel:+18338591449">(833) 859-1449</a>, share your U.S. ZIP code and symptoms, and check availability with a local electrician.</p></article>
-          <article class="step"><div class="num">3</div><h3>Review Fees &amp; Estimate Upfront</h3><p>Confirm diagnostic or trip charges, flat-rate vs. hourly labor, replacement part costs, and workmanship warranty before approving work.</p></article>
+          <article class="step"><div class="num">1</div><h3>Spot the Issue &amp; Ease Load</h3><p>Note whether the issue involves a breaker, panel, outlet/GFCI, or lighting and wiring. Unplug heavy appliances on affected circuits when safe to do so.</p></article>
+          <article class="step"><div class="num">2</div><h3>Call &amp; Check ZIP Availability</h3><p>Call <a href="tel:+18338591449">(833) 859-1449</a> anytime, share your ZIP code and symptoms, and check availability with a participating local electrician.</p></article>
+          <article class="step"><div class="num">3</div><h3>Confirm Fees &amp; Estimate First</h3><p>Ask about diagnostic or service-call fees, labor and part pricing, permit needs, and warranty terms before approving any repair or upgrade.</p></article>
+        </div>
+        <div class="safety"><strong>Important Electrical Safety Warning:</strong> Do not open breaker panels or electrical boxes for DIY repairs, and avoid repeatedly resetting a breaker that trips right away. If you notice burning odors, smoke, sparks, scorch marks, water near wiring, or a downed power line, move to a safe area and call 911 or your utility emergency line immediately.</div>
+      </div>
+    </section>
+
+    <section class="guide-section">
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">PRACTICAL HOMEOWNER GUIDANCE</div><h2>Helpful Checks Before You Schedule</h2><p>Sharing clear details with the responding electrician helps narrow down the cause and get a realistic estimate.</p></div>
+        <div class="guide-grid">
+          <article class="guide"><h3>⚡ Circuit Breaker &amp; Panel Observations</h3><p>Watch which circuit trips, unplug space heaters, microwaves, or hair dryers on that line, and never force a breaker that trips immediately.</p><a href="./electrical/tripping-circuit-breaker-repair.html">Read tripping breaker guide →</a></article>
+          <article class="guide"><h3>🔌 Dead Outlets &amp; GFCI Reset Checks</h3><p>Check nearby GFCI outlets in kitchens, baths, garages, or outdoors that may feed other outlets, unplug loads first, and do not force a stuck reset button.</p><a href="./electrical/dead-outlet-gfci-not-resetting.html">Read dead outlet &amp; GFCI guide →</a></article>
+          <article class="guide"><h3>💡 Flickering Lights &amp; Partial Outages</h3><p>Check if dimming or flickering happens on one fixture or across several rooms and appliances, and see if nearby homes or utility lines are affected.</p><a href="./electrical/flickering-lights-partial-power-loss.html">Read flickering lights &amp; power loss guide →</a></article>
+          <article class="guide"><h3>📋 Questions to Ask Before Work Starts</h3><p>Confirm the electrician&rsquo;s business name and license status, ask if a diagnostic fee applies toward repair, and verify estimate and warranty details upfront.</p></article>
         </div>
       </div>
     </section>
 
     <section>
       <div class="wrap callout-grid">
-        <div class="tips"><div class="kicker">BEFORE YOU AUTHORIZE REPAIRS</div><h3>Helpful Checklist for Homeowners</h3><ul><li><span class="check">✓</span><span>Verify the responding electrical contractor&rsquo;s business name and ZIP code service area.</span></li><li><span class="check">✓</span><span>Ask about state or local electrical licensing, insurance, and any required permits.</span></li><li><span class="check">✓</span><span>Confirm whether a diagnostic fee applies toward the repair and request clear estimate terms.</span></li><li><span class="check">✓</span><span>Keep your itemized invoice and written warranty details for parts and labor.</span></li></ul></div>
+        <div class="tips"><div class="kicker">BEFORE YOU AUTHORIZE WORK</div><h3>Practical Checklist for Homeowners</h3><ul><li><span class="check">✓</span><span>Confirm the responding electrical business name and active coverage in your ZIP code.</span></li><li><span class="check">✓</span><span>Ask about state or local electrical licensing, required permits, and insurance coverage.</span></li><li><span class="check">✓</span><span>Clarify trip or diagnostic fees and get clear pricing terms before work starts.</span></li><li><span class="check">✓</span><span>Save your work order, itemized receipt, and any parts or labor warranty paperwork.</span></li></ul></div>
         <aside class="callout"><h3>Independent Provider Disclosure</h3><p>USA Home Services Dispatches is an informational homeowner resource and 24/7 call-connection directory. We do not directly perform electrical repairs, employ the independent electricians who receive calls, or guarantee provider availability, qualifications, or pricing.</p><p>The responding independent local electrical business is solely responsible for confirming service details, providing estimates, scheduling, and completing approved work.</p><div class="disclosure">Calling our dispatch line does not guarantee an appointment or emergency response in every ZIP code. Confirm arrival timing and rates directly with the responding electrician.</div></aside>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head"><div class="kicker">OTHER HOME SERVICES</div><h2>Explore Other Service Categories</h2><p>Browse our main residential service categories.</p></div>
+        <div class="cards">
+          <article class="card"><div class="card-icon">🔧</div><h3>Plumbing Near Me</h3><p>Explore residential plumbing services and homeowner information.</p><a class="btn btn-secondary" href="./plumbing.html">Visit Plumbing Near Me →</a></article>
+          <article class="card"><div class="card-icon">❄️</div><h3>HVAC Near Me</h3><p>Explore residential heating and cooling services and homeowner information.</p><a class="btn btn-secondary" href="./hvac.html">Visit HVAC Near Me →</a></article>
+          <article class="card"><div class="card-icon">⌂</div><h3>Home Services Directory</h3><p>Return to the homepage to browse all available residential service categories.</p><a class="btn btn-secondary" href="./index.html">Visit Homepage →</a></article>
+        </div>
       </div>
     </section>
 
     <section class="faq">
       <div class="wrap">
-        <div class="section-head"><div class="kicker">FREQUENTLY ASKED QUESTIONS</div><h2>Residential Electrical Repair FAQ</h2><p>Clear answers to common questions about home electrical repairs and local electrician connections.</p></div>
+        <div class="section-head"><div class="kicker">FREQUENTLY ASKED QUESTIONS</div><h2>Residential Electrical FAQ</h2><p>Straightforward answers to common questions about electrical issues and local provider connections.</p></div>
         <div class="faq-list">
-          <details><summary>What types of home issues fall under residential electrical repairs?</summary><p>Residential electrical repairs commonly include dead or loose outlets, GFCI outlets that will not reset, malfunctioning light switches or dimmers, repeatedly tripping circuit breakers, flickering lights, and localized indoor wiring faults.</p></details>
-          <details><summary>When should I call an electrician instead of resetting a breaker or outlet again?</summary><p>If a breaker or GFCI trips right away after unplugging appliances, or if you notice warm cover plates, buzzing sounds, flickering across multiple fixtures, or discoloration around an outlet, stop resetting it and have an independent licensed electrician inspect the circuit.</p></details>
-          <details><summary>Does USA Home Services Dispatches perform residential electrical repairs directly?</summary><p>No. USA Home Services Dispatches is an informational homeowner resource and 24/7 call-connection directory. Independent local electrical businesses handle on-site troubleshooting, estimates, scheduling, and all repair work.</p></details>
-          <details><summary>How much do residential electrical repairs typically cost?</summary><p>Repair costs depend on how quickly the fault is isolated, whether outlets, switches, breakers, or wiring sections need replacement, local permit rules, labor rates, and time of service. Ask about diagnostic or trip fees and request a clear estimate before authorizing repairs.</p></details>
-          <details><summary>What should I do if I smell burning plastic or see sparks from an outlet or panel?</summary><p>Do not touch the outlet, switch, or breaker panel. Move everyone to a safe distance and call 911 or your electric utility emergency line immediately.</p></details>
+          <details><summary>Does USA Home Services Dispatches perform electrical repairs directly?</summary><p>No. USA Home Services Dispatches is an informational homeowner resource and 24/7 call-connection directory. Independent local electrical contractors are responsible for on-site diagnostics, upfront estimates, scheduling, and completed electrical work.</p></details>
+          <details><summary>Can I call 24/7 to connect with a local electrician for a breaker, outlet, or panel issue?</summary><p>Yes. Call <a href="tel:+18338591449">(833) 859-1449</a> anytime to check local electrician availability in your U.S. ZIP code. Response times, diagnostic fees, and service availability depend on participating independent electricians in your area.</p></details>
+          <details><summary>What sub-services can homeowners look for under residential electrical help?</summary><p>Homeowners commonly seek help with residential electrical repairs, circuit breaker issues, outlets, switches, GFCI receptacles, and lighting or wiring concerns. Confirm specific offerings with the responding local electrician.</p></details>
+          <details><summary>How much does residential electrical service or troubleshooting usually cost?</summary><p>Pricing depends on the underlying fault, panel or wiring condition, replacement breakers or parts, permit requirements, labor rates, and time of call. Ask about diagnostic fees and request a clear estimate before authorizing work.</p></details>
+          <details><summary>Do you cover every city and ZIP code across the United States?</summary><p>No. Local coverage depends on participating independent electrical businesses and their active service areas. Confirm ZIP code availability directly with the responding provider.</p></details>
+          <details><summary>What should I do if I smell burning plastic, see sparks, or spot a downed power line?</summary><p>Do not touch switches, breakers, or wiring, and stay well clear of downed lines or standing water near electrical equipment. Move to a safe location and call 911 or your electric utility emergency line immediately.</p></details>
         </div>
       </div>
     </section>
 
-    <section class="final"><div class="wrap"><div><h2>Need a Local Electrician for Home Electrical Repairs?</h2><p>Call 24/7 at <a href="tel:+18338591449">(833) 859-1449</a> to check electrician availability in your U.S. ZIP code.</p></div><a class="btn btn-primary" href="tel:+18338591449">Call (833) 859-1449 →</a></div></section>
+    <section class="final"><div class="wrap"><div><h2>Need Help With Breakers, Panels, Outlets, or Lights?</h2><p>Call 24/7 at <a href="tel:+18338591449">(833) 859-1449</a> to check local electrician availability in your U.S. ZIP code.</p></div><a class="btn btn-primary" href="tel:+18338591449">Call (833) 859-1449 →</a></div></section>
   </main>
 
   <footer><div class="wrap">
     <div class="footer-grid">
-      <div><a class="footer-brand" href="../index.html"><img class="brand-logo" src="../images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a><p>Residential electrical repair guides and 24/7 call-connection options for independent electricians across supported U.S. locations.</p></div>
-      <div><h4>Service Categories</h4><div class="foot-links"><a href="../plumbing.html">Plumbing Near Me</a><a href="../hvac.html">HVAC Near Me</a><a href="../electrical.html">Electrician Near Me</a></div></div>
-      <div><h4>Information</h4><div class="foot-links"><a href="../index.html">Homepage</a><a href="../electrical.html">Electrical Directory</a><a href="../privacy.html">Privacy Policy</a><a href="../terms.html">Terms of Service</a></div></div>
+      <div><a class="footer-brand" href="./index.html"><img class="brand-logo" src="images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a><p>Residential electrical troubleshooting resources and 24/7 call-connection options for independent electricians across supported U.S. locations.</p></div>
+      <div><h4>Service Categories</h4><div class="foot-links"><a href="./plumbing.html">Plumbing Near Me</a><a href="./hvac.html">HVAC Near Me</a><a href="./electrical.html">Electrician Near Me</a></div></div>
+      <div><h4>Information</h4><div class="foot-links"><a href="./index.html">Homepage</a><a href="./index.html#how-it-works">How It Works</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Service</a></div></div>
     </div>
     <div class="copyright"><span>© <span id="year">2026</span> USA Home Services Dispatches. All rights reserved.</span><span>Independent local provider referral and call-connection directory.</span></div>
   </div></footer>
