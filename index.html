@@ -39,14 +39,24 @@
     .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .topbar{background:var(--navy);color:#dce8f3;font-size:13px}
     .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}
     .brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0;box-shadow:0 7px 18px #1769aa35}
     .brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
-    .links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700;color:#425469}
-    .links a:hover{color:var(--blue)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s ease}
+    .links{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700;color:#425469}
+    .nav-item{position:relative;display:flex;align-items:center}
+    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700}
+    .nav-trigger:hover,.links > a:hover{color:var(--blue)}
+    .caret{font-size:11px;opacity:.75;transition:transform .2s}
+    .dropdown{position:absolute;top:100%;left:0;min-width:255px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
+    .nav-item:hover .dropdown,.nav-item:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+    .nav-item:hover .caret,.nav-item:focus-within .caret{transform:rotate(180deg)}
+    .dropdown a{display:flex;flex-direction:column;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--navy);font-weight:750}
+    .dropdown a span{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
+    .dropdown a:hover{background:var(--paper);color:var(--blue)}
+    .dropdown-empty{padding:9px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s ease;flex-shrink:0}
     .nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}
     .nav-cta:hover,.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.03)}
     .btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
@@ -136,7 +146,8 @@
     footer .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
     footer a:hover{color:#ffbd70}
     .copyright{border-top:1px solid #ffffff20;margin-top:30px;padding-top:18px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:850px){.links{gap:14px}.hero-grid{grid-template-columns:1fr;gap:32px}.hero-panel{max-width:560px}.cards,.guide-grid{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:940px){.links{gap:12px;font-size:13px}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:32px}.hero-panel{max-width:560px}.cards,.guide-grid{grid-template-columns:1fr 1fr}.why-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:620px){.wrap{width:min(100% - 30px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:68px}.links{display:none}.nav-cta{padding:10px 12px;font-size:12px}.brand{font-size:13px}.brand-logo{width:37px;height:37px;border-radius:11px}.hero{padding:62px 0 55px}h1{letter-spacing:-1.4px}.hero p{font-size:16px}.hero-actions .btn{width:100%}.trust-grid{grid-template-columns:1fr;gap:12px}.trust-item{justify-content:flex-start;text-align:left}section{padding:58px 0}.cards,.guide-grid,.how-grid{grid-template-columns:1fr}.service-card{min-height:0}.cta-box{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
   </style>
   <script type="application/ld+json">
@@ -175,7 +186,7 @@
             "name": "Which home services can I explore on this directory?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can explore residential plumbing (burst pipes, water leaks, clogged drains, sewer backups, and water heaters), HVAC (AC warm air or frozen coils, furnace ignition/heating issues, and tune-ups vs. replacement), and electrical (tripping circuit breakers, dead GFCI outlets, flickering lights, and panels)."
+              "text": "You can explore residential plumbing (burst pipes, leaks, drains, sewers, and water heaters), HVAC (AC warm air or frozen coils, furnace ignition/heating issues, and tune-ups vs. replacement), and electrical (tripping circuit breakers, dead GFCI outlets, flickering lights, and panels)."
             }
           },
           {
@@ -232,9 +243,24 @@
       </a>
       <nav class="links" aria-label="Main navigation">
         <a href="./index.html">Home</a>
-        <a href="./plumbing.html">Plumbing Near Me</a>
-        <a href="./hvac.html">HVAC Near Me</a>
-        <a href="./electrical.html">Electrician Near Me</a>
+        <div class="nav-item">
+          <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <div class="dropdown" aria-label="Plumbing sub-services">
+            <div class="dropdown-empty">Sub-services coming soon</div>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <div class="dropdown" aria-label="HVAC sub-services">
+            <div class="dropdown-empty">Sub-services coming soon</div>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <div class="dropdown" aria-label="Electrical sub-services">
+            <div class="dropdown-empty">Sub-services coming soon</div>
+          </div>
+        </div>
       </nav>
       <a class="nav-cta" href="#services">Explore Services <span aria-hidden="true">→</span></a>
     </div>
