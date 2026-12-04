@@ -79,14 +79,18 @@
     .section-head p{color:var(--muted);margin:0;font-size:16px}
     .services{background:var(--paper)}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .service-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column;min-height:325px;transition:.2s}
+    .service-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column;min-height:355px;transition:.2s}
     .service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8dbea}
     .service-icon{width:58px;height:58px;border-radius:17px;background:var(--sky);display:grid;place-items:center;font-size:28px;margin-bottom:18px}
     .service-card h3{font-size:21px;color:var(--navy);margin:0 0 9px}
-    .service-card p{font-size:14.5px;color:var(--muted);margin:0 0 16px}
-    .service-card ul{padding-left:18px;margin:0 0 20px;color:#45586b;font-size:13.5px}
+    .service-card p{font-size:14.5px;color:var(--muted);margin:0 0 14px}
+    .service-card ul{padding-left:18px;margin:0 0 18px;color:#45586b;font-size:13.5px}
     .service-card li{margin:6px 0}
-    .text-link{color:var(--blue);font-size:14px;font-weight:850;margin-top:auto;display:inline-flex;gap:8px;align-items:center}
+    .card-actions{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+    .call-now-btn{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 15px;border-radius:12px;background:var(--orange);color:#1c2b3a;font-size:13.5px;font-weight:850;box-shadow:0 6px 16px #f39a3530;transition:.2s}
+    .call-now-btn:hover{transform:translateY(-1px);filter:brightness(1.03)}
+    .call-now-btn span{font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.4px}
+    .text-link{color:var(--blue);font-size:13.5px;font-weight:800;display:inline-flex;gap:8px;align-items:center}
     .text-link:hover{gap:11px}
     .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
     .step{padding:25px 22px;border:1px solid var(--line);border-radius:18px;background:#fff}
@@ -271,7 +275,7 @@
         <div class="section-head">
           <div class="kicker">RESIDENTIAL SERVICE CATEGORIES</div>
           <h2>Plumbing, HVAC &amp; Electrical Help for Homeowners</h2>
-          <p>Select the category that matches your household issue to read practical troubleshooting notes and view 24/7 local call-connection options.</p>
+          <p>Select a service category to read troubleshooting guides or call its 24/7 dispatch line to check local ZIP code coverage.</p>
         </div>
         <div class="cards">
           <article class="service-card">
@@ -279,21 +283,30 @@
             <h3>Plumbing Services</h3>
             <p>Connect 24/7 with independent local plumbers for active leaks, clogged or backing-up drains, and water heater issues.</p>
             <ul><li>Burst pipes, leaks &amp; main shut-off steps</li><li>Clogged drains, gurgling toilets &amp; sewer backups</li><li>No hot water, leaking tanks &amp; noises</li></ul>
-            <a class="text-link" href="./plumbing.html">Explore Plumbing Services <span>→</span></a>
+            <div class="card-actions">
+              <a class="call-now-btn" href="tel:+18449872008">Plumbing: (844) 987-2008 <span>Call Now →</span></a>
+              <a class="text-link" href="./plumbing.html">Explore Plumbing Services <span>→</span></a>
+            </div>
           </article>
           <article class="service-card">
             <div class="service-icon">❄️</div>
             <h3>HVAC Services</h3>
             <p>Reach independent local HVAC technicians for cooling and heating problems, seasonal tune-ups, and replacement estimates.</p>
             <ul><li>AC blowing warm air or frozen coils</li><li>Furnace not heating, clicking or ignition faults</li><li>Tune-ups &amp; repair vs. replacement factors</li></ul>
-            <a class="text-link" href="./hvac.html">Explore HVAC Services <span>→</span></a>
+            <div class="card-actions">
+              <a class="call-now-btn" href="tel:+18337262668">HVAC: (833) 726-2668 <span>Call Now →</span></a>
+              <a class="text-link" href="./hvac.html">Explore HVAC Services <span>→</span></a>
+            </div>
           </article>
           <article class="service-card">
             <div class="service-icon">⚡</div>
             <h3>Electrical Services</h3>
             <p>Connect 24/7 with independent local electricians for circuit breakers, outlets, lighting, and panel concerns.</p>
             <ul><li>Repeatedly tripping circuit breakers &amp; panels</li><li>Dead outlets &amp; GFCI outlets that won&rsquo;t reset</li><li>Flickering lights &amp; partial power loss</li></ul>
-            <a class="text-link" href="./electrical.html">Explore Electrical Services <span>→</span></a>
+            <div class="card-actions">
+              <a class="call-now-btn" href="tel:+18338591449">Electrical: (833) 859-1449 <span>Call Now →</span></a>
+              <a class="text-link" href="./electrical.html">Explore Electrical Services <span>→</span></a>
+            </div>
           </article>
         </div>
       </div>
