@@ -30,7 +30,20 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .topbar{background:var(--navy);color:#dce8f3;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
     .topbar a{color:#ffbd70;font-weight:700}
-    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}.links{display:flex;align-items:center;gap:24px;font-size:14px;font-weight:700;color:#425469}.links a:hover{color:var(--blue)}.links a.active{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s}.nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
+    .links{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700;color:#425469}
+    .nav-item{position:relative;display:flex;align-items:center}
+    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700}
+    .nav-trigger:hover,.nav-trigger.active,.links > a:hover,.links > a.active{color:var(--blue)}
+    .caret{font-size:11px;opacity:.75;transition:transform .2s}
+    .dropdown{position:absolute;top:100%;left:0;min-width:255px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
+    .nav-item:hover .dropdown,.nav-item:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+    .nav-item:hover .caret,.nav-item:focus-within .caret{transform:rotate(180deg)}
+    .dropdown a{display:flex;flex-direction:column;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--navy);font-weight:750}
+    .dropdown a span{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
+    .dropdown a:hover{background:var(--paper);color:var(--blue)}
+    .dropdown-empty{padding:9px 12px;font-size:12.5px;color:var(--muted);font-weight:600}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s;flex-shrink:0}.nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
     .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 15%,#2e628b 0,transparent 28%),linear-gradient(120deg,#10243a 0%,#173b5c 65%,#1c5276 100%);color:white;padding:78px 0 68px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-300px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:48px;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#bfe2fb;font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:#5bd39a;border-radius:50%;box-shadow:0 0 0 5px #5bd39a20}h1{font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-1.8px;margin:18px 0 20px}.hero p{font-size:18px;color:#d8e6f1;max-width:650px;margin:0 0 26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero .btn-secondary{background:#ffffff12;border-color:#ffffff48;color:white}.hero-note{font-size:12px;color:#b9cddd;margin-top:16px}.hero-card{border-radius:24px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 24px 55px #071a2b55}.hero-visual-img{width:100%;height:220px;object-fit:cover;display:block}.hero-card-body{padding:22px}.hero-card-body strong{font-size:17px;color:var(--navy);display:block}.hero-card-body p{font-size:13.5px;color:var(--muted);margin:7px 0 0}
     .breadcrumb{font-size:12px;color:#a9bfd0;margin-bottom:12px}.breadcrumb a{color:#d4e5f2}.strip{border-bottom:1px solid var(--line);background:#fff}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;padding:19px 0}.strip-item{display:flex;justify-content:center;align-items:center;gap:9px;color:#425469;font-size:13.5px;font-weight:750;text-align:center}.strip-item span{font-size:18px}
     section{padding:72px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}h2{font-size:clamp(28px,3.3vw,39px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:10px 0 12px}.section-head p{color:var(--muted);margin:0;font-size:16px}.services{background:var(--paper)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 12px}.card ul{padding-left:18px;margin:0 0 16px;color:#45586b;font-size:13.5px}.card li{margin:6px 0}.card-link{color:var(--blue);font-size:13.5px;font-weight:800;margin-top:auto;display:inline-flex;gap:6px;align-items:center}.card-link:hover{text-decoration:underline}
@@ -41,7 +54,8 @@
     .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}
     footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-    @media(max-width:850px){.links{gap:12px}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:580px}.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:940px){.links{gap:12px;font-size:13px}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:580px}.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
     @media(max-width:620px){.wrap{width:calc(100% - 30px)}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:68px}.links{display:none}.brand{font-size:13px}.brand-logo{width:37px;height:37px;border-radius:11px}.nav-cta{font-size:12px;padding:10px}.hero{padding:55px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}.strip .wrap{grid-template-columns:1fr;gap:10px}.strip-item{justify-content:flex-start;text-align:left}section{padding:55px 0}.cards,.process-grid,.guide-grid,.callout-grid{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
   </style>
   <script type="application/ld+json">
@@ -139,9 +153,24 @@
     <a class="brand" href="./index.html" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
     <nav class="links" aria-label="Main navigation">
       <a href="./index.html">Home</a>
-      <a href="./plumbing.html">Plumbing Near Me</a>
-      <a class="active" href="./hvac.html">HVAC Near Me</a>
-      <a href="./electrical.html">Electrician Near Me</a>
+      <div class="nav-item">
+        <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Plumbing sub-services">
+          <div class="dropdown-empty">Sub-services coming soon</div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-trigger active" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="HVAC sub-services">
+          <div class="dropdown-empty">Sub-services coming soon</div>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Electrical sub-services">
+          <div class="dropdown-empty">Sub-services coming soon</div>
+        </div>
+      </div>
     </nav>
     <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668 <span>→</span></a>
   </div></header>
