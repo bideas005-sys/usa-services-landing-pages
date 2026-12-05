@@ -33,12 +33,12 @@
     header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
     .links{display:flex;align-items:center;gap:20px;font-size:14px;font-weight:700;color:#425469}
     .nav-item{position:relative;display:flex;align-items:center}
-    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700}
+    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
     .nav-trigger:hover,.nav-trigger.active,.links > a:hover,.links > a.active{color:var(--blue)}
     .caret{font-size:11px;opacity:.75;transition:transform .2s}
     .dropdown{position:absolute;top:100%;left:0;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
-    .nav-item:hover .dropdown,.nav-item:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
-    .nav-item:hover .caret,.nav-item:focus-within .caret{transform:rotate(180deg)}
+    .nav-item:hover .dropdown,.nav-item:focus-within .dropdown,.nav-item.open .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+    .nav-item:hover .caret,.nav-item:focus-within .caret,.nav-item.open .caret{transform:rotate(180deg)}
     .dropdown a{display:flex;flex-direction:column;padding:9px 12px;border-radius:10px;font-size:13.5px;color:var(--navy);font-weight:750}
     .dropdown a span{font-size:11.5px;color:var(--muted);font-weight:500;margin-top:2px}
     .dropdown a:hover{background:var(--paper);color:var(--blue)}
@@ -149,8 +149,14 @@
         </div>
       </div>
       <div class="nav-item">
-        <a class="nav-trigger active" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+        <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
         <div class="dropdown" aria-label="HVAC sub-services">
+          <a href="../hvac.html">HVAC Overview<span>Heating, cooling &amp; system guides</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">Air Conditioning <span class="caret">▾</span></button>
+        <div class="dropdown" aria-label="Air Conditioning sub-pages">
           <a href="./air-conditioning.html">Air Conditioning Overview<span>AC cooling, tune-ups &amp; 24/7 help</span></a>
           <a href="./air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air, frozen coils &amp; airflow</span></a>
           <a href="./air-conditioning/ac-tune-up-maintenance.html">AC Tune-Up &amp; Maintenance<span>Seasonal checks &amp; upkeep</span></a>
@@ -273,6 +279,22 @@
   <script>
     document.getElementById("year").textContent=new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.nav-item').forEach(function (item) {
+        var trigger = item.querySelector('button.nav-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var isOpen = item.classList.toggle('open');
+          trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+      document.addEventListener('click', function () {
+        document.querySelectorAll('.nav-item.open').forEach(function (item) {
+          item.classList.remove('open');
+          var btn = item.querySelector('button.nav-trigger');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+        });
+      });
       document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
         link.addEventListener('click', function () {
           if (typeof gtag === 'function') {
