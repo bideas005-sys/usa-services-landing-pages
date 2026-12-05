@@ -181,14 +181,15 @@
       <nav class="links" aria-label="Main navigation">
         <a href="../index.html">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Plumbing Near Me <span class="caret">▾</span></button>
           <div class="dropdown" aria-label="Plumbing sub-services">
-            <div class="dropdown-empty">Sub-services coming soon</div>
+            <a href="../plumbing.html">Plumbing Services<span>Leaks, drains, water heaters &amp; 24/7 help</span></a>
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger active" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">HVAC Near Me <span class="caret">▾</span></button>
           <div class="dropdown" aria-label="HVAC sub-services">
+            <a href="../hvac.html">HVAC Heating &amp; Cooling<span>Furnaces, heat pumps &amp; system guides</span></a>
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./air-conditioning.html">Air Conditioning<small>AC cooling, tune-ups &amp; 24/7 help</small></a>
@@ -203,8 +204,9 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Electrician Near Me <span class="caret">▾</span></button>
           <div class="dropdown" aria-label="Electrical sub-services">
+            <a href="../electrical.html">Electrical Services<span>Panels, wiring &amp; electrical safety</span></a>
             <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
           </div>
         </div>
@@ -476,6 +478,25 @@
   <script>
     document.getElementById("year").textContent=new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.nav-item > button.nav-trigger').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var item = btn.closest('.nav-item');
+          if (!item) return;
+          var wasOpen = item.classList.contains('open');
+          document.querySelectorAll('.nav-item.open').forEach(function (other) {
+            if (other !== item) {
+              other.classList.remove('open');
+              var otherBtn = other.querySelector(':scope > button.nav-trigger');
+              if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+            }
+          });
+          var isOpen = !wasOpen;
+          item.classList.toggle('open', isOpen);
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
       document.querySelectorAll('.sub-btn').forEach(function (btn) {
         btn.addEventListener('click', function (e) {
           e.preventDefault();
@@ -487,6 +508,11 @@
         });
       });
       document.addEventListener('click', function () {
+        document.querySelectorAll('.nav-item.open').forEach(function (item) {
+          item.classList.remove('open');
+          var b = item.querySelector(':scope > button.nav-trigger');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
         document.querySelectorAll('.sub-item.open').forEach(function (item) {
           item.classList.remove('open');
           var b = item.querySelector('.sub-btn');
