@@ -181,13 +181,13 @@
       <nav class="links" aria-label="Main navigation">
         <a href="../index.html">Home</a>
         <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Plumbing Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="dropdown-empty">Sub-services coming soon</div>
           </div>
         </div>
         <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">HVAC Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
@@ -203,7 +203,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">Electrician Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger active" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="./residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
           </div>
@@ -473,25 +473,6 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.nav-item > button.nav-trigger').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var item = btn.closest('.nav-item');
-          if (!item) return;
-          var wasOpen = item.classList.contains('open');
-          document.querySelectorAll('.nav-item.open').forEach(function (other) {
-            if (other !== item) {
-              other.classList.remove('open');
-              var otherBtn = other.querySelector(':scope > button.nav-trigger');
-              if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-            }
-          });
-          var isOpen = !wasOpen;
-          item.classList.toggle('open', isOpen);
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
       document.querySelectorAll('.sub-btn').forEach(function (btn) {
         btn.addEventListener('click', function (e) {
           e.preventDefault();
@@ -503,11 +484,6 @@
         });
       });
       document.addEventListener('click', function () {
-        document.querySelectorAll('.nav-item.open').forEach(function (item) {
-          item.classList.remove('open');
-          var b = item.querySelector(':scope > button.nav-trigger');
-          if (b) b.setAttribute('aria-expanded', 'false');
-        });
         document.querySelectorAll('.sub-item.open').forEach(function (item) {
           item.classList.remove('open');
           var b = item.querySelector('.sub-btn');
