@@ -173,13 +173,13 @@
       <nav class="links" aria-label="Main navigation">
         <a href="../index.html">Home</a>
         <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">Plumbing Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="dropdown-empty">Sub-services coming soon</div>
           </div>
         </div>
         <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false" aria-haspopup="true">HVAC Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
@@ -195,9 +195,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">Electrician Near Me <span class="caret">▾</span></button>
+          <a class="nav-trigger active" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="./residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
+            <a href="./dead-outlet-gfci-not-resetting.html">Dead Outlet or GFCI Not Resetting<span>Safe checks &amp; reset troubleshooting</span></a>
+            <a href="./tripping-circuit-breaker-repair.html">Tripping Circuit Breaker Repair<span>Overloads, short circuits &amp; resets</span></a>
+            <a href="./flickering-lights-partial-power-loss.html">Flickering Lights &amp; Partial Power Loss<span>Dimming bulbs &amp; split-leg power loss</span></a>
           </div>
         </div>
       </nav>
@@ -439,6 +442,10 @@
             <a href="../hvac/air-conditioning/ac-tune-up-maintenance.html">AC Tune-Up &amp; Maintenance</a>
             <a href="../hvac/air-conditioning/emergency-ac-repair.html">Emergency AC Repair</a>
             <a href="../electrical.html">Electrician Near Me</a>
+            <a href="./residential-electrical-repairs.html">Residential Electrical Repairs</a>
+            <a href="./dead-outlet-gfci-not-resetting.html">Dead Outlet or GFCI Not Resetting</a>
+            <a href="./tripping-circuit-breaker-repair.html">Tripping Circuit Breaker Repair</a>
+            <a href="./flickering-lights-partial-power-loss.html">Flickering Lights &amp; Partial Power Loss</a>
           </div>
         </div>
         <div>
@@ -461,25 +468,6 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.nav-item > button.nav-trigger').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var item = btn.closest('.nav-item');
-          if (!item) return;
-          var wasOpen = item.classList.contains('open');
-          document.querySelectorAll('.nav-item.open').forEach(function (other) {
-            if (other !== item) {
-              other.classList.remove('open');
-              var otherBtn = other.querySelector(':scope > button.nav-trigger');
-              if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-            }
-          });
-          var isOpen = !wasOpen;
-          item.classList.toggle('open', isOpen);
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
       document.querySelectorAll('.sub-btn').forEach(function (btn) {
         btn.addEventListener('click', function (e) {
           e.preventDefault();
@@ -491,11 +479,6 @@
         });
       });
       document.addEventListener('click', function () {
-        document.querySelectorAll('.nav-item.open').forEach(function (item) {
-          item.classList.remove('open');
-          var b = item.querySelector(':scope > button.nav-trigger');
-          if (b) b.setAttribute('aria-expanded', 'false');
-        });
         document.querySelectorAll('.sub-item.open').forEach(function (item) {
           item.classList.remove('open');
           var b = item.querySelector('.sub-btn');
