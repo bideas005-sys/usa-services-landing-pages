@@ -292,25 +292,6 @@
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.nav-item > button.nav-trigger').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var item = btn.closest('.nav-item');
-          if (!item) return;
-          var wasOpen = item.classList.contains('open');
-          document.querySelectorAll('.nav-item.open').forEach(function (other) {
-            if (other !== item) {
-              other.classList.remove('open');
-              var otherBtn = other.querySelector(':scope > button.nav-trigger');
-              if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
-            }
-          });
-          var isOpen = !wasOpen;
-          item.classList.toggle('open', isOpen);
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
       document.querySelectorAll('.sub-btn').forEach(function (btn) {
         btn.addEventListener('click', function (e) {
           e.preventDefault();
@@ -321,13 +302,7 @@
           btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
       });
-      document.addEventListener('click', function (e) {
-        if (e.target.closest('a[href]')) return;
-        document.querySelectorAll('.nav-item.open').forEach(function (item) {
-          item.classList.remove('open');
-          var b = item.querySelector(':scope > button.nav-trigger');
-          if (b) b.setAttribute('aria-expanded', 'false');
-        });
+      document.addEventListener('click', function () {
         document.querySelectorAll('.sub-item.open').forEach(function (item) {
           item.classList.remove('open');
           var b = item.querySelector('.sub-btn');
