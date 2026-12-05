@@ -150,6 +150,7 @@
         <div class="nav-item">
           <button type="button" class="nav-trigger active" aria-expanded="false" aria-haspopup="true">Electrician Near Me <span class="caret">▾</span></button>
           <div class="dropdown" aria-label="Electrical sub-services">
+            <a href="../electrical.html">Electrician Near Me<span>Main electrical directory &amp; dispatch</span></a>
             <a href="./residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
           </div>
         </div>
@@ -321,7 +322,8 @@
           btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
         });
       });
-      document.addEventListener('click', function () {
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('a[href]')) return;
         document.querySelectorAll('.nav-item.open').forEach(function (item) {
           item.classList.remove('open');
           var b = item.querySelector(':scope > button.nav-trigger');
