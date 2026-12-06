@@ -1,93 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://usaservicesdispatcher.site/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://usaservicesdispatcher.site/hvac/air-conditioning.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://usaservicesdispatcher.site/plumbing.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://usaservicesdispatcher.site/hvac/air-conditioning/ac-not-cooling-repair.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://usaservicesdispatcher.site/plumbing/burst-pipe-shut-off-repair.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://usaservicesdispatcher.site/hvac/air-conditioning/ac-tune-up-maintenance.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://usaservicesdispatcher.site/plumbing/clogged-drain-sewer-backup-help.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://usaservicesdispatcher.site/hvac/air-conditioning/emergency-ac-repair.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://usaservicesdispatcher.site/plumbing/water-heater-no-hot-water-leaking.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/hvac.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/hvac/ac-blowing-warm-air-frozen-coil.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/hvac/furnace-not-heating-clicking-no-ignition.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/hvac/hvac-tune-up-vs-system-replacement-cost.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/electrical.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/electrical/tripping-circuit-breaker-repair.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/electrical/dead-outlet-gfci-not-resetting.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/electrical/flickering-lights-partial-power-loss.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/privacy.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://usaservicesdispatcher.site/terms.html</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://usaservicesdispatcher.site/electrical/residential-electrical-repairs.html</loc>
+    <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>
