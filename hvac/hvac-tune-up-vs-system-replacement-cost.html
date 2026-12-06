@@ -421,18 +421,18 @@
         <div>
           <h4>Service Categories</h4>
           <div class="foot-links">
-            <a href="../plumbing.html">Plumbing Near Me</a>
-            <a href="../hvac.html">HVAC Near Me</a>
-            <a href="../electrical.html">Electrician Near Me</a>
+            <a href="./plumbing.html">Plumbing Near Me</a>
+            <a href="./hvac.html">HVAC Near Me</a>
+            <a href="./electrical.html">Electrician Near Me</a>
           </div>
         </div>
         <div>
           <h4>Information</h4>
           <div class="foot-links">
-            <a href="../index.html">Homepage</a>
-            <a href="../index.html#how-it-works">How It Works</a>
-            <a href="../privacy.html">Privacy Policy</a>
-            <a href="../terms.html">Terms of Service</a>
+            <a href="./index.html">Homepage</a>
+            <a href="./index.html#how-it-works">How It Works</a>
+            <a href="./privacy.html">Privacy Policy</a>
+            <a href="./terms.html">Terms of Service</a>
           </div>
         </div>
       </div>
@@ -442,9 +442,27 @@
       </div>
     </div>
   </footer>
+
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
     document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('.sub-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var subItem = btn.closest('.sub-item');
+          if (!subItem) return;
+          var isOpen = subItem.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+      document.addEventListener('click', function () {
+        document.querySelectorAll('.sub-item.open').forEach(function (item) {
+          item.classList.remove('open');
+          var b = item.querySelector('.sub-btn');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+      });
       document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
         link.addEventListener('click', function () {
           if (typeof gtag === 'function') {
