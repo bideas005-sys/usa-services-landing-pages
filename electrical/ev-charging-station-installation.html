@@ -85,14 +85,17 @@
     .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}.num{width:38px;height:38px;border-radius:12px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:850;margin-bottom:15px}.step h3{font-size:18px;color:var(--navy);margin:0 0 10px}.step p{font-size:14.5px;color:var(--muted);margin:0}
     .safety{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:19px 22px;color:#74501f;font-size:14px;margin-top:26px;line-height:1.6}.safety strong{color:#694315}
     .guide-section{background:var(--paper)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.guide{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}.guide h3{font-size:18px;color:var(--navy);margin:0 0 10px}.guide p{font-size:14.5px;color:var(--muted);margin:0}
+    .guide a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
     .diag-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 20px #17365308}.diag-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}.diag-table th{background:var(--navy);color:#fff;padding:15px 18px;font-weight:750}.diag-table td{padding:15px 18px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}.diag-table tr:last-child td{border-bottom:none}.diag-table strong{color:var(--navy)}
+    .diag-table a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 16px}.card .btn{margin-top:auto}
     .callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.callout{background:linear-gradient(145deg,#10243a,#1b496d);color:white;border-radius:22px;padding:28px}.callout h3{font-size:22px;margin:0 0 12px}.callout p{font-size:14px;color:#d4e1eb}.callout .disclosure{border-top:1px solid #ffffff2b;padding-top:14px;margin-top:18px;font-size:12px;color:#b9ccda}.tips{padding:10px 0}.tips h3{color:var(--navy);font-size:22px;margin:0 0 15px}.tips ul{padding:0;list-style:none;display:grid;gap:13px}.tips li{display:flex;gap:11px;font-size:14.5px;color:#45586b}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:#e7f5ed;color:var(--green);display:grid;place-items:center;font-weight:900}
     .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}
     footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     @media(max-width:980px){.links{gap:12px;font-size:13px}}
-    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:580px}.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:55px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.process-grid,.guide-grid,.callout-grid{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-card{max-width:580px}.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:55px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.cards,.process-grid,.guide-grid,.callout-grid{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
   </style>
   <script type="application/ld+json">
   {
@@ -511,7 +514,7 @@
               <tr>
                 <td><strong>Plug-in Level 2 receptacle setup</strong></td>
                 <td>Dedicated circuit feeding a heavy-duty receptacle where a plug-in EV charger connects.</td>
-                <td>Requires an EV-rated receptacle, dedicated circuit, and code-compliant GFCI/wiring setup; verify charger cord reach and physical clearance.</td>
+                <td>Requires an EV-rated receptacle, dedicated circuit, and code-compliant GFCI/wiring setup (see <a href="./outlets-and-switches.html">outlets and switches</a>); verify charger cord reach and physical clearance.</td>
               </tr>
               <tr>
                 <td><strong>Load-managed or sub-panel setup</strong></td>
@@ -521,7 +524,7 @@
               <tr>
                 <td><strong>Panel or service capacity evaluation</strong></td>
                 <td>Assesses total calculated household load—including HVAC, electric water heating, dryers, ranges, and EV charging.</td>
-                <td>Determines safe continuous amp limits and whether panel/service modifications are needed for current or future EV charging needs.</td>
+                <td>Determines safe continuous amp limits and whether <a href="./circuit-breaker-repair-and-replacement.html">circuit breaker</a> or panel/service modifications are needed for current or future EV charging needs.</td>
               </tr>
             </tbody>
           </table>
@@ -539,25 +542,103 @@
         <div class="guide-grid">
           <article class="guide">
             <h3>⚡ Load Calculations &amp; Continuous Duty Sizing</h3>
-            <p>Electricians calculate overall household load and apply continuous-load rules so wiring, breakers, and panels are sized safely for prolonged EV charging sessions.</p>
+            <p>Electricians calculate overall household load—including alongside <a href="./home-generator-installation.html">home generator</a> or <a href="./solar-panels.html">solar panel</a> setups—and apply continuous-load rules so wiring, breakers, and panels are sized safely for prolonged EV charging sessions.</p>
           </article>
           <article class="guide">
             <h3>🔌 Dedicated Circuits, Conductors &amp; Protection</h3>
-            <p>Each EV charger requires its own dedicated circuit with properly sized conductors, secure terminations, grounding, and code-required GFCI or breaker protection.</p>
+            <p>Each EV charger requires its own dedicated circuit with properly sized conductors, secure terminations, grounding, and code-required GFCI or <a href="./circuit-breaker-repair-and-replacement.html">circuit breaker</a> protection, plus optional <a href="./home-surge-protectors.html">home surge protectors</a>.</p>
           </article>
           <article class="guide">
             <h3>🛠️ Conduit Routing, Mounting &amp; Weather Protection</h3>
-            <p>Installers route cable or conduit cleanly through finished/unfinished spaces or exterior walls, mount the unit securely at proper height, and use weather-rated enclosures/fittings outdoors.</p>
+            <p>Installers route cable or conduit cleanly through finished/unfinished spaces or exterior walls, mount the unit securely at proper height, and use weather-rated enclosures/fittings outdoors—similar to exterior <a href="./jellyfish-lighting.html">jellyfish lighting</a> or smart <a href="./home-automation-systems.html">home automation</a> wiring.</p>
           </article>
           <article class="guide">
             <h3>📋 Local Permits, Inspections &amp; Commissioning</h3>
-            <p>Residential EV charger installations generally require municipal electrical permits and inspections, followed by operational testing to verify voltage, grounding, and charging readiness.</p>
+            <p>Residential EV charger installations generally require municipal electrical permits, <a href="./safety-inspection.html">safety inspections</a>, or <a href="./residential-electrical-repairs.html">residential electrical repairs</a> where needed, followed by operational testing to verify voltage, grounding, and charging readiness.</p>
           </article>
         </div>
       </div>
     </section>
 
     <section class="guide-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">ALL ELECTRICAL PAGES</div>
+          <h2>Explore All Electrical Services &amp; Guides</h2>
+          <p>Direct links to every electrical page in this section and the main Electrician Near Me hub.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>Residential Electrical Repairs</h3>
+            <p>Troubleshoot outlets, switches, breakers, and everyday residential wiring issues.</p>
+            <a class="btn btn-secondary" href="./residential-electrical-repairs.html">Open Residential Repairs →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎛️</div>
+            <h3>Outlets and Switches</h3>
+            <p>Wall receptacles, dimmers, switches, and dedicated circuit device checks.</p>
+            <a class="btn btn-secondary" href="./outlets-and-switches.html">Open Outlets &amp; Switches →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Home Generator Installation</h3>
+            <p>Standby backup generator planning, transfer equipment, and installation checks.</p>
+            <a class="btn btn-secondary" href="./home-generator-installation.html">Open Generator Installation →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔋</div>
+            <h3>Home Generator Repair</h3>
+            <p>Backup generator fault diagnostics, starting/transfer issues, and upkeep.</p>
+            <a class="btn btn-secondary" href="./home-generator-repair.html">Open Generator Repair →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Home Surge Protectors</h3>
+            <p>Whole-home and panel surge protection against voltage spikes and transients.</p>
+            <a class="btn btn-secondary" href="./home-surge-protectors.html">Open Surge Protectors →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔌</div>
+            <h3>Circuit Breaker Repair &amp; Replacement</h3>
+            <p>Troubleshoot tripping breakers, GFCI/AFCI faults, panel heat, and breaker replacement.</p>
+            <a class="btn btn-secondary" href="./circuit-breaker-repair-and-replacement.html">Open Breaker Guide →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">💡</div>
+            <h3>Jellyfish Lighting</h3>
+            <p>Architectural permanent roofline lighting and control system wiring.</p>
+            <a class="btn btn-secondary" href="./jellyfish-lighting.html">Open Jellyfish Lighting →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">☀️</div>
+            <h3>Solar Panels</h3>
+            <p>Residential solar electrical tie-ins, inverter connections, and system support.</p>
+            <a class="btn btn-secondary" href="./solar-panels.html">Open Solar Panels →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Home Automation Systems</h3>
+            <p>Smart home electrical controls, connected switches, and device integration.</p>
+            <a class="btn btn-secondary" href="./home-automation-systems.html">Open Home Automation →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Safety Inspection</h3>
+            <p>Home electrical safety inspections, panel checks, and hazard identification.</p>
+            <a class="btn btn-secondary" href="./safety-inspection.html">Open Safety Inspection →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📂</div>
+            <h3>Electrician Near Me Hub</h3>
+            <p>Browse all electrical service categories and 24/7 local electrician call options.</p>
+            <a class="btn btn-secondary" href="../electrical.html">Back to Electrical Directory →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
       <div class="wrap callout-grid">
         <div class="tips">
           <div class="kicker">HOMEOWNER HIRING &amp; SAFETY CHECKLIST</div>
