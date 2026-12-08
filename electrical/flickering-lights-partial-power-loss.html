@@ -85,7 +85,9 @@
     .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}.num{width:38px;height:38px;border-radius:12px;background:var(--navy);color:white;display:grid;place-items:center;font-weight:850;margin-bottom:15px}.step h3{font-size:18px;color:var(--navy);margin:0 0 10px}.step p{font-size:14.5px;color:var(--muted);margin:0}
     .safety{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:19px 22px;color:#74501f;font-size:14px;margin-top:26px;line-height:1.6}.safety strong{color:#694315}
     .guide-section{background:var(--paper)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.guide{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}.guide h3{font-size:18px;color:var(--navy);margin:0 0 10px}.guide p{font-size:14.5px;color:var(--muted);margin:0}
+    .guide a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
     .diag-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 20px #17365308}.diag-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}.diag-table th{background:var(--navy);color:#fff;padding:15px 18px;font-weight:750}.diag-table td{padding:15px 18px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}.diag-table tr:last-child td{border-bottom:none}.diag-table strong{color:var(--navy)}
+    .diag-table a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:2px}
     .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 16px}.card .btn{margin-top:auto}
     .callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.callout{background:linear-gradient(145deg,#10243a,#1b496d);color:white;border-radius:22px;padding:28px}.callout h3{font-size:22px;margin:0 0 12px}.callout p{font-size:14px;color:#d4e1eb}.callout .disclosure{border-top:1px solid #ffffff2b;padding-top:14px;margin-top:18px;font-size:12px;color:#b9ccda}.tips{padding:10px 0}.tips h3{color:var(--navy);font-size:22px;margin:0 0 15px}.tips ul{padding:0;list-style:none;display:grid;gap:13px}.tips li{display:flex;gap:11px;font-size:14.5px;color:#45586b}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:#e7f5ed;color:var(--green);display:grid;place-items:center;font-weight:900}
     .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
@@ -515,7 +517,7 @@
               <tr>
                 <td><strong>Only one bulb or fixture flickers</strong></td>
                 <td>A loose bulb in the socket, a failing LED driver, or an older rotary/slide dimmer switch that is not rated for dimmable LED bulbs.</td>
-                <td>Turn off the wall switch, let the bulb cool, and tighten or test a known-good bulb. If flickering continues, have an electrician inspect the switch or fixture socket.</td>
+                <td>Turn off the wall switch, let the bulb cool, and tighten or test a known-good bulb. If flickering continues, have an electrician inspect the switch or fixture socket via <a href="./outlets-and-switches.html">outlets and switches</a> service.</td>
               </tr>
               <tr>
                 <td><strong>Lights dim briefly when the AC or fridge starts</strong></td>
@@ -529,7 +531,7 @@
               </tr>
               <tr>
                 <td><strong>Half the house has no power (partial power loss)</strong></td>
-                <td>One of the two 120-volt hot legs entering your home has failed due to a worn main breaker, corroded meter lug, or damaged utility service line.</td>
+                <td>One of the two 120-volt hot legs entering your home has failed due to a worn <a href="./circuit-breaker-repair-and-replacement.html">circuit breaker</a>, corroded meter lug, or damaged utility service line.</td>
                 <td>Turn off 240V appliances (HVAC, electric range, dryer) and contact your utility company and a licensed electrician to test incoming leg voltage.</td>
               </tr>
             </tbody>
@@ -548,19 +550,19 @@
         <div class="guide-grid">
           <article class="guide">
             <h3>💡 Dimmer Switch &amp; Fixture Compatibility</h3>
-            <p>Modern LED fixtures require trailing-edge or LED-compatible dimmers. Using an outdated dimmer or a loose wire nut inside a ceiling canopy creates continuous low-voltage pulsing and premature bulb failure.</p>
+            <p>Modern LED fixtures require trailing-edge or LED-compatible dimmers. Using an outdated dimmer or a loose wire nut inside a ceiling canopy creates continuous low-voltage pulsing and premature bulb failure—often resolved during <a href="./outlets-and-switches.html">outlets and switches</a> repairs.</p>
           </article>
           <article class="guide">
             <h3>🔌 Loose Neutral or Branch Circuit Connections</h3>
-            <p>Over decades of heating and cooling cycles, terminal screws inside outlets, switches, and panel neutral bars can loosen. Loose connections create high electrical resistance, voltage drop, and dangerous heat buildup behind walls.</p>
+            <p>Over decades of heating and cooling cycles, terminal screws inside outlets, switches, and panel neutral bars can loosen. Loose connections create high electrical resistance, voltage drop, and dangerous heat buildup behind walls—addressed during <a href="./residential-electrical-repairs.html">residential electrical repairs</a>.</p>
           </article>
           <article class="guide">
             <h3>⚡ Main Panel Wear &amp; Split-Phase Leg Loss</h3>
-            <p>During a partial outage, an electrician uses a calibrated multimeter at the main service lugs to determine whether power is being lost on the utility side (meter/transformer) or inside your home&rsquo;s main breaker and busbars.</p>
+            <p>During a partial outage, an electrician uses a calibrated multimeter at the main service lugs to determine whether power is being lost on the utility side (meter/transformer) or inside your home&rsquo;s main <a href="./circuit-breaker-repair-and-replacement.html">circuit breaker</a> and busbars.</p>
           </article>
           <article class="guide">
             <h3>📋 What to Confirm Before Authorizing Repair</h3>
-            <p>Before approving work, ask the responding electrician about service-call or diagnostic charges, whether panel or switch components are stocked on their vehicle, and what warranty applies to the repair.</p>
+            <p>Before approving work, ask the responding electrician about service-call or diagnostic charges, whether panel or switch components are stocked on their vehicle, and what warranty applies to the repair or <a href="./safety-inspection.html">safety inspection</a>.</p>
           </article>
         </div>
       </div>
@@ -590,27 +592,81 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">RELATED ELECTRICAL GUIDES</div>
-          <h2>Explore More Home Electrical Troubleshooting Guides</h2>
-          <p>Read our related electrical guides or return to the main electrician directory for 24/7 dispatch options.</p>
+          <div class="kicker">ALL ELECTRICAL PAGES</div>
+          <h2>Explore All Electrical Services &amp; Guides</h2>
+          <p>Direct links to every electrical page in this section and the main Electrician Near Me hub.</p>
         </div>
         <div class="cards">
           <article class="card">
             <div class="card-icon">🔌</div>
-            <h3>Tripping Circuit Breaker Repair</h3>
-            <p>Learn the difference between an overloaded circuit, a short circuit, and a ground fault—and when to call an electrician.</p>
-            <a class="btn btn-secondary" href="./tripping-circuit-breaker-repair.html">Read Breaker Guide →</a>
+            <h3>Circuit Breaker Repair &amp; Replacement</h3>
+            <p>Troubleshoot tripping breakers, GFCI/AFCI faults, panel heat, and breaker replacement.</p>
+            <a class="btn btn-secondary" href="./circuit-breaker-repair-and-replacement.html">Open Breaker Guide →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>Residential Electrical Repairs</h3>
+            <p>Everyday diagnostics and repairs for outlets, switches, breakers, and residential wiring.</p>
+            <a class="btn btn-secondary" href="./residential-electrical-repairs.html">Open Residential Repairs →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎛️</div>
+            <h3>Outlets and Switches</h3>
+            <p>Wall receptacles, dimmers, switches, and faulty or worn circuit devices.</p>
+            <a class="btn btn-secondary" href="./outlets-and-switches.html">Open Outlets &amp; Switches →</a>
           </article>
           <article class="card">
             <div class="card-icon">⚡</div>
-            <h3>Dead Outlet or GFCI Won&rsquo;t Reset</h3>
-            <p>Follow safe step-by-step checks when a wall outlet has no power or a GFCI reset button refuses to latch.</p>
-            <a class="btn btn-secondary" href="./dead-outlet-gfci-not-resetting.html">Read Dead Outlet &amp; GFCI Guide →</a>
+            <h3>Home Generator Installation</h3>
+            <p>Standby backup generator planning, transfer equipment, and installation checks.</p>
+            <a class="btn btn-secondary" href="./home-generator-installation.html">Open Generator Installation →</a>
           </article>
           <article class="card">
-            <div class="card-icon">⚡</div>
-            <h3>Electrician Service Directory</h3>
-            <p>Browse all residential electrical repair categories and connect 24/7 with an independent electrician in your U.S. area.</p>
+            <div class="card-icon">🔋</div>
+            <h3>Home Generator Repair</h3>
+            <p>Backup generator fault diagnostics, starting/transfer issues, and upkeep.</p>
+            <a class="btn btn-secondary" href="./home-generator-repair.html">Open Generator Repair →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🚗</div>
+            <h3>EV Charging Station Installation</h3>
+            <p>Home electric vehicle charger setup, circuit capacity, and panel planning.</p>
+            <a class="btn btn-secondary" href="./ev-charging-station-installation.html">Open EV Charger Setup →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Home Surge Protectors</h3>
+            <p>Whole-home and panel surge protection against voltage spikes and transients.</p>
+            <a class="btn btn-secondary" href="./home-surge-protectors.html">Open Surge Protectors →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">💡</div>
+            <h3>Jellyfish Lighting</h3>
+            <p>Architectural permanent roofline lighting and control system wiring.</p>
+            <a class="btn btn-secondary" href="./jellyfish-lighting.html">Open Jellyfish Lighting →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">☀️</div>
+            <h3>Solar Panels</h3>
+            <p>Residential solar electrical tie-ins, inverter connections, and system support.</p>
+            <a class="btn btn-secondary" href="./solar-panels.html">Open Solar Panels →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Home Automation Systems</h3>
+            <p>Smart home electrical controls, connected switches, and device integration.</p>
+            <a class="btn btn-secondary" href="./home-automation-systems.html">Open Home Automation →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🔍</div>
+            <h3>Safety Inspection</h3>
+            <p>Home electrical safety inspections, panel checks, and hazard identification.</p>
+            <a class="btn btn-secondary" href="./safety-inspection.html">Open Safety Inspection →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📂</div>
+            <h3>Electrician Near Me Hub</h3>
+            <p>Browse all electrical service categories and 24/7 local electrician call options.</p>
             <a class="btn btn-secondary" href="../electrical.html">Back to Electrical Directory →</a>
           </article>
         </div>
