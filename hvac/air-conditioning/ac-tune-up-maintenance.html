@@ -86,7 +86,7 @@
     .safety{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:19px 22px;color:#74501f;font-size:14px;margin-top:26px;line-height:1.6}.safety strong{color:#694315}
     .guide-section{background:var(--paper)}.guide-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.guide{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px}.guide h3{font-size:18px;color:var(--navy);margin:0 0 10px}.guide p{font-size:14.5px;color:var(--muted);margin:0}
     .diag-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 5px 20px #17365308}.diag-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}.diag-table th{background:var(--navy);color:#fff;padding:15px 18px;font-weight:750}.diag-table td{padding:15px 18px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}.diag-table tr:last-child td{border-bottom:none}.diag-table strong{color:var(--navy)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 16px}.card .btn{margin-top:auto}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 5px 20px #17365308;display:flex;flex-direction:column}.card-icon{width:52px;height:52px;border-radius:15px;background:var(--sky);display:grid;place-items:center;font-size:25px;margin-bottom:15px}.card h3{font-size:19px;color:var(--navy);margin:0 0 8px}.card p{font-size:14px;color:var(--muted);margin:0 0 16px}.card .btn{margin-top:auto}.card-links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.card-links a{font-size:12.5px;font-weight:700;color:var(--blue);background:var(--paper);padding:5px 10px;border-radius:8px}.card-links a:hover{background:var(--sky)}
     .callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.callout{background:linear-gradient(145deg,#10243a,#1b496d);color:white;border-radius:22px;padding:28px}.callout h3{font-size:22px;margin:0 0 12px}.callout p{font-size:14px;color:#d4e1eb}.callout .disclosure{border-top:1px solid #ffffff2b;padding-top:14px;margin-top:18px;font-size:12px;color:#b9ccda}.tips{padding:10px 0}.tips h3{color:var(--navy);font-size:22px;margin:0 0 15px}.tips ul{padding:0;list-style:none;display:grid;gap:13px}.tips li{display:flex;gap:11px;font-size:14.5px;color:#45586b}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:#e7f5ed;color:var(--green);display:grid;place-items:center;font-weight:900}
     .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}
@@ -590,25 +590,40 @@
         <div class="section-head">
           <div class="kicker">RELATED AC &amp; HVAC GUIDES</div>
           <h2>Explore More Air Conditioning &amp; HVAC Resources</h2>
-          <p>Read our cooling repair and emergency guides or return to the main HVAC directory.</p>
+          <p>Read our cooling repair, emergency, installation, heat pump, ductless, or thermostat guides or return to the main HVAC directory.</p>
         </div>
         <div class="cards">
           <article class="card">
             <div class="card-icon">❄️</div>
-            <h3>AC Not Cooling Repair</h3>
-            <p>Troubleshoot warm air from vents, frozen evaporator coils, weak airflow, or capacitor and refrigerant faults.</p>
+            <h3>Cooling Repair &amp; Emergency Care</h3>
+            <p>Troubleshoot warm air, frozen coils, or weak airflow, or get urgent cooling help when a breakdown happens.</p>
+            <div class="card-links">
+              <a href="./ac-not-cooling-repair.html">AC Not Cooling Repair</a>
+              <a href="./emergency-ac-repair.html">Emergency AC Repair</a>
+            </div>
             <a class="btn btn-secondary" href="./ac-not-cooling-repair.html">Read AC Not Cooling Guide →</a>
           </article>
           <article class="card">
-            <div class="card-icon">🚨</div>
-            <h3>Emergency AC Repair</h3>
-            <p>Know when to call 24/7 for urgent cooling help during extreme heat waves, leaks, or electrical shutoffs.</p>
-            <a class="btn btn-secondary" href="./emergency-ac-repair.html">Read Emergency AC Guide →</a>
+            <div class="card-icon">🌡️</div>
+            <h3>AC Setup, Heat Pumps &amp; Ductless</h3>
+            <p>Explore new central AC installation, mini-split ductless systems, heat pump repair/installation, and WiFi thermostats.</p>
+            <div class="card-links">
+              <a href="./ac-installation.html">AC Installation</a>
+              <a href="./ductless-hvac.html">Ductless HVAC</a>
+              <a href="./heat-pumps-repair.html">Heat Pumps Repair</a>
+              <a href="./heat-pumps-installation.html">Heat Pumps Installation</a>
+              <a href="./wifi-thermostats.html">WiFi Thermostats</a>
+            </div>
+            <a class="btn btn-secondary" href="./ac-installation.html">Explore AC Installation →</a>
           </article>
           <article class="card">
             <div class="card-icon">🛠️</div>
             <h3>HVAC Service Directory</h3>
             <p>Return to the main HVAC directory for air conditioning categories and 24/7 local call connection.</p>
+            <div class="card-links">
+              <a href="../air-conditioning.html">Air Conditioning Hub</a>
+              <a href="../../hvac.html">HVAC Near Me</a>
+            </div>
             <a class="btn btn-secondary" href="../../hvac.html">Back to HVAC Near Me →</a>
           </article>
         </div>
