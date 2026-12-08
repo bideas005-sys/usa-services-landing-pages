@@ -77,7 +77,9 @@
     .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy)}
     .mobile-drawer > a:last-child{border-bottom:none}
     .mobile-drawer > a.active{color:var(--blue)}
+    .mobile-sticky-call{display:none}
     .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 83% 15%,#2e628b 0,transparent 28%),linear-gradient(120deg,#10243a 0%,#173b5c 65%,#1c5276 100%);color:white;padding:68px 0 60px}.hero:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff18;border-radius:50%;right:-120px;bottom:-300px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}.hero-content{position:relative;z-index:1;max-width:780px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#bfe2fb;font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:#5bd39a;border-radius:50%;box-shadow:0 0 0 5px #5bd39a20}h1{font-size:clamp(34px,4.6vw,50px);line-height:1.1;letter-spacing:-1.6px;margin:16px 0 16px}.hero p{font-size:17.5px;color:#d8e6f1;max-width:700px;margin:0}.breadcrumb{font-size:12px;color:#a9bfd0;margin-bottom:12px}.breadcrumb a{color:#d4e5f2}
+    .dispatch-strip{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}.dispatch-pill{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:11px;background:#ffffff14;border:1px solid #ffffff2b;color:#fff;font-size:13px;font-weight:750;transition:.2s}.dispatch-pill:hover{background:#ffffff24;color:#ffbd70}
     section{padding:66px 0}.policy-section{background:var(--paper)}.policy-wrap{max-width:940px;margin:auto;display:grid;gap:20px}.policy-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:0 5px 20px #17365308}.policy-card h2{font-size:21px;color:var(--navy);margin:0 0 11px;letter-spacing:-.4px}.policy-card p{color:var(--muted);font-size:15px;margin:0 0 12px}.policy-card p:last-child{margin-bottom:0}.policy-card ul{padding-left:20px;margin:10px 0 0;color:#45586b;font-size:14.5px}.policy-card li{margin:7px 0}.policy-card a{color:var(--blue);font-weight:700}
     .callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.callout{background:linear-gradient(145deg,#10243a,#1b496d);color:white;border-radius:22px;padding:28px}.callout h3{font-size:22px;margin:0 0 12px}.callout p{font-size:14px;color:#d4e1eb}.callout .disclosure{border-top:1px solid #ffffff2b;padding-top:14px;margin-top:18px;font-size:12px;color:#b9ccda}.tips{padding:10px 0}.tips h3{color:var(--navy);font-size:22px;margin:0 0 15px}.tips ul{padding:0;list-style:none;display:grid;gap:13px}.tips li{display:flex;gap:11px;font-size:14.5px;color:#45586b}.check{width:23px;height:23px;flex:0 0 23px;border-radius:50%;background:#e7f5ed;color:var(--green);display:grid;place-items:center;font-weight:900}
     .faq{background:var(--paper)}.section-head{text-align:center;max-width:740px;margin:0 auto 34px}.kicker{color:var(--blue);font-size:12px;font-weight:850;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;letter-spacing:-1px;color:var(--navy);margin:10px 0 10px}.section-head p{color:var(--muted);margin:0;font-size:15.5px}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"−"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}
@@ -85,7 +87,7 @@
     footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     @media(max-width:980px){.links{gap:12px;font-size:13px}}
     @media(max-width:850px){.callout-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}section{padding:52px 0}.policy-card{padding:22px}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}section{padding:52px 0}.policy-card{padding:22px}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 10px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{display:flex;align-items:center;justify-content:center;gap:4px;padding:10px 6px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:12px;font-weight:850;text-align:center}}
   </style>
   <script type="application/ld+json">
   {
@@ -443,6 +445,11 @@
         <div class="eyebrow"><span class="dot"></span> TERMS OF USE &amp; INDEPENDENT PROVIDER TERMS</div>
         <h1>Terms of Service &amp; Dispatch Disclosures</h1>
         <p>These Terms of Service govern your access to and use of <strong>USA Home Services Dispatches</strong>, including our homeowner troubleshooting guides and 24/7 call-connection options for plumbing, HVAC, and electrical inquiries across supported U.S. service areas.</p>
+        <div class="dispatch-strip" aria-label="24/7 Service Dispatch Lines">
+          <a class="dispatch-pill" href="tel:+18449872008">🔧 Plumbing: (844) 987-2008</a>
+          <a class="dispatch-pill" href="tel:+18337262668">❄️ HVAC: (833) 726-2668</a>
+          <a class="dispatch-pill" href="tel:+18338591449">⚡ Electrical: (833) 859-1449</a>
+        </div>
       </div>
     </section>
 
@@ -450,7 +457,7 @@
       <div class="wrap policy-wrap">
         <article class="policy-card">
           <h2>1. Informational Resource &amp; Call-Connection Role</h2>
-          <p><strong>USA Home Services Dispatches</strong> operates as an informational homeowner directory and call-connection service. We publish general troubleshooting guides and display telephone numbers to help visitors connect with participating independent local contractors or call-routing partners across categories such as <a href="./plumbing.html">Plumbing Services</a>, <a href="./hvac.html">HVAC Services</a>, and <a href="./electrical.html">Electrical Services</a>.</p>
+          <p><strong>USA Home Services Dispatches</strong> operates as an informational homeowner directory and call-connection service. We publish general troubleshooting guides and display telephone numbers—Plumbing <a href="tel:+18449872008">(844) 987-2008</a>, HVAC <a href="tel:+18337262668">(833) 726-2668</a>, and Electrical <a href="tel:+18338591449">(833) 859-1449</a>—to help visitors connect with participating independent local contractors or call-routing partners across categories such as <a href="./plumbing.html">Plumbing Services</a>, <a href="./hvac.html">HVAC Services</a>, and <a href="./electrical.html">Electrical Services</a>.</p>
           <p>USA Home Services Dispatches is not a plumbing, heating, air conditioning, or electrical contracting company and does not directly perform on-site inspections, diagnostics, estimates, installations, or repairs.</p>
         </article>
 
@@ -572,6 +579,12 @@
       </div>
     </div>
   </footer>
+
+  <div class="mobile-sticky-call" aria-label="24/7 Quick Call Bar">
+    <a href="tel:+18449872008">🔧 Plumber</a>
+    <a href="tel:+18337262668">❄️ HVAC</a>
+    <a href="tel:+18338591449">⚡ Electrician</a>
+  </div>
 
   <script>
     document.getElementById("year").textContent = new Date().getFullYear();
