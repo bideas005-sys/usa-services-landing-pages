@@ -308,4 +308,10 @@
     <loc>https://usaservicesdispatcher.site/plumbing/water-heater-no-hot-water-leaking.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
+  <url>
+    <loc>https://usaservicesdispatcher.site/hvac/air-conditioning-system-maintenance.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
