@@ -38,7 +38,7 @@
     :root{--navy:#10243a;--navy2:#183653;--blue:#1769aa;--sky:#eaf4fb;--orange:#f39a35;--ink:#182536;--muted:#617184;--line:#e3eaf0;--paper:#f6f9fc;--white:#fff;--green:#19724b;--shadow:0 18px 45px rgba(16,36,58,.10);--radius:20px;--max:1160px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .topbar{background:var(--navy);color:#dce8f3;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
-    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0;box-shadow:0 7px 18px #1769aa35}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
     .links{display:flex;align-items:center;gap:14px;font-size:13.5px;font-weight:700;color:#425469;flex-shrink:0}
     .links > a,.nav-trigger{white-space:nowrap;display:inline-flex;align-items:center;gap:4px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
     .nav-item{position:relative;display:flex;align-items:center}
@@ -64,7 +64,7 @@
     .mobile-drawer{display:none;background:#fff;border-bottom:1px solid var(--line);padding:10px 15px 16px;box-shadow:0 14px 30px rgba(16,36,58,.08);max-height:80vh;overflow-y:auto}
     .mobile-drawer.open{display:block}
     .m-link-row{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #eef2f6}
-    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy)}
     .m-link-row > a.active{color:var(--blue)}
     .m-toggle{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--navy);font-size:12px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
     .m-sub{display:none;padding:4px 0 8px 14px;border-bottom:1px solid #eef2f6}
@@ -74,7 +74,7 @@
     .m-sub-label{display:flex;align-items:center;justify-content:space-between;padding:7px 6px;font-size:13px;font-weight:750;color:var(--navy)}
     .m-sub-nested{display:none;padding:2px 0 6px 12px}
     .m-sub-nested.open{display:block}
-    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy)}
     .mobile-drawer > a:last-child{border-bottom:none}
     .mobile-drawer > a.active{color:var(--blue)}
     .mobile-sticky-call{display:none}
@@ -95,9 +95,9 @@
     .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
     footer a:hover{color:#ffbd70}
     .copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:980px){.links{gap:10px;font-size:13px}}
+    @media(max-width:980px){.links{gap:12px;font-size:13px}}
     @media(max-width:850px){.callout-grid,.footer-grid{grid-template-columns:1fr}}
-    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px;flex-shrink:0}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.mobile-drawer{padding:8px 14px 18px}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
+    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
   </style>
   <script type="application/ld+json">
   {
@@ -322,11 +322,12 @@
             <a href="./electrical/safety-inspection.html">Safety Inspection<span>Home electrical &amp; hazard checks</span></a>
           </div>
         </div>
+        <a href="./blogs.html">Blogs</a>
         <a href="./about.html">About Us</a>
         <a href="./contact.html">Contact Us</a>
       </nav>
       <div class="nav-actions">
-        <a class="nav-cta" href="./index.html">Explore Services <span>→</span></a>
+        <a class="nav-cta" href="./terms.html">Terms of Service <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -443,6 +444,7 @@
         <a href="./electrical/safety-inspection.html">Safety Inspection</a>
       </div>
 
+      <a href="./blogs.html">Blogs</a>
       <a href="./about.html">About Us</a>
       <a href="./contact.html">Contact Us</a>
     </div>
@@ -547,7 +549,7 @@
           <h2>Explore Local Home Services &amp; Guides</h2>
           <p>Browse our plumbing, HVAC, and electrical pages or review our Terms of Service.</p>
         </div>
-        <a class="btn btn-primary" href="./index.html">Explore Services <span>→</span></a>
+        <a class="btn btn-primary" href="./index.html">Back to Homepage <span>→</span></a>
       </div>
     </section>
   </main>
@@ -662,9 +664,4 @@
   </script>
 </body>
 </html>
-```[cite: 7]
-
-<ElicitationsGroup message="Agar mazeed kuch update karna ho to batayein:">
-  <Elicitation label="terms.html update karein" query="Ab terms.html ka code share kar raha hoon, usko bhi update kar dein."/>
-  <Elicitation label="Koi aur page update karein" query="Kisi aur HTML page mein bhi Explore Services button ya mobile nav check karna hai."/>
 </ElicitationsGroup>
