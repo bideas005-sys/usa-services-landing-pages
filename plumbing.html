@@ -39,10 +39,11 @@
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .topbar{background:var(--navy);color:#dce8f3;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
     .topbar a{color:#ffbd70;font-weight:700}
-    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
-    .links{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:700;color:#425469}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0;box-shadow:0 7px 18px #1769aa35}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
+    .links{display:flex;align-items:center;gap:14px;font-size:13.5px;font-weight:700;color:#425469;flex-shrink:0}
+    .links > a,.nav-trigger{white-space:nowrap;display:inline-flex;align-items:center;gap:4px;padding:8px 2px}
     .nav-item{position:relative;display:flex;align-items:center}
-    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
+    .nav-trigger{cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
     .nav-trigger:hover,.nav-trigger.active,.links > a:hover,.links > a.active{color:var(--blue)}
     .caret{font-size:11px;opacity:.75;transition:transform .2s}
     .dropdown{position:absolute;top:100%;left:0;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
@@ -65,7 +66,7 @@
     .mobile-drawer{display:none;background:#fff;border-bottom:1px solid var(--line);padding:10px 15px 16px;box-shadow:0 14px 30px rgba(16,36,58,.08);max-height:80vh;overflow-y:auto}
     .mobile-drawer.open{display:block}
     .m-link-row{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #eef2f6}
-    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy)}
+    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .m-link-row > a.active{color:var(--blue)}
     .m-toggle{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--navy);font-size:12px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
     .m-sub{display:none;padding:4px 0 8px 14px;border-bottom:1px solid #eef2f6}
@@ -75,7 +76,7 @@
     .m-sub-label{display:flex;align-items:center;justify-content:space-between;padding:7px 6px;font-size:13px;font-weight:750;color:var(--navy)}
     .m-sub-nested{display:none;padding:2px 0 6px 12px}
     .m-sub-nested.open{display:block}
-    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy)}
+    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .mobile-drawer > a:last-child{border-bottom:none}
     .mobile-drawer > a.active{color:var(--blue)}
     .mobile-sticky-call{display:none}
@@ -99,9 +100,9 @@
     .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
     footer a:hover{color:#ffbd70}
     .copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:980px){.links{gap:12px;font-size:13px}}
+    @media(max-width:980px){.links{gap:10px;font-size:13px}}
     @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
+    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px;flex-shrink:0}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.mobile-drawer{padding:8px 14px 18px}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
   </style>
   <script type="application/ld+json">
   {
@@ -215,136 +216,136 @@
   </div>
   <header><div class="wrap nav">
     <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">☰</button>
-    <a class="brand" href="/" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
+    <a class="brand" href="./index.html" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
     <nav class="links" aria-label="Main navigation">
-        <a href="./index.html">Home</a>
-        <div class="nav-item">
-          <a class="nav-trigger active" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
-          <div class="dropdown" aria-label="Plumbing sub-services">
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Plumbing Services sub-pages">
-                <a href="./plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
-                <a href="./plumbing/plumbing-services/plumbing-inspection.html">Plumbing Inspection<span>Home &amp; system checkups</span></a>
-                <a href="./plumbing/plumbing-services/plumbing-fixtures.html">Plumbing Fixtures<span>Faucets, sinks, toilets &amp; valves</span></a>
-                <a href="./plumbing/plumbing-services/garbage-disposal.html">Garbage Disposal<span>Jams, leaks &amp; unit replacement</span></a>
-                <a href="./plumbing/plumbing-services/leak-repair.html">Leak Repair<span>Supply, under-sink &amp; wall leaks</span></a>
-                <a href="./plumbing/plumbing-services/plumbing-repair.html">Plumbing Repair<span>Everyday pipe &amp; valve fixes</span></a>
-                <a href="./plumbing/plumbing-services/emergency-plumber.html">Emergency Plumber<span>Urgent water &amp; pipe issues</span></a>
-                <a href="./plumbing/plumbing-services/water-drain-and-gas-lines.html">Water, Drain &amp; Gas Lines<span>Main supply, drains &amp; gas line safety</span></a>
-              </div>
+      <a href="./index.html">Home</a>
+      <div class="nav-item">
+        <a class="nav-trigger active" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Plumbing sub-services">
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
             </div>
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Drain and Sewer sub-pages">
-                <a href="./plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
-                <a href="./plumbing/drain-and-sewer/sewer-camera-inspection.html">Sewer Camera Inspection<span>Video line diagnostics</span></a>
-                <a href="./plumbing/drain-and-sewer/drain-cleaning.html">Drain Cleaning<span>Slow &amp; blocked household drains</span></a>
-                <a href="./plumbing/drain-and-sewer/snaking-vs-hydro-jetting.html">Snaking vs. Hydro Jetting<span>Comparing clearing methods</span></a>
-                <a href="./plumbing/drain-and-sewer/sewer-line-repair-des-moines-ia.html">Sewer Line Repair Des Moines, IA<span>Local Des Moines sewer service guide</span></a>
-                <a href="./plumbing/drain-and-sewer/hydro-jetting.html">Hydro Jetting<span>High-pressure drain &amp; line cleaning</span></a>
-              </div>
+            <div class="flyout" aria-label="Plumbing Services sub-pages">
+              <a href="./plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
+              <a href="./plumbing/plumbing-services/plumbing-inspection.html">Plumbing Inspection<span>Home &amp; system checkups</span></a>
+              <a href="./plumbing/plumbing-services/plumbing-fixtures.html">Plumbing Fixtures<span>Faucets, sinks, toilets &amp; valves</span></a>
+              <a href="./plumbing/plumbing-services/garbage-disposal.html">Garbage Disposal<span>Jams, leaks &amp; unit replacement</span></a>
+              <a href="./plumbing/plumbing-services/leak-repair.html">Leak Repair<span>Supply, under-sink &amp; wall leaks</span></a>
+              <a href="./plumbing/plumbing-services/plumbing-repair.html">Plumbing Repair<span>Everyday pipe &amp; valve fixes</span></a>
+              <a href="./plumbing/plumbing-services/emergency-plumber.html">Emergency Plumber<span>Urgent water &amp; pipe issues</span></a>
+              <a href="./plumbing/plumbing-services/water-drain-and-gas-lines.html">Water, Drain &amp; Gas Lines<span>Main supply, drains &amp; gas line safety</span></a>
             </div>
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Water Quality sub-pages">
-                <a href="./plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
-                <a href="./plumbing/water-quality/water-softeners.html">Water Softeners<span>Hard water &amp; scale reduction</span></a>
-                <a href="./plumbing/water-quality/water-treatment.html">Water Treatment<span>Testing &amp; tailored water care</span></a>
-              </div>
-            </div>
-            <a href="./plumbing/tank-style-water-heaters.html">Tank Style Water Heaters<span>Standard tank storage water heaters</span></a>
-            <a href="./plumbing/tankless-water-heaters.html">Tankless Water Heaters<span>On-demand hot water systems</span></a>
-            <a href="./plumbing/kitchen-and-bath.html">Kitchen &amp; Bath<span>Sink, tub, shower &amp; remodeling plumbing</span></a>
-            <a href="./plumbing/sump-pumps.html">Sump Pumps<span>Basement &amp; crawlspace water protection</span></a>
           </div>
-        </div>
-        <div class="nav-item">
-          <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
-          <div class="dropdown" aria-label="HVAC sub-services">
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Air Conditioning sub-pages">
-                <a href="./hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
-                <a href="./hvac/air-conditioning/ac-tune-up-maintenance.html">AC Tune-Up &amp; Maintenance<span>Seasonal AC care</span></a>
-                <a href="./hvac/air-conditioning/emergency-ac-repair.html">Emergency AC Repair<span>Urgent cooling help</span></a>
-                <a href="./hvac/air-conditioning/ac-installation.html">AC Installation<span>New central AC setup</span></a>
-                <a href="./hvac/air-conditioning/ductless-hvac.html">Ductless HVAC<span>Mini-split cooling &amp; heating</span></a>
-                <a href="./hvac/air-conditioning/heat-pumps-repair.html">Heat Pumps Repair<span>Heat pump fault checks</span></a>
-                <a href="./hvac/air-conditioning/heat-pumps-installation.html">Heat Pumps Installation<span>New heat pump systems</span></a>
-                <a href="./hvac/air-conditioning/wifi-thermostats.html">WiFi Thermostats<span>Smart temperature controls</span></a>
-              </div>
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
             </div>
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Heating sub-pages">
-                <a href="./hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
-                <a href="./hvac/heating/heating-service.html">Heating Service<span>Routine heating checkups</span></a>
-                <a href="./hvac/heating/heating-installation.html">Heating Installation<span>New heating equipment</span></a>
-                <a href="./hvac/heating/emergency-heating-repair.html">Emergency Heating Repair<span>Urgent no-heat help</span></a>
-                <a href="./hvac/heating/boilers.html">Boilers<span>Hydronic &amp; boiler systems</span></a>
-                <a href="./hvac/heating/furnace-repair.html">Furnace Repair<span>Ignition, airflow &amp; furnace faults</span></a>
-                <a href="./hvac/heating/furnace-installation.html">Furnace Installation<span>New furnace setup</span></a>
-                <a href="./hvac/heating/furnace-maintenance.html">Furnace Maintenance<span>Annual furnace tune-ups</span></a>
-              </div>
+            <div class="flyout" aria-label="Drain and Sewer sub-pages">
+              <a href="./plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
+              <a href="./plumbing/drain-and-sewer/sewer-camera-inspection.html">Sewer Camera Inspection<span>Video line diagnostics</span></a>
+              <a href="./plumbing/drain-and-sewer/drain-cleaning.html">Drain Cleaning<span>Slow &amp; blocked household drains</span></a>
+              <a href="./plumbing/drain-and-sewer/snaking-vs-hydro-jetting.html">Snaking vs. Hydro Jetting<span>Comparing clearing methods</span></a>
+              <a href="./plumbing/drain-and-sewer/sewer-line-repair-des-moines-ia.html">Sewer Line Repair Des Moines, IA<span>Local Des Moines sewer service guide</span></a>
+              <a href="./plumbing/drain-and-sewer/hydro-jetting.html">Hydro Jetting<span>High-pressure drain &amp; line cleaning</span></a>
             </div>
-            <div class="sub-item">
-              <div class="sub-row">
-                <a href="./hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
-              </div>
-              <div class="flyout" aria-label="Indoor Air sub-pages">
-                <a href="./hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
-                <a href="./hvac/indoor-air/airflow-testing.html">Airflow Testing<span>Static pressure &amp; vent airflow</span></a>
-                <a href="./hvac/indoor-air/freon-leak-detection.html">Freon Leak Detection<span>Refrigerant leak checks</span></a>
-                <a href="./hvac/indoor-air/zone-control.html">Zone Control<span>Multi-zone room dampers</span></a>
-                <a href="./hvac/indoor-air/uv-lights.html">UV Lights<span>HVAC coil &amp; air purification</span></a>
-              </div>
-            </div>
-            <a href="./hvac/geothermal-hvac.html">Geothermal HVAC<span>Ground-source heating &amp; cooling</span></a>
           </div>
-        </div>
-        <div class="nav-item">
-          <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
-          <div class="dropdown" aria-label="Electrical sub-services">
-            <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
-            <a href="./electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
-            <a href="./electrical/home-generator-installation.html">Home Generator Installation<span>Standby backup power setup</span></a>
-            <a href="./electrical/home-generator-repair.html">Home Generator Repair<span>Generator diagnostics &amp; upkeep</span></a>
-            <a href="./electrical/ev-charging-station-installation.html">EV Charging Station Installation<span>Home electric vehicle chargers</span></a>
-            <a href="./electrical/home-surge-protectors.html">Home Surge Protectors<span>Panel &amp; whole-home surge protection</span></a>
-            <a href="./electrical/circuit-breaker-repair-and-replacement.html">Circuit Breaker Repair &amp; Replacement<span>Tripping breakers &amp; panel safety</span></a>
-            <a href="./electrical/jellyfish-lighting.html">Jellyfish Lighting<span>Architectural permanent roofline lights</span></a>
-            <a href="./electrical/solar-panels.html">Solar Panels<span>Residential solar &amp; electrical tie-ins</span></a>
-            <a href="./electrical/home-automation-systems.html">Home Automation Systems<span>Smart home electrical &amp; controls</span></a>
-            <a href="./electrical/safety-inspection.html">Safety Inspection<span>Home electrical &amp; hazard checks</span></a>
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+            </div>
+            <div class="flyout" aria-label="Water Quality sub-pages">
+              <a href="./plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
+              <a href="./plumbing/water-quality/water-softeners.html">Water Softeners<span>Hard water &amp; scale reduction</span></a>
+              <a href="./plumbing/water-quality/water-treatment.html">Water Treatment<span>Testing &amp; tailored water care</span></a>
+            </div>
           </div>
+          <a href="./plumbing/tank-style-water-heaters.html">Tank Style Water Heaters<span>Standard tank storage water heaters</span></a>
+          <a href="./plumbing/tankless-water-heaters.html">Tankless Water Heaters<span>On-demand hot water systems</span></a>
+          <a href="./plumbing/kitchen-and-bath.html">Kitchen &amp; Bath<span>Sink, tub, shower &amp; remodeling plumbing</span></a>
+          <a href="./plumbing/sump-pumps.html">Sump Pumps<span>Basement &amp; crawlspace water protection</span></a>
         </div>
-        <a href="./blogs.html">Blogs</a>
-        <a href="./about.html">About Us</a>
-        <a href="./contact.html">Contact Us</a>
-      </nav>
+      </div>
+      <div class="nav-item">
+        <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="HVAC sub-services">
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+            </div>
+            <div class="flyout" aria-label="Air Conditioning sub-pages">
+              <a href="./hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
+              <a href="./hvac/air-conditioning/ac-tune-up-maintenance.html">AC Tune-Up &amp; Maintenance<span>Seasonal AC care</span></a>
+              <a href="./hvac/air-conditioning/emergency-ac-repair.html">Emergency AC Repair<span>Urgent cooling help</span></a>
+              <a href="./hvac/air-conditioning/ac-installation.html">AC Installation<span>New central AC setup</span></a>
+              <a href="./hvac/air-conditioning/ductless-hvac.html">Ductless HVAC<span>Mini-split cooling &amp; heating</span></a>
+              <a href="./hvac/air-conditioning/heat-pumps-repair.html">Heat Pumps Repair<span>Heat pump fault checks</span></a>
+              <a href="./hvac/air-conditioning/heat-pumps-installation.html">Heat Pumps Installation<span>New heat pump systems</span></a>
+              <a href="./hvac/air-conditioning/wifi-thermostats.html">WiFi Thermostats<span>Smart temperature controls</span></a>
+            </div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+            </div>
+            <div class="flyout" aria-label="Heating sub-pages">
+              <a href="./hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
+              <a href="./hvac/heating/heating-service.html">Heating Service<span>Routine heating checkups</span></a>
+              <a href="./hvac/heating/heating-installation.html">Heating Installation<span>New heating equipment</span></a>
+              <a href="./hvac/heating/emergency-heating-repair.html">Emergency Heating Repair<span>Urgent no-heat help</span></a>
+              <a href="./hvac/heating/boilers.html">Boilers<span>Hydronic &amp; boiler systems</span></a>
+              <a href="./hvac/heating/furnace-repair.html">Furnace Repair<span>Ignition, airflow &amp; furnace faults</span></a>
+              <a href="./hvac/heating/furnace-installation.html">Furnace Installation<span>New furnace setup</span></a>
+              <a href="./hvac/heating/furnace-maintenance.html">Furnace Maintenance<span>Annual furnace tune-ups</span></a>
+            </div>
+          </div>
+          <div class="sub-item">
+            <div class="sub-row">
+              <a href="./hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
+              <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+            </div>
+            <div class="flyout" aria-label="Indoor Air sub-pages">
+              <a href="./hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
+              <a href="./hvac/indoor-air/airflow-testing.html">Airflow Testing<span>Static pressure &amp; vent airflow</span></a>
+              <a href="./hvac/indoor-air/freon-leak-detection.html">Freon Leak Detection<span>Refrigerant leak checks</span></a>
+              <a href="./hvac/indoor-air/zone-control.html">Zone Control<span>Multi-zone room dampers</span></a>
+              <a href="./hvac/indoor-air/uv-lights.html">UV Lights<span>HVAC coil &amp; air purification</span></a>
+            </div>
+          </div>
+          <a href="./hvac/geothermal-hvac.html">Geothermal HVAC<span>Ground-source heating &amp; cooling</span></a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+        <div class="dropdown" aria-label="Electrical sub-services">
+          <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
+          <a href="./electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
+          <a href="./electrical/home-generator-installation.html">Home Generator Installation<span>Standby backup power setup</span></a>
+          <a href="./electrical/home-generator-repair.html">Home Generator Repair<span>Generator diagnostics &amp; upkeep</span></a>
+          <a href="./electrical/ev-charging-station-installation.html">EV Charging Station Installation<span>Home electric vehicle chargers</span></a>
+          <a href="./electrical/home-surge-protectors.html">Home Surge Protectors<span>Panel &amp; whole-home surge protection</span></a>
+          <a href="./electrical/circuit-breaker-repair-and-replacement.html">Circuit Breaker Repair &amp; Replacement<span>Tripping breakers &amp; panel safety</span></a>
+          <a href="./electrical/jellyfish-lighting.html">Jellyfish Lighting<span>Architectural permanent roofline lights</span></a>
+          <a href="./electrical/solar-panels.html">Solar Panels<span>Residential solar &amp; electrical tie-ins</span></a>
+          <a href="./electrical/home-automation-systems.html">Home Automation Systems<span>Smart home electrical &amp; controls</span></a>
+          <a href="./electrical/safety-inspection.html">Safety Inspection<span>Home electrical &amp; hazard checks</span></a>
+        </div>
+      </div>
+      <a href="./blogs.html">Blogs</a>
+      <a href="./about.html">About Us</a>
+      <a href="./contact.html">Contact Us</a>
+    </nav>
     <div class="nav-actions">
       <a class="nav-cta" href="tel:+18449872008">Call (844) 987-2008 <span>→</span></a>
     </div>
   </div>
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-    <a href="/">Home</a>
+    <a href="./index.html">Home</a>
 
     <div class="m-link-row">
       <a class="active" href="./plumbing.html">Plumbing Near Me</a>
@@ -466,7 +467,7 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="breadcrumb"><a href="/">Home</a> / Plumbing Near Me</div>
+          <div class="breadcrumb"><a href="./index.html">Home</a> / Plumbing Near Me</div>
           <div class="eyebrow"><span class="dot"></span> 24/7 RESIDENTIAL PLUMBING DISPATCH &amp; GUIDES</div>
           <h1>24/7 Plumber &amp; Residential Plumbing Help: Leaks, Drains &amp; Water Heaters</h1>
           <p>Dealing with a burst or leaking pipe, a slow or backing-up drain, or a water heater with no hot water or active leaks? Review safe first steps and troubleshooting guides below, or call 24/7 to check availability with an independent local plumber in your U.S. ZIP code.</p>
@@ -477,7 +478,7 @@
           <div class="hero-note">Independent local plumbers · Service availability varies by ZIP code · Confirm estimates directly</div>
         </div>
         <div class="hero-card">
-          <img class="hero-visual-img" src="images/plumbing-hero.webp" alt="Plumber inspecting residential water supply pipes and shut-off valves" width="600" height="360" loading="eager">
+          <img class="hero-visual-img" src="./images/plumbing-hero.webp" alt="Plumber inspecting residential water supply pipes and shut-off valves" width="600" height="360" loading="eager">
           <div class="hero-card-body"><strong>Shut off water first if a leak is active</strong><p>Locate your fixture or main water shut-off valve if safe to reach, note affected fixtures or water heater symptoms, and confirm fees upfront.</p></div>
         </div>
       </div>
@@ -551,7 +552,7 @@
         <div class="cards">
           <article class="card"><div class="card-icon">❄️</div><h3>HVAC Service Directory</h3><p>Explore warm AC and frozen coil checks, furnace no-ignition troubleshooting, and tune-up vs. replacement guides.</p><a class="btn btn-secondary" href="./hvac.html">Visit HVAC Directory →</a></article>
           <article class="card"><div class="card-icon">⚡</div><h3>Electrical Service Directory</h3><p>Review tripping circuit breaker guides, dead GFCI outlet checks, and flickering light troubleshooting.</p><a class="btn btn-secondary" href="./electrical.html">Visit Electrical Directory →</a></article>
-          <article class="card"><div class="card-icon">⌂</div><h3>Home Services Directory</h3><p>Return to the homepage to browse all available residential service categories and guides.</p><a class="btn btn-secondary" href="/">Visit Homepage →</a></article>
+          <article class="card"><div class="card-icon">⌂</div><h3>Home Services Directory</h3><p>Return to the homepage to browse all available residential service categories and guides.</p><a class="btn btn-secondary" href="./index.html">Visit Homepage →</a></article>
         </div>
       </div>
     </section>
@@ -582,7 +583,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="footer-brand" href="./index.html" aria-label="USA Home Services Dispatches home"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
+          <a class="footer-brand" href="./index.html"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
           <p>Home services troubleshooting resources and 24/7 call-connection options for independent local contractors across supported U.S. locations.</p>
         </div>
         <div>
@@ -618,9 +619,7 @@
       </div>
     </div>
   </footer>
-```[cite: 7, 8]
 
-*(Note: Aapke `plumbing.html` mein agar koi alag plumbing dispatch phone number ya CSS/script pehle se maujood hai, to use apni file ke mutabiq barkarar rakhein; aur agar aap `plumbing.html` ka full code paste karenge to main usmein direct set kar dunga.)*
   <div class="mobile-sticky-call" aria-label="24/7 Plumbing Quick Call Bar">
     <a href="tel:+18449872008">🔧 Call Plumber: (844) 987-2008</a>
   </div>
