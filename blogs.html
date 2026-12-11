@@ -85,10 +85,9 @@
     .cat-bar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}.cat-chip{display:inline-flex;align-items:center;padding:8px 14px;border-radius:10px;background:#fff;border:1px solid var(--line);color:var(--navy);font-size:13.5px;font-weight:750}.cat-chip:hover{border-color:var(--blue);color:var(--blue);background:var(--sky)}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}.final p a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
     footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:980px){.links{gap:12px;font-size:13px}}
-    @media(max-width:850px){.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.cards{grid-template-columns:1fr}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
-  </style>
+@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+</style>
 </head>
 <body>
   <div class="topbar">
@@ -396,99 +395,43 @@
   </main>
 
   <footer>
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <a class="footer-brand" href="index.html"><img class="brand-logo" src="images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
-          <p>Home services troubleshooting resources and category guides for homeowners across Plumbing, HVAC, and Electrical topics.</p>
-        </div>
-        <div>
-          <h4>Service Categories</h4>
-          <div class="foot-links">
-            <a href="plumbing.html">Plumbing Near Me</a>
-            <a href="hvac.html">HVAC Near Me</a>
-            <a href="electrical.html">Electrician Near Me</a>
-            <a href="blogs.html">Blogs</a>
-          </div>
-        </div>
-        <div>
-          <h4>Company &amp; Help</h4>
-          <div class="foot-links">
-            <a href="index.html">Homepage</a>
-            <a href="index.html#how-it-works">How It Works</a>
-            <a href="about.html">About Us</a>
-            <a href="faq.html">FAQ</a>
-          </div>
-        </div>
-        <div>
-          <h4>Support &amp; Legal</h4>
-          <div class="foot-links">
-            <a href="contact.html">Contact Us</a>
-            <a href="privacy.html">Privacy Policy</a>
-            <a href="terms.html">Terms of Service</a>
-            <a href="blogs.html">All Guides</a>
-          </div>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="/"><img class="brand-logo" src="images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
+        <p>Home services troubleshooting resources and 24/7 call-connection options for independent local contractors across supported U.S. locations.</p>
+      </div>
+      <div>
+        <h4>Service Categories</h4>
+        <div class="foot-links">
+          <a href="plumbing.html">Plumbing Near Me</a>
+          <a href="hvac.html">HVAC Near Me</a>
+          <a href="electrical.html">Electrician Near Me</a>
+          <a href="blogs.html">Blogs</a>
         </div>
       </div>
-      <div class="copyright">
-        <span>© <span id="year">2026</span> USA Home Services Dispatches. All rights reserved.</span>
-        <span>Independent local provider referral and call-connection directory.</span>
+      <div>
+        <h4>Company &amp; Help</h4>
+        <div class="foot-links">
+          <a href="/">Homepage</a>
+          <a href="/#how-it-works">How It Works</a>
+          <a href="about.html">About Us</a>
+          <a href="faq.html">FAQ</a>
+        </div>
+      </div>
+      <div>
+        <h4>Support &amp; Legal</h4>
+        <div class="foot-links">
+          <a href="contact.html">Contact Us</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="blogs.html">All Guides</a>
+        </div>
       </div>
     </div>
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-    document.addEventListener('DOMContentLoaded', function () {
-      var menuBtn = document.getElementById('menuToggle');
-      var mobileDrawer = document.getElementById('mobileDrawer');
-      if (menuBtn && mobileDrawer) {
-        menuBtn.addEventListener('click', function (e) {
-          e.stopPropagation();
-          var isOpen = mobileDrawer.classList.toggle('open');
-          menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-        mobileDrawer.addEventListener('click', function (e) { e.stopPropagation(); });
-        mobileDrawer.querySelectorAll('a').forEach(function (a) {
-          a.addEventListener('click', function () {
-            mobileDrawer.classList.remove('open');
-            menuBtn.setAttribute('aria-expanded', 'false');
-          });
-        });
-      }
-      document.querySelectorAll('.m-toggle').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var row = btn.closest('.m-link-row, .m-sub-label');
-          if (!row || !row.nextElementSibling) return;
-          var panel = row.nextElementSibling;
-          var isOpen = panel.classList.toggle('open');
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
-      document.querySelectorAll('.sub-btn').forEach(function (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var subItem = btn.closest('.sub-item');
-          if (!subItem) return;
-          var isOpen = subItem.classList.toggle('open');
-          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-        });
-      });
-      document.addEventListener('click', function () {
-        if (mobileDrawer && mobileDrawer.classList.contains('open')) {
-          mobileDrawer.classList.remove('open');
-          if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
-        }
-        document.querySelectorAll('.sub-item.open').forEach(function (item) {
-          item.classList.remove('open');
-          var b = item.querySelector('.sub-btn');
-          if (b) b.setAttribute('aria-expanded', 'false');
-        });
-      });
-    });
-  </script>
-</body>
-</html>
+    <div class="copyright">
+      <span>© <span id="year">2026</span> USA Home Services Dispatches. All rights reserved.</span>
+      <span>Independent local provider referral and call-connection directory.</span>
+    </div>
+  </div>
+</footer>
