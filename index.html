@@ -54,9 +54,10 @@
     .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}
     .brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0;box-shadow:0 7px 18px #1769aa35}
     .brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
-    .links{display:flex;align-items:center;gap:18px;font-size:14px;font-weight:700;color:#425469}
+    .links{display:flex;align-items:center;gap:14px;font-size:13.5px;font-weight:700;color:#425469;flex-shrink:0}
+    .links > a,.nav-trigger{white-space:nowrap;display:inline-flex;align-items:center;gap:4px;padding:8px 2px}
     .nav-item{position:relative;display:flex;align-items:center}
-    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
+    .nav-trigger{cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
     .nav-trigger:hover,.nav-trigger.active,.links > a:hover,.links > a.active{color:var(--blue)}
     .caret{font-size:11px;opacity:.75;transition:transform .2s}
     .dropdown{position:absolute;top:100%;left:0;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
@@ -82,7 +83,7 @@
     .mobile-drawer{display:none;background:#fff;border-bottom:1px solid var(--line);padding:10px 15px 16px;box-shadow:0 14px 30px rgba(16,36,58,.08);max-height:80vh;overflow-y:auto}
     .mobile-drawer.open{display:block}
     .m-link-row{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #eef2f6}
-    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy)}
+    .m-link-row > a{flex:1;padding:10px 6px;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .m-link-row > a.active{color:var(--blue)}
     .m-toggle{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--navy);font-size:12px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
     .m-sub{display:none;padding:4px 0 8px 14px;border-bottom:1px solid #eef2f6}
@@ -92,7 +93,7 @@
     .m-sub-label{display:flex;align-items:center;justify-content:space-between;padding:7px 6px;font-size:13px;font-weight:750;color:var(--navy)}
     .m-sub-nested{display:none;padding:2px 0 6px 12px}
     .m-sub-nested.open{display:block}
-    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy)}
+    .mobile-drawer > a{display:block;padding:10px 6px;border-bottom:1px solid #eef2f6;font-size:14px;font-weight:750;color:var(--navy);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
     .mobile-drawer > a:last-child{border-bottom:none}
     .mobile-drawer > a.active{color:var(--blue)}
     .mobile-sticky-call{display:none}
@@ -184,9 +185,9 @@
     .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
     footer a:hover{color:#ffbd70}
     .copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:980px){.links{gap:12px;font-size:13px}}
-    @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
+    @media(max-width:980px){.links{gap:10px;font-size:13px}}
+    @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-panel{max-width:580px}.trust-grid,.cards,.how-grid,.guide-grid,.why-grid{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px;flex-shrink:0}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.mobile-drawer{padding:8px 14px 18px}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.cta-box{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
   </style>
   <script type="application/ld+json">
   {
@@ -310,7 +311,7 @@
   <header>
     <div class="wrap nav">
       <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">☰</button>
-      <a class="brand" href="/" aria-label="USA Home Services Dispatches home">
+      <a class="brand" href="./index.html" aria-label="USA Home Services Dispatches home">
         <img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo">
         <span>USA HOME SERVICES<small>DISPATCHES</small></span>
       </a>
@@ -442,7 +443,7 @@
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-      <a class="active" href="/">Home</a>
+      <a class="active" href="./index.html">Home</a>
 
       <div class="m-link-row">
         <a href="./plumbing.html">Plumbing Near Me</a>
@@ -558,7 +559,6 @@
       <a href="./blogs.html">Blogs</a>
       <a href="./about.html">About Us</a>
       <a href="./contact.html">Contact Us</a>
-      <a href="./blogs.html">Blogs</a>
       <a href="#services">Explore Services</a>
     </div>
   </header>
@@ -780,9 +780,6 @@
       </div>
     </div>
   </footer>
-```[cite: 7, 8, 9]
-
-*(Note: Aapke `index.html` mein agar koi specific phone number ya CSS/script pehle se maujood hai, to use apni file ke mutabiq barkarar rakhein; aur agar aap `index.html` ka full code paste karenge to main uske andar bhi ye exact header aur footer set kar dunga.)*
 
   <div class="mobile-sticky-call" aria-label="24/7 HVAC Quick Call Bar">
     <a href="tel:+18337262668">❄️ Call HVAC Pro: (833) 726-2668</a>
@@ -853,4 +850,10 @@
   </script>
 </body>
 </html>
-```[cite: 8]
+```[cite: 3, 4, 5]
+
+### Verification Steps
+1. **Desktop header check:** `index.html` kholein aur dekhein ke navigation links (`Home`, `Plumbing Near Me`, `HVAC Near Me`, `Electrician Near Me`, `Blogs`, `About Us`, `Contact Us`) ek hi row mein fit hain aur wrap nahi ho rahe[cite: 3, 5].
+2. **Mobile & footer check:** `375px` width par `☰` drawer aur footer mein `Blogs` link (`./blogs.html`) check karein; click karne par sahi target open hona chahiye[cite: 3, 5].
+
+Agli kaun si file share ya update karni hai?
