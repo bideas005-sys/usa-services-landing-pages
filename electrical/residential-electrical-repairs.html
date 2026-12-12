@@ -103,8 +103,31 @@
     .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
     footer a:hover{color:#ffbd70}
     .copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+    @media(max-width:850px){.hero-grid,.process-grid,.guide-grid,.cards,.callout-grid,.footer-grid{grid-template-columns:1fr}}
+    @media(max-width:620px){
+      body{overflow-x:hidden;padding-bottom:68px}
+      .wrap{width:min(100% - 24px,var(--max))}
+      .topbar .wrap{justify-content:center;text-align:center}
+      .nav{min-height:64px;gap:8px}
+      .links{display:none}
+      .menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}
+      .brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}
+      .brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .brand-logo{width:34px;height:34px;border-radius:10px}
+      .nav-actions{gap:6px}
+      .nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}
+      .mobile-drawer{padding:8px 14px 18px}
+      .hero{padding:52px 0}
+      .hero p{font-size:16px}
+      .hero-actions .btn{width:100%}
+      section{padding:55px 0}
+      .final .wrap{align-items:flex-start;flex-direction:column}
+      .footer-grid{grid-template-columns:1fr}
+      .copyright{display:block}
+      .copyright span{display:block;margin-top:7px}
+      .mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:8px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}
+      .mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 8px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:12.5px;font-weight:850;line-height:1.2;text-align:center;white-space:nowrap}
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -524,7 +547,7 @@
               </tr>
               <tr>
                 <td><strong>Dead wall outlets or lost room power</strong></td>
-                <td>Tripped GFCI receptacle or upstream GFCI breaker, loose wire connection on an upstream outlet/junction box, or a tripped standard breaker.</td>
+                <td>Tripped GFCI receptacle or GFCI breaker, loose wire connection on an upstream outlet/junction box, or a tripped standard breaker.</td>
                 <td>Reset any tripped GFCI outlets and check the panel once. If outlets remain dead or loose/worn, have an electrician inspect connections and replace faulty receptacles—or review <a href="./outlets-and-switches.html">outlets and switches</a>.</td>
               </tr>
               <tr>
@@ -749,5 +772,73 @@
       </div>
     </div>
   </footer>
+
+  <div class="mobile-sticky-call" aria-label="24/7 Electrician Quick Call Bar">
+    <a href="tel:+18338591449">⚡ Call Electrician: (833) 859-1449</a>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.addEventListener('DOMContentLoaded', function () {
+      var menuBtn = document.getElementById('menuToggle');
+      var mobileDrawer = document.getElementById('mobileDrawer');
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var isOpen = mobileDrawer.classList.toggle('open');
+          menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        mobileDrawer.addEventListener('click', function (e) { e.stopPropagation(); });
+        mobileDrawer.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function () {
+            mobileDrawer.classList.remove('open');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+      document.querySelectorAll('.m-toggle').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var row = btn.closest('.m-link-row, .m-sub-label');
+          if (!row || !row.nextElementSibling) return;
+          var panel = row.nextElementSibling;
+          var isOpen = panel.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+      document.querySelectorAll('.sub-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          var subItem = btn.closest('.sub-item');
+          if (!subItem) return;
+          var isOpen = subItem.classList.toggle('open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+      });
+      document.addEventListener('click', function () {
+        if (mobileDrawer && mobileDrawer.classList.contains('open')) {
+          mobileDrawer.classList.remove('open');
+          if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+        }
+        document.querySelectorAll('.sub-item.open').forEach(function (item) {
+          item.classList.remove('open');
+          var b = item.querySelector('.sub-btn');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          if (typeof gtag === 'function') {
+            gtag('event', 'phone_call_click', {
+              phone_number: link.getAttribute('href').replace('tel:', ''),
+              page_path: window.location.pathname
+            });
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
