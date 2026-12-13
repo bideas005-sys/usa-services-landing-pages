@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 470" role="img" aria-labelledby="t d">
+  <title id="t">How to spot and reset a tripped circuit breaker</title>
+  <desc id="d">Three circuit breakers side by side showing the ON position, a tripped breaker resting in the middle, and the OFF position. To reset, push the tripped handle firmly to OFF, then back to ON.</desc>
+  <rect width="600" height="470" fill="#ffffff"/>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <text x="300" y="34" text-anchor="middle" font-size="22" font-weight="800" fill="#10243a">Spotting a tripped breaker</text>
+  <g>
+    <rect x="50" y="64" width="140" height="230" rx="14" fill="#2b3640"/>
+    <rect x="80" y="104" width="80" height="150" rx="8" fill="#1b232b"/>
+    <rect x="100" y="112" width="40" height="58" rx="6" fill="#e8eef3"/>
+    <text x="120" y="318" text-anchor="middle" font-size="18" font-weight="900" fill="#19724b">ON</text>
+    <text x="120" y="340" text-anchor="middle" font-size="13" fill="#45586b">handle all the way</text>
+    <text x="120" y="356" text-anchor="middle" font-size="13" fill="#45586b">toward ON</text>
+  </g>
+  <g>
+    <rect x="230" y="64" width="140" height="230" rx="14" fill="#2b3640" stroke="#f39a35" stroke-width="5"/>
+    <rect x="260" y="104" width="80" height="150" rx="8" fill="#1b232b"/>
+    <rect x="280" y="150" width="40" height="58" rx="6" fill="#f39a35"/>
+    <text x="300" y="318" text-anchor="middle" font-size="18" font-weight="900" fill="#d17a12">TRIPPED</text>
+    <text x="300" y="340" text-anchor="middle" font-size="13" fill="#45586b">stuck in the middle,</text>
+    <text x="300" y="356" text-anchor="middle" font-size="13" fill="#45586b">sometimes with a red or orange flag</text>
+  </g>
+  <g>
+    <rect x="410" y="64" width="140" height="230" rx="14" fill="#2b3640"/>
+    <rect x="440" y="104" width="80" height="150" rx="8" fill="#1b232b"/>
+    <rect x="460" y="188" width="40" height="58" rx="6" fill="#e8eef3"/>
+    <text x="480" y="318" text-anchor="middle" font-size="18" font-weight="900" fill="#c0392b">OFF</text>
+    <text x="480" y="340" text-anchor="middle" font-size="13" fill="#45586b">handle all the way</text>
+    <text x="480" y="356" text-anchor="middle" font-size="13" fill="#45586b">toward OFF</text>
+  </g>
+  <rect x="40" y="378" width="520" height="80" rx="14" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+  <text x="300" y="406" text-anchor="middle" font-size="16" font-weight="800" fill="#10243a">To reset: unplug what was running, push the handle firmly to OFF,</text>
+  <text x="300" y="428" text-anchor="middle" font-size="16" font-weight="800" fill="#10243a">then back to ON.</text>
+  <text x="300" y="449" text-anchor="middle" font-size="14" font-weight="700" fill="#c0392b">If it trips again right away, leave it OFF and call an electrician.</text>
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-labelledby="t d">
+  <title id="t">Where the furnace air filter goes and which way it faces</title>
+  <desc id="d">Side view of an upflow furnace. Return air from the house flows through the return duct, through the filter slot next to the furnace, up through the blower and out the supply duct as warm air. The arrow printed on the filter frame should point toward the furnace.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1769aa"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d35400"/></marker></defs>
+  <rect width="600" height="440" fill="#ffffff"/>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+  <text x="300" y="28" text-anchor="middle" font-size="22" font-weight="800" fill="#10243a">Where your furnace filter usually goes</text>
+  <rect x="330" y="70" width="150" height="44" fill="#dfe6ec" stroke="#5d6d7c" stroke-width="2"/>
+  <text x="405" y="97" text-anchor="middle" font-size="13" font-weight="800" fill="#10243a">SUPPLY DUCT</text>
+  <rect x="330" y="114" width="150" height="250" rx="6" fill="#c9d3dc" stroke="#5d6d7c" stroke-width="2.5"/>
+  <text x="405" y="190" text-anchor="middle" font-size="16" font-weight="800" fill="#10243a">FURNACE</text>
+  <circle cx="405" cy="290" r="38" fill="#e8eef3" stroke="#5d6d7c" stroke-width="2"/>
+  <text x="405" y="295" text-anchor="middle" font-size="12" font-weight="800" fill="#5d6d7c">BLOWER</text>
+  <rect x="70" y="300" width="230" height="64" fill="#dfe6ec" stroke="#5d6d7c" stroke-width="2"/>
+  <text x="150" y="388" text-anchor="middle" font-size="13" font-weight="800" fill="#10243a">RETURN DUCT</text>
+  <text x="150" y="406" text-anchor="middle" font-size="13" fill="#45586b">(air coming back from the house)</text>
+  <rect x="300" y="292" width="30" height="80" rx="3" fill="#f3e3c4" stroke="#b8660f" stroke-width="3"/>
+  <path d="M300 302 H330 M300 312 H330 M300 322 H330 M300 332 H330 M300 342 H330 M300 352 H330 M300 362 H330" stroke="#d9b36c" stroke-width="1.5"/>
+  <line x1="95" y1="332" x2="280" y2="332" stroke="#1769aa" stroke-width="5" marker-end="url(#a)"/>
+  <path d="M352 270 V 140" stroke="#d35400" stroke-width="5" marker-end="url(#r)" fill="none"/>
+  <path d="M405 68 V 60" stroke="#d35400" stroke-width="5" marker-end="url(#r)"/>
+  <text x="420" y="64" font-size="13" font-weight="700" fill="#d35400">Warm air to rooms</text>
+  <line x1="315" y1="290" x2="230" y2="220" stroke="#b8660f" stroke-width="2"/>
+  <rect x="22" y="172" width="296" height="56" rx="10" fill="#fff8ed" stroke="#f5dfbd" stroke-width="2"/>
+  <text x="170" y="195" text-anchor="middle" font-size="15" font-weight="800" fill="#74501f">Filter slot</text>
+  <text x="170" y="216" text-anchor="middle" font-size="13" fill="#74501f">Arrow on the frame points toward the furnace</text>
+  <text x="300" y="428" text-anchor="middle" font-size="13.5" fill="#45586b">Some homes have the filter behind a return grille on a wall or ceiling instead.</text>
+  </g>
+</svg>

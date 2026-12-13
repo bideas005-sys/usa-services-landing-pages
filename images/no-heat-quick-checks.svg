@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 690" role="img" aria-labelledby="t d">
+  <title id="t">Five quick no-heat checks before calling for heating repair</title>
+  <desc id="d">Illustrated checklist: thermostat set to heat, breaker and furnace power switch on, furnace door panel closed, air filter not clogged, and outdoor vent pipes clear of snow.</desc>
+  <rect width="600" height="690" fill="#ffffff"/>
+  <text x="300" y="40" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="24" font-weight="800" fill="#10243a">5 quick checks when the heat stops</text>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+    <!-- 1 thermostat -->
+    <rect x="40" y="78" width="110" height="88" rx="16" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+    <rect x="60" y="94" width="70" height="56" rx="10" fill="#10243a"/>
+    <text x="95" y="117" text-anchor="middle" font-size="12" font-weight="800" fill="#7fd6a6">HEAT</text>
+    <text x="95" y="140" text-anchor="middle" font-size="18" font-weight="800" fill="#ffffff">70°</text>
+    <circle cx="40" cy="78" r="15" fill="#f39a35"/><text x="40" y="84" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">1</text>
+    <text x="175" y="108" font-size="20" font-weight="800" fill="#10243a">Thermostat set to HEAT</text>
+    <text x="175" y="133" font-size="15" fill="#45586b">Set it a few degrees above room temperature.</text>
+    <text x="175" y="153" font-size="15" fill="#45586b">Blank screen? Try fresh batteries.</text>
+    <!-- 2 breaker + switch -->
+    <rect x="40" y="198" width="110" height="88" rx="16" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+    <rect x="58" y="214" width="34" height="56" rx="6" fill="#ffffff" stroke="#8597a8" stroke-width="2"/>
+    <rect x="69" y="224" width="12" height="18" rx="3" fill="#19724b"/>
+    <text x="75" y="262" text-anchor="middle" font-size="9" font-weight="800" fill="#19724b">ON</text>
+    <rect x="102" y="214" width="32" height="56" rx="4" fill="#dfe6ec" stroke="#8597a8" stroke-width="2"/>
+    <rect x="108" y="222" width="20" height="10" rx="2" fill="#5d6d7c"/><rect x="108" y="238" width="20" height="10" rx="2" fill="#c0392b"/><rect x="108" y="254" width="20" height="10" rx="2" fill="#5d6d7c"/>
+    <circle cx="40" cy="198" r="15" fill="#f39a35"/><text x="40" y="204" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">2</text>
+    <text x="175" y="228" font-size="20" font-weight="800" fill="#10243a">Breaker &amp; furnace switch ON</text>
+    <text x="175" y="253" font-size="15" fill="#45586b">Look for a tripped breaker, and the light-style</text>
+    <text x="175" y="273" font-size="15" fill="#45586b">switch on or near the furnace.</text>
+    <!-- 3 door panel -->
+    <rect x="40" y="318" width="110" height="88" rx="16" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+    <rect x="68" y="328" width="54" height="70" rx="4" fill="#c9d3dc" stroke="#5d6d7c" stroke-width="2"/>
+    <rect x="72" y="364" width="46" height="30" rx="2" fill="#e8eef3" stroke="#5d6d7c" stroke-width="1.5"/>
+    <rect x="90" y="340" width="10" height="8" rx="2" fill="#f39a35"/>
+    <circle cx="40" cy="318" r="15" fill="#f39a35"/><text x="40" y="324" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">3</text>
+    <text x="175" y="348" font-size="20" font-weight="800" fill="#10243a">Furnace door panel closed tight</text>
+    <text x="175" y="373" font-size="15" fill="#45586b">A safety switch keeps the furnace off if the</text>
+    <text x="175" y="393" font-size="15" fill="#45586b">blower door isn't fully seated.</text>
+    <!-- 4 filter -->
+    <rect x="40" y="438" width="110" height="88" rx="16" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+    <rect x="62" y="452" width="66" height="60" rx="3" fill="#b9aa92" stroke="#7a6a52" stroke-width="2"/>
+    <path d="M62 467 H128 M62 482 H128 M62 497 H128 M78 452 V512 M95 452 V512 M112 452 V512" stroke="#7a6a52" stroke-width="1.5"/>
+    <circle cx="40" cy="438" r="15" fill="#f39a35"/><text x="40" y="444" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">4</text>
+    <text x="175" y="468" font-size="20" font-weight="800" fill="#10243a">Air filter not clogged</text>
+    <text x="175" y="493" font-size="15" fill="#45586b">A packed filter can make the furnace overheat</text>
+    <text x="175" y="513" font-size="15" fill="#45586b">and shut itself off.</text>
+    <!-- 5 vent pipes -->
+    <rect x="40" y="558" width="110" height="88" rx="16" fill="#f6f9fc" stroke="#d5e1eb" stroke-width="2"/>
+    <rect x="56" y="566" width="14" height="72" fill="#c08a5b"/>
+    <rect x="70" y="580" width="52" height="14" rx="3" fill="#ffffff" stroke="#8597a8" stroke-width="2"/>
+    <rect x="70" y="604" width="52" height="14" rx="3" fill="#ffffff" stroke="#8597a8" stroke-width="2"/>
+    <path d="M70 640 Q 90 612 112 628 Q 128 618 142 640 Z" fill="#eaf4fb" stroke="#bcd3e6" stroke-width="2"/>
+    <circle cx="40" cy="558" r="15" fill="#f39a35"/><text x="40" y="564" text-anchor="middle" font-size="16" font-weight="900" fill="#fff">5</text>
+    <text x="175" y="588" font-size="20" font-weight="800" fill="#10243a">Outdoor vent pipes clear</text>
+    <text x="175" y="613" font-size="15" fill="#45586b">On high-efficiency furnaces, snow or ice over</text>
+    <text x="175" y="633" font-size="15" fill="#45586b">the white pipes outside can stop the heat.</text>
+    <text x="300" y="678" text-anchor="middle" font-size="15" font-weight="800" fill="#c0392b">Smell gas or hear a CO alarm? Skip the checks. Get out and call 911.</text>
+  </g>
+</svg>
