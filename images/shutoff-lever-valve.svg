@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" role="img" aria-labelledby="t d">
+  <title id="t">Lever handle (ball) water shut-off valve, open and closed</title>
+  <desc id="d">Diagram of a lever ball valve. When the handle lines up with the pipe the water is on. Turn it a quarter turn so the handle crosses the pipe to shut the water off.</desc>
+  <defs>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c3ced8"/><stop offset=".5" stop-color="#9aa9b8"/><stop offset="1" stop-color="#7d8c9b"/></linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b36c"/><stop offset="1" stop-color="#a47e3f"/></linearGradient>
+  </defs>
+  <rect width="400" height="360" fill="#ffffff"/>
+  <text x="200" y="32" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="800" fill="#10243a">Lever handle (ball) valve</text>
+  <!-- OPEN -->
+  <rect x="20" y="95" width="230" height="26" rx="5" fill="url(#pipe)"/>
+  <rect x="92" y="86" width="66" height="44" rx="9" fill="url(#brass)" stroke="#8a6d3b" stroke-width="2"/>
+  <rect x="122" y="99" width="116" height="18" rx="9" fill="#e2a72e" stroke="#a47e3f" stroke-width="2"/>
+  <circle cx="125" cy="108" r="7" fill="#8a6d3b"/>
+  <text x="266" y="102" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="900" fill="#19724b">OPEN</text>
+  <text x="266" y="122" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#45586b">handle in line</text>
+  <text x="266" y="139" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#45586b">with the pipe</text>
+  <!-- CLOSED -->
+  <rect x="20" y="245" width="230" height="26" rx="5" fill="url(#pipe)"/>
+  <rect x="92" y="236" width="66" height="44" rx="9" fill="url(#brass)" stroke="#8a6d3b" stroke-width="2"/>
+  <rect x="116" y="166" width="18" height="96" rx="9" fill="#e2a72e" stroke="#a47e3f" stroke-width="2"/>
+  <circle cx="125" cy="258" r="7" fill="#8a6d3b"/>
+  <path d="M190 200 A 60 60 0 0 0 150 180" fill="none" stroke="#f39a35" stroke-width="4" stroke-linecap="round"/>
+  <path d="M146 172 L148 190 L160 182 z" fill="#f39a35"/>
+  <text x="196" y="205" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#b8660f">90°</text>
+  <text x="266" y="252" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="900" fill="#c0392b">CLOSED</text>
+  <text x="266" y="272" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#45586b">handle across</text>
+  <text x="266" y="289" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" fill="#45586b">the pipe</text>
+  <text x="200" y="322" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="800" fill="#10243a">A quarter turn (90°) shuts it off</text>
+  <text x="200" y="343" text-anchor="middle" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13.5" fill="#45586b">No need to force it past the stop.</text>
+</svg>
