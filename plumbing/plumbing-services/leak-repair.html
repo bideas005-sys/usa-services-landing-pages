@@ -160,6 +160,32 @@
     /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
+    /* ===== added content blocks (Dec 2026 update) ===== */
+    .updated-note{font-size:12px;color:#9fb6c8;margin-top:10px}
+    .xg-alt{background:var(--paper)}
+    .xg-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .xg-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .xg-card h3{font-size:18px;color:var(--navy);margin:0 0 10px;line-height:1.3}
+    .xg-card p{font-size:14.5px;color:var(--muted);margin:0 0 10px}.xg-card p:last-child{margin-bottom:0}
+    .xg-card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--muted)}
+    .xg-card a,.xg-prose a,.xg-table td a,.xg-note a{color:var(--blue);font-weight:700}
+    .xg-prose{max-width:860px;margin:0 auto}.xg-prose p{color:#45586b;font-size:15.5px;margin:0 0 14px}
+    .xg-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px}
+    .xg-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}
+    .xg-table th{background:var(--navy);color:#fff;padding:14px 16px;font-weight:750}
+    .xg-table td{padding:14px 16px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}
+    .xg-table tr:last-child td{border-bottom:none}.xg-table strong{color:var(--navy)}
+    .xg-note{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:18px 20px;color:#74501f;font-size:14px;margin-top:22px;line-height:1.6}.xg-note strong{color:#694315}
+    .xg-fig{margin:26px auto 0}.xg-fig img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:16px}
+    .xg-fig figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:10px}
+    .xg-split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    .sources-section{padding:40px 0;border-top:1px solid var(--line)}
+    .sources{max-width:860px;margin:auto}.sources h2{font-size:20px;margin:0 0 12px;color:var(--navy)}
+    .sources ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:13.5px;color:var(--muted)}.sources a{color:var(--blue);font-weight:700}
+    .faq-group{max-width:860px;margin:30px auto 12px;font-size:19px;color:var(--navy)}
+    @media(max-width:850px){.xg-grid,.xg-split{grid-template-columns:1fr}}
+    .xg-card ul + p{margin-top:12px}
+    @media(max-width:620px){.xg-card{padding:20px}.xg-table th,.xg-table td{padding:11px 10px;font-size:13.5px}}
   </style>
   <script type="application/ld+json">
   {
@@ -175,6 +201,20 @@
           "@type": "WebSite",
           "name": "USA Home Services Dispatches",
           "url": "https://usaservicesdispatcher.site/"
+        },
+        "dateModified": "2026-12-13",
+        "author": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "url": "https://usaservicesdispatcher.site/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://usaservicesdispatcher.site/images/logo.webp"
+          }
         }
       },
       {
@@ -231,6 +271,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Call (844) 987-2008 anytime to check local plumbing availability in your U.S. ZIP code. Diagnostic fees, repair quotes, and service terms depend on participating independent plumbing contractors in your area."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I tell if I have a hidden water leak?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Turn off every faucet and water-using appliance, then check your water meter. If the reading changes or the leak indicator spins over the next hour, water is escaping somewhere. Stains, musty smells, warm spots on the floor and a sudden jump in your water bill are other clues."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will my pipes freeze if I keep the heat on?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Keeping the heat on helps a lot, but pipes in exterior walls, unheated garages, crawlspaces and attics can still freeze in a hard cold snap. Opening sink cabinets on outside walls and letting a faucet drip gives those pipes extra protection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I let my faucets drip when it’s freezing?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "On the coldest nights, letting a faucet on an outside wall drip slowly can help prevent a freeze, because moving water is less likely to freeze. Combine it with opening cabinet doors so warm room air can reach the pipes."
             }
           }
         ]
@@ -514,6 +578,7 @@
             <a class="btn btn-secondary" href="#leak-steps">First-Step Leak Checks</a>
           </div>
           <div class="hero-note">Independent local plumbers · Coverage varies by ZIP code · Confirm pricing directly</div>
+          <div class="updated-note">Last updated: December 13, 2026 · Frozen-pipe guidance based on the International Code Council and Maine Emergency Management Agency</div>
         </div>
         <div class="hero-card">
           <img class="hero-visual-img" src="../../images/leak-repair.webp" alt="Plumber inspecting and repairing a leaking water pipe and shutoff fitting" width="600" height="360" loading="eager">
@@ -624,6 +689,85 @@
       </div>
     </section>
 
+    <section id="frozen-pipes" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">WINTER LEAKS</div>
+          <h2>Frozen Pipes: Where They Happen and How to Stop a Burst</h2>
+          <p>A lot of winter leak calls start as a frozen pipe. Knowing where pipes freeze first lets you protect them before the cold snap.</p>
+        </div>
+        <figure class="xg-fig" style="max-width:560px">
+          <img src="../../images/frozen-pipe-risk-spots.svg" alt="House cross-section marking where pipes are most likely to freeze: exterior walls, sink cabinets on outside walls, where the water line enters the foundation, attic, crawlspace, unheated garage and outdoor hose spigots" width="600" height="590" loading="lazy">
+          <figcaption>Illustration: the spots where pipes usually freeze first.</figcaption>
+        </figure>
+        <div class="xg-grid">
+          <article class="xg-card">
+            <h3>🛡️ Before it freezes</h3>
+            <ul><li>Open kitchen and bathroom cabinet doors on outside walls so warm air reaches the pipes.</li><li>Let a faucet on an outside wall drip during the coldest nights.</li><li>Keep the heat on, even if you&rsquo;re away.</li><li>Disconnect garden hoses and shut off outdoor spigots from inside if you have a shut-off.</li></ul>
+          </article>
+          <article class="xg-card">
+            <h3>🧊 If a pipe is frozen</h3>
+            <ul><li>A faucet that gives only a trickle in freezing weather usually means a frozen pipe. Likely spots are exterior walls and where the water line comes in through the foundation (<a href="https://www.iccsafe.org/wp-content/uploads/BSM_Water_Safety_Winter_Brochure_lores.pdf" target="_blank" rel="noopener">International Code Council</a>).</li><li>Leave the faucet open and warm the pipe with a hair dryer, a space heater kept away from anything flammable, or hot, wet towels.</li><li><strong>Never use a torch or any open flame</strong> (<a href="https://www.maine.gov/mema/maine-prepares/home-preparedness/preventing-thawing-frozen-pipes" target="_blank" rel="noopener">Maine Emergency Management Agency</a>).</li><li>Check your other faucets. If one pipe froze, others may have too.</li></ul>
+          </article>
+        </div>
+        <div class="xg-note"><strong>Can&rsquo;t find or reach the frozen section?</strong> Call a licensed plumber rather than opening walls yourself (<a href="https://www.iccsafe.org/wp-content/uploads/BSM_Water_Safety_Winter_Brochure_lores.pdf" target="_blank" rel="noopener">International Code Council</a>). If the pipe has already split, shut off the main valve <em>before</em> it thaws. Our <a href="./emergency-plumber.html">emergency plumber guide</a> shows how to find it.</div>
+
+      </div>
+    </section>
+
+    <section id="hidden-leak-test">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">DO-IT-YOURSELF TEST</div>
+          <h2>How to Check for a Hidden Leak Using Your Water Meter</h2>
+          <p>Higher water bills but no visible drip? Your water meter can tell you in about an hour whether water is escaping somewhere.</p>
+        </div>
+        <div class="xg-grid">
+          <article class="xg-card">
+            <h3>1️⃣ Stop all water use</h3>
+            <p>Make sure nobody runs water, and that the dishwasher, washing machine, ice maker and irrigation are off.</p>
+          </article>
+          <article class="xg-card">
+            <h3>2️⃣ Read the meter</h3>
+            <p>Find your meter (often near the curb or where the line enters the house). Many have a small triangle or dial that spins even with tiny flows. Write down the reading or snap a photo.</p>
+          </article>
+          <article class="xg-card">
+            <h3>3️⃣ Wait an hour, then look again</h3>
+            <p>If the numbers moved or the leak indicator is spinning, water is going somewhere. A running toilet is the most common culprit: add a few drops of food coloring to the tank and wait 15 minutes without flushing. Color in the bowl means the flapper is leaking.</p>
+          </article>
+          <article class="xg-card">
+            <h3>4️⃣ Narrow it down</h3>
+            <p>Close your main shut-off valve and watch the meter again. If it still moves, the leak may be in the service line between the meter and your house. If it stops, the leak is inside the home and it&rsquo;s time for <a href="./plumbing-inspection.html">professional leak detection</a>.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="hidden-leak-signs" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">WARNING SIGNS</div>
+          <h2>Signs of a Leak Inside a Wall, Ceiling or Floor</h2>
+          
+        </div>
+        <div class="xg-table-wrap">
+          <table class="xg-table">
+            <thead><tr><th>What You Notice</th><th>What It Could Mean</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Yellow or brown stains</strong> on a ceiling, or paint that bubbles or peels</td><td>A slow leak from a pipe, toilet or shower above</td></tr>
+              <tr><td><strong>A musty smell</strong> or mold along baseboards</td><td>Moisture trapped behind the wall for a while</td></tr>
+              <tr><td><strong>A warm spot on the floor</strong>, especially on a concrete slab</td><td>Possible hot-water line leak under the slab</td></tr>
+              <tr><td><strong>The sound of running water</strong> when everything is off</td><td>A supply line or toilet leaking somewhere in the house</td></tr>
+              <tr><td><strong>Warped flooring</strong> or loose tiles near a bathroom or kitchen</td><td>Water slowly seeping under the floor covering</td></tr>
+              <tr><td><strong>A water bill that jumps</strong> without a change in habits</td><td>Hidden leak, running toilet or a leak in the service line</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
@@ -731,6 +875,30 @@
             <summary>Can I call 24/7 to check local plumber availability for leak repair?</summary>
             <p>Yes. Call <a href="tel:+18449872008">(844) 987-2008</a> anytime to check local plumbing availability in your U.S. ZIP code. Diagnostic fees, repair quotes, and service terms depend on participating independent plumbing contractors in your area.</p>
           </details>
+          <details>
+            <summary>How can I tell if I have a hidden water leak?</summary>
+            <p>Turn off every faucet and water-using appliance, then check your water meter. If the reading changes or the leak indicator spins over the next hour, water is escaping somewhere. Stains, musty smells, warm spots on the floor and a sudden jump in your water bill are other clues.</p>
+          </details>
+          <details>
+            <summary>Will my pipes freeze if I keep the heat on?</summary>
+            <p>Keeping the heat on helps a lot, but pipes in exterior walls, unheated garages, crawlspaces and attics can still freeze in a hard cold snap. Opening sink cabinets on outside walls and letting a faucet drip gives those pipes extra protection.</p>
+          </details>
+          <details>
+            <summary>Should I let my faucets drip when it&rsquo;s freezing?</summary>
+            <p>On the coldest nights, letting a faucet on an outside wall drip slowly can help prevent a freeze, because moving water is less likely to freeze. Combine it with opening cabinet doors so warm room air can reach the pipes.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <div class="wrap">
+        <div class="sources">
+          <h2>Sources &amp; Further Reading</h2>
+          <ul>
+            <li><a href="https://www.iccsafe.org/wp-content/uploads/BSM_Water_Safety_Winter_Brochure_lores.pdf" target="_blank" rel="noopener">Water Safety Tips for the Winter</a>, International Code Council</li>
+            <li><a href="https://www.maine.gov/mema/maine-prepares/home-preparedness/preventing-thawing-frozen-pipes" target="_blank" rel="noopener">Preventing or Thawing Frozen Water Pipes</a>, Maine Emergency Management Agency</li>
+          </ul>
         </div>
       </div>
     </section>
