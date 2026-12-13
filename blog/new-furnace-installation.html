@@ -154,19 +154,102 @@
     /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
+    /* ===== added content blocks (Dec 2026 update) ===== */
+    .updated-note{font-size:12px;color:#9fb6c8;margin-top:10px}
+    .xg-alt{background:var(--paper)}
+    .xg-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .xg-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .xg-card h3{font-size:18px;color:var(--navy);margin:0 0 10px;line-height:1.3}
+    .xg-card p{font-size:14.5px;color:var(--muted);margin:0 0 10px}.xg-card p:last-child{margin-bottom:0}
+    .xg-card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--muted)}
+    .xg-card a,.xg-prose a,.xg-table td a,.xg-note a{color:var(--blue);font-weight:700}
+    .xg-prose{max-width:860px;margin:0 auto}.xg-prose p{color:#45586b;font-size:15.5px;margin:0 0 14px}
+    .xg-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px}
+    .xg-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}
+    .xg-table th{background:var(--navy);color:#fff;padding:14px 16px;font-weight:750}
+    .xg-table td{padding:14px 16px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}
+    .xg-table tr:last-child td{border-bottom:none}.xg-table strong{color:var(--navy)}
+    .xg-note{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:18px 20px;color:#74501f;font-size:14px;margin-top:22px;line-height:1.6}.xg-note strong{color:#694315}
+    .xg-fig{margin:26px auto 0}.xg-fig img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:16px}
+    .xg-fig figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:10px}
+    .xg-split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    .sources-section{padding:40px 0;border-top:1px solid var(--line)}
+    .sources{max-width:860px;margin:auto}.sources h2{font-size:20px;margin:0 0 12px;color:var(--navy)}
+    .sources ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:13.5px;color:var(--muted)}.sources a{color:var(--blue);font-weight:700}
+    .faq-group{max-width:860px;margin:30px auto 12px;font-size:19px;color:var(--navy)}
+    @media(max-width:850px){.xg-grid,.xg-split{grid-template-columns:1fr}}
+    .xg-card ul + p{margin-top:12px}
+    @media(max-width:620px){.xg-card{padding:20px}.xg-table th,.xg-table td{padding:11px 10px;font-size:13.5px}}
+    .faq{background:var(--paper)}.faq-list{max-width:860px;margin:auto;display:grid;gap:12px}details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:#fff}summary{cursor:pointer;font-weight:800;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:15px;font-size:15.5px}summary::-webkit-details-marker{display:none}summary:after{content:"+";color:var(--blue);font-size:20px;line-height:1}details[open] summary:after{content:"\2212"}details p{color:var(--muted);font-size:14.5px;margin:12px 0 0;line-height:1.65}details p a{color:var(--blue);font-weight:700}
+    .article-body .xg-table-wrap{margin:8px 0 20px}.article-body .xg-fig{margin:18px auto 22px}
   </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "New Furnace Installation: What Homeowners Should Plan Before Upgrading",
-    "url": "https://usaservicesdispatcher.site/blog/new-furnace-installation.html",
-    "description": "Complete guide to new furnace installation: when to replace vs. repair, sizing, AFUE efficiency, ductwork, permits, and 24/7 HVAC help.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "USA Home Services Dispatches",
-      "url": "https://usaservicesdispatcher.site/"
-    }
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "New Furnace Installation: What Homeowners Should Plan Before Upgrading",
+        "url": "https://usaservicesdispatcher.site/blog/new-furnace-installation.html",
+        "description": "Complete guide to new furnace installation: when to replace vs. repair, sizing, AFUE efficiency, ductwork, permits, and 24/7 HVAC help.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "USA Home Services Dispatches",
+          "url": "https://usaservicesdispatcher.site/"
+        },
+        "dateModified": "2026-12-13",
+        "author": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "url": "https://usaservicesdispatcher.site/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://usaservicesdispatcher.site/images/logo.webp"
+          }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does a new furnace installation take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A simple like-for-like replacement is usually finished in a single day. Changing from an 80% to a 90%+ furnace, switching fuel types or modifying ductwork can add time, so ask your contractor for an expected schedule."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is a 90%+ AFUE furnace worth the extra cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on your climate, fuel prices and how long you plan to stay. In colder areas with long heating seasons, the fuel savings add up faster. Factor in any new venting and condensate drain the higher-efficiency model needs."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What size furnace do I need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It should be based on a heating load calculation, often called Manual J, that looks at your insulation, windows, air leakage and layout, not just square footage or the size of your old unit. An oversized furnace short-cycles and wears out faster."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a permit to replace my furnace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In many areas, yes. Gas and venting work usually needs a permit and inspection. Ask your contractor whether they pull the permit and whether the final inspection is included in the price."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -443,6 +526,7 @@
           <a class="btn btn-primary" href="tel:+18337262668">Call 24/7 Dispatch: (833) 726-2668 <span>→</span></a>
           <a class="btn btn-secondary" href="../blogs.html">All Blog Articles</a>
         </div>
+        <div class="updated-note">Last updated: December 13, 2026 · Based on guidance from the U.S. Department of Energy, Minnesota Department of Commerce and CDC</div>
       </div>
     </section>
 
@@ -475,6 +559,65 @@
           <li>Manufacturer equipment warranty registration details and contractor labor warranty terms.</li>
         </ul>
 
+
+        <h2>4. How Long Does a Furnace Usually Last?</h2>
+        <p>Most furnaces last somewhere around 15 to 20 years. Units in leaky, poorly insulated homes run harder and tend to wear out sooner, and skipped maintenance can shorten that life too (<a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Minnesota Department of Commerce</a>). Age alone isn&rsquo;t a reason to replace a furnace that runs well, but it should change how you think about big repair bills.</p>
+        <p>A practical rule some energy programs use: if a repair would cost about 25% or more of the price of a new furnace and the unit is getting older, replacing it may be the better long-term value (<a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Minnesota Department of Commerce</a>). When in doubt, ask the contractor for both a repair quote and a replacement estimate so you can compare them side by side.</p>
+
+        <h2>5. Understanding AFUE: 80% vs. 90%+ Furnaces</h2>
+        <p>AFUE, or annual fuel utilization efficiency, tells you how much of the fuel a furnace burns actually ends up as heat in your home. New furnaces must display their AFUE so you can compare models (<a href="https://www.energy.gov/energysaver/furnaces-and-boilers" target="_blank" rel="noopener">U.S. Department of Energy</a>). A standard furnace is around 80% AFUE, while high-efficiency condensing furnaces reach roughly 90% to 98.5% by pulling extra heat out of the exhaust with a second heat exchanger (<a href="https://www.energy.gov/energysaver/furnaces-and-boilers" target="_blank" rel="noopener">U.S. Department of Energy</a>).</p>
+        <figure class="xg-fig" style="max-width:720px">
+          <img src="../images/furnace-venting-80-vs-90.svg" alt="Comparison diagram: an 80 percent AFUE furnace venting through a metal flue to the chimney, and a 90 percent plus condensing furnace venting through two PVC pipes in the side wall with a condensate drain" width="640" height="450" loading="lazy">
+          <figcaption>Illustration: the two main furnace types vent very differently, and that affects installation cost.</figcaption>
+        </figure>
+        <div class="xg-table-wrap">
+          <table class="xg-table">
+            <thead><tr><th></th><th>Standard (~80% AFUE)</th><th>Condensing (90%+ AFUE)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Venting</strong></td><td>Metal flue to a chimney or through the roof</td><td>Two plastic (PVC) pipes, usually through a side wall</td></tr>
+              <tr><td><strong>Condensate drain</strong></td><td>Not needed</td><td>Needed: drains to a floor drain or a small pump</td></tr>
+              <tr><td><strong>Upfront cost</strong></td><td>Lower</td><td>Higher, especially if new venting has to be run</td></tr>
+              <tr><td><strong>Operating cost</strong></td><td>Higher fuel use</td><td>Lower fuel use, especially in cold climates</td></tr>
+              <tr><td><strong>Good fit for</strong></td><td>Mild climates, or homes where new venting is hard to route</td><td>Colder climates and longer heating seasons</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Switching from one type to the other usually means changing the venting, so make sure it&rsquo;s spelled out in your quote. Rebates and tax credits for high-efficiency equipment change often, so ask your installer what&rsquo;s currently available in your area.</p>
+
+        <h2>6. Single-Stage, Two-Stage or Modulating?</h2>
+        <p>Beyond efficiency, furnaces differ in how they deliver heat:</p>
+        <ul>
+          <li><strong>Single-stage</strong> furnaces are either fully on or off. They cost the least but can feel a bit blasty, with bigger temperature swings.</li>
+          <li><strong>Two-stage</strong> furnaces run on a lower setting most of the time and switch to high on the coldest days. Expect quieter operation and more even temperatures.</li>
+          <li><strong>Modulating</strong> furnaces adjust in small steps to match exactly what the house needs. They&rsquo;re the most comfortable and the most expensive.</li>
+        </ul>
+        <p>Pairing a multi-stage furnace with a variable-speed blower and a well-designed duct system is what really makes the comfort difference. If some rooms are always cold, have the ducts checked with <a href="../hvac/indoor-air/airflow-testing.html">airflow testing</a> before you assume a bigger furnace is the answer.</p>
+
+        <h2>7. Why a Real Load Calculation Matters</h2>
+        <p>The most common installation mistake is sizing a new furnace by the old one&rsquo;s label or by square footage alone. Insulation, windows, air leaks and even which way the house faces all change how much heat it needs. Many contractors use an industry method called <strong>Manual J</strong> to calculate the heating load room by room.</p>
+        <p>An oversized furnace heats the house in short bursts, shuts off, then starts again. That short cycling wears out parts faster and leaves rooms uneven. An undersized one runs nonstop on cold nights and still can&rsquo;t keep up. It&rsquo;s fair to ask every contractor, &ldquo;How did you size this unit?&rdquo;</p>
+
+        <h2>8. What Happens on Installation Day</h2>
+        <ul>
+          <li>The old furnace is disconnected from gas, power and ductwork and removed from the home.</li>
+          <li>The new unit is set in place and connected to the gas line, electrical supply, ductwork and thermostat.</li>
+          <li>Venting is installed or updated, plus a condensate drain for high-efficiency models.</li>
+          <li>The technician starts the system, checks gas pressure and combustion, tests safety controls and confirms airflow.</li>
+          <li>Any required permit inspection is scheduled, and you should get the warranty paperwork and a quick walkthrough.</li>
+        </ul>
+        <p>Most straightforward swaps are done in a day. Jobs that change fuel type, venting or ductwork can take longer.</p>
+
+        <h2>9. Questions to Ask Before You Sign</h2>
+        <ul>
+          <li>Did you do a load calculation, and can I see the result?</li>
+          <li>What AFUE and staging does this model have, and why is it right for my home?</li>
+          <li>Does the price include new venting, a condensate pump, a thermostat, permits and haul-away of the old unit?</li>
+          <li>Who pulls the permit, and is a final inspection included?</li>
+          <li>What&rsquo;s the manufacturer warranty, what&rsquo;s your labor warranty, and do I need to register the unit?</li>
+          <li>Do you recommend a carbon monoxide detector near the bedrooms? (The CDC recommends one near every sleeping area (<a href="https://www.cdc.gov/carbon-monoxide/about/index.html" target="_blank" rel="noopener">CDC</a>).)</li>
+        </ul>
+
         <div class="note-box">
           <strong>Safety &amp; Provider Note:</strong> Never attempt DIY gas, flue, or high-voltage furnace wiring work. If you smell gas, turn off the appliance/gas supply safely from outside or away from ignition sources and contact your gas utility or emergency services immediately. USA Home Services Dispatches connects callers with independent local contractors; availability, permits, and pricing are confirmed directly with the responding provider.
         </div>
@@ -482,6 +625,46 @@
         <p>You can also explore our main <a href="../hvac/heating/furnace-installation.html">Furnace Installation</a> page or check the <a href="../faq.html">FAQ</a> for quick answers.</p>
       </div>
     </article>
+
+    <section class="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
+          <h2>New Furnace Installation FAQ</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>How long does a new furnace installation take?</summary>
+            <p>A simple like-for-like replacement is usually finished in a single day. Changing from an 80% to a 90%+ furnace, switching fuel types or modifying ductwork can add time, so ask your contractor for an expected schedule.</p>
+          </details>
+          <details>
+            <summary>Is a 90%+ AFUE furnace worth the extra cost?</summary>
+            <p>It depends on your climate, fuel prices and how long you plan to stay. In colder areas with long heating seasons, the fuel savings add up faster. Factor in any new venting and condensate drain the higher-efficiency model needs.</p>
+          </details>
+          <details>
+            <summary>What size furnace do I need?</summary>
+            <p>It should be based on a heating load calculation, often called Manual J, that looks at your insulation, windows, air leakage and layout, not just square footage or the size of your old unit. An oversized furnace short-cycles and wears out faster.</p>
+          </details>
+          <details>
+            <summary>Do I need a permit to replace my furnace?</summary>
+            <p>In many areas, yes. Gas and venting work usually needs a permit and inspection. Ask your contractor whether they pull the permit and whether the final inspection is included in the price.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <div class="wrap">
+        <div class="sources">
+          <h2>Sources &amp; Further Reading</h2>
+          <ul>
+            <li><a href="https://www.energy.gov/energysaver/furnaces-and-boilers" target="_blank" rel="noopener">Furnaces and Boilers</a>, U.S. Department of Energy</li>
+            <li><a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Furnace Replacement (Home Energy Guide)</a>, Minnesota Department of Commerce</li>
+            <li><a href="https://www.cdc.gov/carbon-monoxide/about/index.html" target="_blank" rel="noopener">Carbon Monoxide Poisoning Basics</a>, Centers for Disease Control and Prevention (CDC)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
     <section class="final">
       <div class="wrap">
