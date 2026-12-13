@@ -152,10 +152,9 @@
       .copyright{display:block}
     }
 
-    /* keep the menu on one line on category pages */
-    .links a,.nav-trigger{white-space:nowrap}
-    @media(min-width:621px) and (max-width:1240px){.links{gap:13px;font-size:13.5px}.nav{gap:12px}.nav-cta{padding:10px 14px;font-size:13.5px}}
-    @media(min-width:621px) and (max-width:1020px){.links{display:none}.menu-btn{display:inline-flex;order:-1}.brand{margin-right:auto}}
+    /* header button is a phone number (wider than "Explore Services"): keep menu text on one line */
+    @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
+    @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
   </style>
   <script type="application/ld+json">
   {
@@ -295,12 +294,12 @@
   <header>
     <div class="wrap nav">
       <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">☰</button>
-      <a class="brand" href="./index.html" aria-label="USA Home Services Dispatches home">
+      <a class="brand" href="/" aria-label="USA Home Services Dispatches home">
         <img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo">
         <span>USA HOME SERVICES<small>DISPATCHES</small></span>
       </a>
       <nav class="links" aria-label="Main navigation">
-        <a href="./index.html">Home</a>
+        <a href="/">Home</a>
         <div class="nav-item">
           <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
@@ -423,11 +422,11 @@
         <a href="./blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="tel:+18337262668">(833) 726-2668 <span>→</span></a>
+    <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668 <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-      <a href="./index.html">Home</a>
+      <a href="/">Home</a>
 
       <div class="m-link-row">
         <a href="./plumbing.html">Plumbing Near Me</a>
@@ -776,7 +775,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="footer-brand" href="./index.html"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
+          <a class="footer-brand" href="/"><img class="brand-logo" src="./images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
           <p>Home services troubleshooting resources and 24/7 call-connection options for independent local contractors across supported U.S. locations.</p>
         </div>
         <div>
@@ -791,8 +790,8 @@
         <div>
           <h4>Company &amp; Help</h4>
           <div class="foot-links">
-            <a href="./index.html">Homepage</a>
-            <a href="./index.html#how-it-works">How It Works</a>
+            <a href="/">Homepage</a>
+            <a href="/#how-it-works">How It Works</a>
             <a href="./about.html">About Us</a>
             <a href="./faq.html">FAQ</a>
           </div>
@@ -813,8 +812,8 @@
     </div>
   </footer>
 
-  <div class="mobile-sticky-call single" aria-label="24/7 HVAC Quick Call Bar">
-    <a href="tel:+18337262668">❄️ Call HVAC: (833) 726-2668</a>
+  <div class="mobile-sticky-call single" aria-label="24/7 HVAC Quick Call Button">
+    <a href="tel:+18337262668">❄️ Call HVAC Pro<small>(833) 726-2668</small></a>
   </div>
 
   <script>
