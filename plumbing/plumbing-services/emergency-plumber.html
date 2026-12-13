@@ -169,6 +169,12 @@
     .valve-grid img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:16px}
     .valve-figure figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:10px}
     @media(max-width:850px){.valve-grid{grid-template-columns:1fr;max-width:460px;margin:auto}}
+    .embed-box{max-width:680px;margin:12px auto 0;border:1px dashed #cbd8e4 !important;border-radius:12px;padding:12px 16px !important;background:#fff}
+    .embed-box summary{font-size:13.5px !important;color:var(--blue) !important}
+    .embed-box p{font-size:13px !important;color:var(--muted);margin:8px 0 0 !important}
+    .embed-box label{display:block;font-size:12.5px;font-weight:800;color:var(--navy);margin-top:10px}
+    .embed-box textarea{width:100%;height:92px;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid #cbd8e4;border-radius:8px;padding:8px;margin-top:6px;resize:vertical;color:#2b3a4a;background:#f6f9fc}
+    .embed-copy{margin-top:8px;padding:8px 14px;border-radius:8px;border:none;background:var(--navy);color:#fff;font-weight:800;font-size:13px;cursor:pointer}
   </style>
   <script type="application/ld+json">
   {
@@ -686,6 +692,22 @@
           </div>
           <figcaption>Illustrations: the two most common types of main shut-off valve and where they&rsquo;re usually found. Your home&rsquo;s setup may look different.</figcaption>
         </figure>
+        <details class="embed-box">
+          <summary>Use these diagrams on your site</summary>
+          <p>You&rsquo;re welcome to share these diagrams on your blog or website. Just copy the code below so the credit link stays in place.</p>
+            <label for="embed-shutoff-wheel-valve">Diagram of a wheel handle water shut-off valve</label>
+            <textarea id="embed-shutoff-wheel-valve" readonly>&lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;&lt;img src=&quot;https://usaservicesdispatcher.site/images/shutoff-wheel-valve.svg&quot; alt=&quot;Diagram of a wheel handle water shut-off valve: turn the wheel clockwise until it stops to close it&quot; width=&quot;400&quot; height=&quot;360&quot; style=&quot;max-width:100%;height:auto&quot;&gt;&lt;/a&gt;
+&lt;p&gt;Diagram: &lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;USA Home Services Dispatches&lt;/a&gt;&lt;/p&gt;</textarea>
+            <button type="button" class="embed-copy" data-target="embed-shutoff-wheel-valve">Copy code</button>
+            <label for="embed-shutoff-lever-valve">Diagram of a lever ball valve</label>
+            <textarea id="embed-shutoff-lever-valve" readonly>&lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;&lt;img src=&quot;https://usaservicesdispatcher.site/images/shutoff-lever-valve.svg&quot; alt=&quot;Diagram of a lever ball valve: handle in line with the pipe is open, a quarter turn so the handle crosses the pipe is closed&quot; width=&quot;400&quot; height=&quot;360&quot; style=&quot;max-width:100%;height:auto&quot;&gt;&lt;/a&gt;
+&lt;p&gt;Diagram: &lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;USA Home Services Dispatches&lt;/a&gt;&lt;/p&gt;</textarea>
+            <button type="button" class="embed-copy" data-target="embed-shutoff-lever-valve">Copy code</button>
+            <label for="embed-shutoff-valve-locations">House cross-section showing common main water shut-off valve locations</label>
+            <textarea id="embed-shutoff-valve-locations" readonly>&lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;&lt;img src=&quot;https://usaservicesdispatcher.site/images/shutoff-valve-locations.svg&quot; alt=&quot;House cross-section showing common main water shut-off valve locations: basement wall facing the street, near the water heater, and the curb meter box&quot; width=&quot;400&quot; height=&quot;370&quot; style=&quot;max-width:100%;height:auto&quot;&gt;&lt;/a&gt;
+&lt;p&gt;Diagram: &lt;a href=&quot;https://usaservicesdispatcher.site/plumbing/plumbing-services/emergency-plumber.html&quot;&gt;USA Home Services Dispatches&lt;/a&gt;&lt;/p&gt;</textarea>
+            <button type="button" class="embed-copy" data-target="embed-shutoff-valve-locations">Copy code</button>
+        </details>
         <div class="safety"><strong>Tip:</strong> Once you find the main valve, test it gently and tie a bright tag on it so anyone in the house can find it fast. If it&rsquo;s stuck or crusted with corrosion, don&rsquo;t force it, because an old valve can snap. Ask a plumber to replace it during a normal visit so it works when you really need it.</div>
       </div>
     </section>
@@ -1076,6 +1098,17 @@
             });
           }
         });
+      });
+    });
+  </script>
+  <script>
+    document.querySelectorAll('.embed-copy').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var t = document.getElementById(b.getAttribute('data-target'));
+        t.select();
+        var done = function () { b.textContent = 'Copied!'; setTimeout(function () { b.textContent = 'Copy code'; }, 2000); };
+        if (navigator.clipboard) { navigator.clipboard.writeText(t.value).then(done, function () { document.execCommand('copy'); done(); }); }
+        else { document.execCommand('copy'); done(); }
       });
     });
   </script>
