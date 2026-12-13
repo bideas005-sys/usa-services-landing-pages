@@ -36,13 +36,15 @@
   <meta name="theme-color" content="#10243a">
   <style>
     :root{--navy:#10243a;--navy2:#183653;--blue:#1769aa;--sky:#eaf4fb;--orange:#f39a35;--ink:#182536;--muted:#617184;--line:#e3eaf0;--paper:#f6f9fc;--white:#fff;--green:#19724b;--shadow:0 18px 45px rgba(16,36,58,.10);--radius:20px;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.7}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
     .topbar{background:var(--navy);color:#dce8f3;font-size:13px}.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
-    .topbar a{color:#ffbd70;font-weight:700}
-    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap;gap:16px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
-    .links{display:flex;align-items:center;gap:14px;font-size:13.5px;font-weight:700;color:#425469;flex-shrink:0}
-    .links > a,.nav-trigger{white-space:nowrap;display:inline-flex;align-items:center;gap:4px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    @media(min-width:621px){.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center}.brand{justify-self:start}.links{justify-self:center}}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:-.5px;color:var(--navy);line-height:1.15;flex-shrink:0}.brand-logo{width:42px;height:42px;border-radius:13px;object-fit:cover;display:block;flex-shrink:0}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:750;margin-top:4px}
+    .links{display:flex;align-items:center;justify-content:center;gap:18px;font-size:14px;font-weight:700;color:#425469}
     .nav-item{position:relative;display:flex;align-items:center}
+    .nav-trigger{display:inline-flex;align-items:center;gap:5px;padding:8px 2px;cursor:pointer;color:inherit;font-weight:700;background:none;border:none;font-family:inherit;font-size:inherit}
     .nav-trigger:hover,.nav-trigger.active,.links > a:hover,.links > a.active{color:var(--blue)}
     .caret{font-size:11px;opacity:.75;transition:transform .2s}
     .dropdown{position:absolute;top:100%;left:0;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateY(8px);transition:.18s ease;z-index:40}
@@ -59,8 +61,7 @@
     .sub-btn:hover{background:var(--sky);border-color:var(--blue);color:var(--blue)}
     .flyout{position:absolute;top:-6px;left:100%;margin-left:8px;min-width:270px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:10px;opacity:0;visibility:hidden;transform:translateX(8px);transition:.18s ease;z-index:50;max-height:75vh;overflow-y:auto}
     .sub-item:hover .flyout,.sub-item:focus-within .flyout,.sub-item.open .flyout{opacity:1;visibility:visible;transform:translateX(0)}
-    .nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s;flex-shrink:0}.nav-cta,.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s;flex-shrink:0}.btn-primary{background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}.btn-secondary{background:#fff;color:var(--navy);border:1px solid #d6e1eb}
     .menu-btn{display:none;align-items:center;justify-content:center;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:20px;line-height:1;cursor:pointer;flex-shrink:0}
     .mobile-drawer{display:none;background:#fff;border-bottom:1px solid var(--line);padding:10px 15px 16px;box-shadow:0 14px 30px rgba(16,36,58,.08);max-height:80vh;overflow-y:auto}
     .mobile-drawer.open{display:block}
@@ -84,20 +85,75 @@
     .article-wrap{padding:56px 0}.article-body{max-width:820px;margin:auto}.article-body h2{font-size:clamp(22px,2.8vw,30px);line-height:1.2;letter-spacing:-.8px;color:var(--navy);margin:28px 0 10px}.article-body p{color:#35475a;font-size:15.5px;margin:0 0 16px}.article-body ul{padding-left:20px;margin:0 0 18px;color:#35475a}.article-body li{margin-bottom:8px}.article-body a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
     .note-box{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:18px 20px;color:#74501f;font-size:14px;margin:24px 0}
     .final{background:var(--sky);padding:48px 0}.final .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px}.final h2{margin:0 0 7px}.final p{margin:0;color:var(--muted);font-size:15px}
-    footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}
-    .footer-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr 1fr;gap:28px;align-items:start}
-    .footer-brand{display:inline-flex;align-items:center;gap:12px;font-weight:850;color:#fff;line-height:1.15;margin-bottom:10px}
-    .footer-brand > span{display:flex;flex-direction:column;white-space:nowrap}
-    .footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px;font-weight:750}
-    .footer-grid .brand-logo{width:42px;height:42px;border-radius:12px;object-fit:cover;display:block;flex-shrink:0;background:#183653}
-    footer p{font-size:13px;color:#aebfcd;max-width:420px;margin:0}
-    footer h4{font-size:13px;color:white;margin:5px 0 13px}
-    .foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}
-    footer a:hover{color:#ffbd70}
-    .copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-    @media(max-width:980px){.links{gap:12px;font-size:13px}}
-    @media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){body{padding-bottom:74px;overflow-x:hidden}.wrap{width:min(100% - 24px,var(--max))}.topbar .wrap{justify-content:center;text-align:center}.nav{min-height:64px;gap:8px}.links{display:none}.menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}.brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}.brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.brand-logo{width:34px;height:34px;border-radius:10px}.nav-actions{gap:6px}.nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}.hero{padding:52px 0}.hero p{font-size:16px}.hero-actions .btn{width:100%}section{padding:55px 0}.final .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}.mobile-sticky-call{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:9px 12px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}.mobile-sticky-call a{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 12px;border-radius:10px;background:var(--orange);color:#1c2b3a;font-size:13px;font-weight:850;text-align:center}}
+    .topbar a{color:#ffbd70;font-weight:700}
+    .step p a{color:var(--blue);font-weight:700}
+    details p a,.final p a{color:var(--blue);font-weight:700}
+    footer{background:#0c1d2e;color:#d7e3ed;padding:40px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}.footer-brand{display:flex;align-items:center;gap:12px;font-weight:850;color:white;line-height:1.15}.footer-brand small{display:block;font-size:10px;letter-spacing:1.5px;color:#9db2c4;margin-top:4px}footer p{font-size:13px;color:#aebfcd;max-width:420px}footer h4{font-size:13px;color:white;margin:5px 0 13px}.foot-links{display:grid;gap:9px;font-size:13px;color:#b7c7d4}footer a:hover{color:#ffbd70}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:17px;color:#91a6b8;font-size:11px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:850px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.footer-grid{grid-template-columns:1fr}.copyright{display:block}.copyright span{display:block;margin-top:7px}}
+
+    /* ===== shared header / mobile menu / sticky call bar (same as home page) ===== */
+    .nav-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
+    .nav-cta{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border-radius:12px;font-weight:800;font-size:14px;transition:.2s ease;flex-shrink:0;background:var(--orange);color:#1c2b3a;box-shadow:0 8px 20px #f39a3535}
+    .nav-cta:hover{transform:translateY(-2px);filter:brightness(1.03)}
+    @media(min-width:621px){.nav{display:flex;align-items:center;justify-content:space-between}}
+    .mobile-sticky-call{display:none}
+    @media(max-width:620px){
+      body{padding-bottom:68px}
+      .topbar .wrap{justify-content:center;text-align:center}
+      .nav{min-height:64px;gap:8px}
+      .links{display:none}
+      .menu-btn{display:inline-flex;order:-1;width:38px;height:38px;font-size:19px}
+      .brand{font-size:12px;gap:8px;min-width:0;margin-right:auto}
+      .brand > span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+      .brand-logo{width:34px;height:34px;border-radius:10px}
+      .nav-actions{gap:6px}
+      .nav-cta{font-size:11.5px;padding:9px 10px;white-space:nowrap}
+      .mobile-sticky-call{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;position:fixed;left:0;right:0;bottom:0;z-index:45;background:#10243a;padding:8px 10px;border-top:1px solid #ffffff24;box-shadow:0 -8px 24px rgba(16,36,58,.24)}
+      .mobile-sticky-call a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:7px 4px;border-radius:9px;background:var(--orange);color:#1c2b3a;font-size:10.5px;font-weight:850;line-height:1.2;text-align:center;white-space:nowrap}
+      .mobile-sticky-call a small{font-size:9.5px;font-weight:900;opacity:.88}
+      .mobile-sticky-call.single{grid-template-columns:1fr}
+      .mobile-sticky-call.single a{font-size:14px;padding:11px 8px}
+    }
+
+    /* ===== responsive: tablet + mobile (all grids collapse, nothing overflows) ===== */
+    .hero-grid>*,.cards>*,.process-grid>*,.guide-grid>*,.callout-grid>*,.scenarios-grid>*,.details-grid>*,.contact-layout>*,.form-grid>*,.faq-grid>*,.footer-grid>*{min-width:0}
+    img,video,iframe,table{max-width:100%}
+    h1,h2,h3,p,li,a{overflow-wrap:anywhere}
+    @media(max-width:980px){
+      .cards,.process-grid,.scenarios-grid,.details-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:850px){
+      .hero-grid,.callout-grid,.guide-grid,.contact-layout,.faq-grid{grid-template-columns:1fr}
+      .hero-grid{gap:30px}
+    }
+    @media(max-width:620px){
+      html,body{overflow-x:hidden}
+      .cards,.process-grid,.scenarios-grid,.details-grid,.form-grid,.hero-grid,.callout-grid,.guide-grid,.contact-layout,.faq-grid,.footer-grid{grid-template-columns:1fr}
+      .form-grid .field.full{grid-column:auto}
+      .strip .wrap{grid-template-columns:1fr;gap:10px;padding:16px 0}
+      .strip-item{justify-content:flex-start;text-align:left}
+      .hero,.hero[class]{padding:44px 0 40px}
+      h1{font-size:clamp(28px,8.2vw,34px);letter-spacing:-1px;line-height:1.12}
+      h2{font-size:clamp(24px,6.8vw,29px);letter-spacing:-.5px}
+      .hero p{font-size:15.5px}
+      .hero-actions{flex-direction:column}
+      .hero-actions .btn,.hero-actions a{width:100%;justify-content:center;text-align:center}
+      .hero-card-body{padding:20px}
+      .hero-visual-img{height:180px}
+      section{padding:46px 0}
+      .section-head{margin-bottom:26px}
+      .card,.step,.guide,.scenario-card,.detail-box,.faq-card,.faq-item,.callout{padding:20px}
+      .callout{border-radius:18px}
+      .final .wrap{flex-direction:column;align-items:flex-start}
+      .final .btn,.final a.btn{width:100%;justify-content:center}
+      .brand > span{max-width:150px}
+      .copyright{display:block}
+    }
+  
+    /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
+    @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
+    @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
   </style>
   <script type="application/ld+json">
   {
@@ -117,20 +173,20 @@
 <body>
   <div class="topbar">
     <div class="wrap">
-      <span>24/7 Home Services &amp; HVAC Dispatch Guide</span>
-      <span>24/7 Dispatch Line: <a href="tel:+18337262668">(833) 726-2668</a></span>
+      <span>24/7 Home Repair Guides &amp; Local Call Connections</span>
+      <span>Supported U.S. Service Areas &amp; ZIP Codes</span>
     </div>
   </div>
 
   <header>
     <div class="wrap nav">
       <button type="button" class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">☰</button>
-      <a class="brand" href="../index.html" aria-label="USA Home Services Dispatches home">
+      <a class="brand" href="/" aria-label="USA Home Services Dispatches home">
         <img class="brand-logo" src="../images/logo.webp" alt="USA Home Services Dispatches logo">
         <span>USA HOME SERVICES<small>DISPATCHES</small></span>
       </a>
       <nav class="links" aria-label="Main navigation">
-        <a href="../index.html">Home</a>
+        <a href="/">Home</a>
         <div class="nav-item">
           <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
@@ -248,16 +304,17 @@
             <a href="../electrical/safety-inspection.html">Safety Inspection<span>Home electrical &amp; hazard checks</span></a>
           </div>
         </div>
-        <a href="../blogs.html">Blogs</a>
         <a href="../about.html">About Us</a>
         <a href="../contact.html">Contact Us</a>
-      </nav>
-      <div class="nav-actions">
-        <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668 <span>→</span></a>
+        <a class="active" href="../blogs.html">Blogs</a>
+    </nav>
+    <div class="nav-actions">
+    <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668 <span aria-hidden="true">→</span></a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-      <a href="../index.html">Home</a>
+      <a href="/">Home</a>
+
       <div class="m-link-row">
         <a href="../plumbing.html">Plumbing Near Me</a>
         <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
@@ -303,6 +360,7 @@
         <a href="../plumbing/kitchen-and-bath.html">Kitchen &amp; Bath</a>
         <a href="../plumbing/sump-pumps.html">Sump Pumps</a>
       </div>
+
       <div class="m-link-row">
         <a href="../hvac.html">HVAC Near Me</a>
         <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
@@ -349,6 +407,7 @@
         </div>
         <a href="../hvac/geothermal-hvac.html">Geothermal HVAC</a>
       </div>
+
       <div class="m-link-row">
         <a href="../electrical.html">Electrician Near Me</a>
         <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
@@ -366,7 +425,8 @@
         <a href="../electrical/home-automation-systems.html">Home Automation Systems</a>
         <a href="../electrical/safety-inspection.html">Safety Inspection</a>
       </div>
-      <a href="../blogs.html">Blogs</a>
+
+      <a class="active" href="../blogs.html">Blogs</a>
       <a href="../about.html">About Us</a>
       <a href="../contact.html">Contact Us</a>
     </div>
@@ -375,7 +435,7 @@
   <main>
     <section class="hero">
       <div class="wrap hero-inner">
-        <div class="breadcrumb"><a href="../index.html">Home</a> / <a href="../blogs.html">Blogs</a> / New Furnace Installation</div>
+        <div class="breadcrumb"><a href="/">Home</a> / <a href="../blogs.html">Blogs</a> / New Furnace Installation</div>
         <div class="eyebrow"><span class="dot"></span> HEATING &amp; FURNACE GUIDE</div>
         <h1>New Furnace Installation: What Homeowners Should Plan Before Upgrading</h1>
         <p>A practical homeowner checklist for evaluating furnace replacement, sizing, efficiency ratings, ductwork fit, and upfront quotes before scheduling a new furnace installation.</p>
@@ -438,10 +498,7 @@
     <div class="wrap">
       <div class="footer-grid">
         <div>
-          <a class="footer-brand" href="../index.html" aria-label="USA Home Services Dispatches home">
-            <img class="brand-logo" src="../images/logo.webp" alt="USA Home Services Dispatches logo">
-            <span>USA HOME SERVICES<small>DISPATCHES</small></span>
-          </a>
+          <a class="footer-brand" href="/"><img class="brand-logo" src="../images/logo.webp" alt="USA Home Services Dispatches logo"><span>USA HOME SERVICES<small>DISPATCHES</small></span></a>
           <p>Home services troubleshooting resources and 24/7 call-connection options for independent local contractors across supported U.S. locations.</p>
         </div>
         <div>
@@ -456,8 +513,8 @@
         <div>
           <h4>Company &amp; Help</h4>
           <div class="foot-links">
-            <a href="../index.html">Homepage</a>
-            <a href="../index.html#how-it-works">How It Works</a>
+            <a href="/">Homepage</a>
+            <a href="/#how-it-works">How It Works</a>
             <a href="../about.html">About Us</a>
             <a href="../faq.html">FAQ</a>
           </div>
@@ -478,8 +535,8 @@
     </div>
   </footer>
 
-  <div class="mobile-sticky-call" aria-label="24/7 HVAC Quick Call Bar">
-    <a href="tel:+18337262668">❄️ Call HVAC Pro: (833) 726-2668</a>
+  <div class="mobile-sticky-call single" aria-label="24/7 HVAC Quick Call Button">
+    <a href="tel:+18337262668">❄️ Call HVAC Pro<small>(833) 726-2668</small></a>
   </div>
 
   <script>
@@ -547,4 +604,3 @@
   </script>
 </body>
 </html>
-```[cite: 10]
