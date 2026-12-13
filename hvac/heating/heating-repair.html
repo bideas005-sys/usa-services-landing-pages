@@ -160,6 +160,32 @@
     /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
+    /* ===== added content blocks (Dec 2026 update) ===== */
+    .updated-note{font-size:12px;color:#9fb6c8;margin-top:10px}
+    .xg-alt{background:var(--paper)}
+    .xg-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .xg-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .xg-card h3{font-size:18px;color:var(--navy);margin:0 0 10px;line-height:1.3}
+    .xg-card p{font-size:14.5px;color:var(--muted);margin:0 0 10px}.xg-card p:last-child{margin-bottom:0}
+    .xg-card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--muted)}
+    .xg-card a,.xg-prose a,.xg-table td a,.xg-note a{color:var(--blue);font-weight:700}
+    .xg-prose{max-width:860px;margin:0 auto}.xg-prose p{color:#45586b;font-size:15.5px;margin:0 0 14px}
+    .xg-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px}
+    .xg-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}
+    .xg-table th{background:var(--navy);color:#fff;padding:14px 16px;font-weight:750}
+    .xg-table td{padding:14px 16px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}
+    .xg-table tr:last-child td{border-bottom:none}.xg-table strong{color:var(--navy)}
+    .xg-note{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:18px 20px;color:#74501f;font-size:14px;margin-top:22px;line-height:1.6}.xg-note strong{color:#694315}
+    .xg-fig{margin:26px auto 0}.xg-fig img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:16px}
+    .xg-fig figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:10px}
+    .xg-split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    .sources-section{padding:40px 0;border-top:1px solid var(--line)}
+    .sources{max-width:860px;margin:auto}.sources h2{font-size:20px;margin:0 0 12px;color:var(--navy)}
+    .sources ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:13.5px;color:var(--muted)}.sources a{color:var(--blue);font-weight:700}
+    .faq-group{max-width:860px;margin:30px auto 12px;font-size:19px;color:var(--navy)}
+    @media(max-width:850px){.xg-grid,.xg-split{grid-template-columns:1fr}}
+    .xg-card ul + p{margin-top:12px}
+    @media(max-width:620px){.xg-card{padding:20px}.xg-table th,.xg-table td{padding:11px 10px;font-size:13.5px}}
   </style>
   <script type="application/ld+json">
   {
@@ -175,6 +201,20 @@
           "@type": "WebSite",
           "name": "USA Home Services Dispatches",
           "url": "https://usaservicesdispatcher.site/"
+        },
+        "dateModified": "2026-12-13",
+        "author": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "url": "https://usaservicesdispatcher.site/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://usaservicesdispatcher.site/images/logo.webp"
+          }
         }
       },
       {
@@ -239,6 +279,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Call (833) 726-2668 anytime to check local HVAC availability in your U.S. ZIP code. Diagnostics, estimates, scheduling, and heating repairs are handled by independent local HVAC contractors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why is steam coming out of my heat pump in winter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "That’s almost always the defrost cycle. In cold, damp weather, frost builds up on the outdoor coil, and the heat pump briefly reverses to melt it, which sends up a cloud of steam. If the unit stays completely iced over for hours, call for service."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are some rooms in my house colder than others?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Common causes include blocked vents, leaky ducts in unheated spaces, rooms with lots of windows or over a garage, and a single thermostat serving several floors. An airflow test can pinpoint where the heat is being lost."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I really need a heating tune-up every year?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For gas, oil and propane systems it’s strongly recommended. The CDC advises having heating systems and other fuel-burning appliances serviced by a qualified technician every year to reduce carbon monoxide risks, and a tune-up often catches small problems before they leave you without heat."
             }
           }
         ]
@@ -522,6 +586,7 @@
             <a class="btn btn-secondary" href="#heating-repair-steps">Safe Homeowner Checks</a>
           </div>
           <div class="hero-note">Independent local HVAC contractors · Coverage varies by ZIP code · Confirm pricing directly</div>
+          <div class="updated-note">Last updated: December 13, 2026 · Guidance based on the Maryland Energy Administration and the CDC</div>
         </div>
         <div class="hero-card">
           <img class="hero-visual-img" src="../../images/heating-repair.webp" alt="Home heating system repair and diagnostics check" width="600" height="360" loading="eager">
@@ -649,6 +714,79 @@
       </div>
     </section>
 
+    <section id="which-system" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">KNOW YOUR SYSTEM</div>
+          <h2>Which Heating System Do You Have?</h2>
+          <p>Telling the dispatcher what kind of system you have helps the right technician show up with the right parts. Here&rsquo;s a quick way to tell.</p>
+        </div>
+        <div class="xg-table-wrap">
+          <table class="xg-table">
+            <thead><tr><th>If You See&hellip;</th><th>You Probably Have</th><th>Learn More</th></tr></thead>
+            <tbody>
+              <tr><td>Floor or wall vents that blow warm air, a filter, and a metal or white plastic vent pipe</td><td><strong>Gas, oil or propane furnace</strong></td><td><a href="./furnace-repair.html">Furnace repair</a></td></tr>
+              <tr><td>An outdoor unit that keeps running in winter, and a thermostat with an &ldquo;Aux&rdquo; or &ldquo;Em Heat&rdquo; setting</td><td><strong>Heat pump</strong></td><td><a href="../air-conditioning/heat-pumps-repair.html">Heat pump repair</a></td></tr>
+              <tr><td>Radiators or baseboard units with no blowing air, and a tank with a pressure gauge</td><td><strong>Boiler (hot water or steam)</strong></td><td><a href="./boilers.html">Boilers</a></td></tr>
+              <tr><td>Baseboard heaters on each wall, each with its own dial, and no central unit</td><td><strong>Electric baseboard heat</strong></td><td><a href="../../electrical/residential-electrical-repairs.html">Electrical repairs</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="heat-pump-winter">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">HEAT PUMP OWNERS</div>
+          <h2>Heat Pump Behavior That&rsquo;s Normal in Winter, and What Isn&rsquo;t</h2>
+          
+        </div>
+        <div class="xg-grid">
+          <article class="xg-card">
+            <h3>👍 Usually normal</h3>
+            <ul><li><strong>Steam or a cloud</strong> rising from the outdoor unit for a few minutes: that&rsquo;s the defrost cycle melting frost off the coil.</li><li><strong>A whoosh</strong> when it switches into or out of defrost.</li><li><strong>Air from the vents that feels lukewarm</strong> compared with a furnace. Heat pumps deliver gentler, steadier heat.</li><li><strong>&ldquo;Aux heat&rdquo; showing</strong> on very cold days or after you raise the thermostat a lot.</li></ul>
+          </article>
+          <article class="xg-card">
+            <h3>👎 Time to call</h3>
+            <ul><li><strong>The outdoor unit is a solid block of ice</strong> and stays that way for hours.</li><li><strong>The fan or compressor won&rsquo;t start</strong>, or it hums without running.</li><li><strong>Emergency heat is the only thing keeping you warm</strong>. That&rsquo;s fine for a day or two, but it&rsquo;s expensive to run.</li><li><strong>The house can&rsquo;t reach the setpoint</strong> even in mild weather.</li></ul>
+          </article>
+        </div>
+        <div class="xg-note"><strong>Thermostat tip:</strong> Big nighttime setbacks save money with a furnace, but they aren&rsquo;t always a good idea with heat pumps on two-stage thermostats, because the recovery can kick on costly backup heat (<a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Maryland Energy Administration</a>). Smaller, steadier settings often work better.</div>
+
+      </div>
+    </section>
+
+    <section id="uneven-heat" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">HOT &amp; COLD ROOMS</div>
+          <h2>Why Some Rooms Stay Colder Than Others</h2>
+          
+        </div>
+        <div class="xg-grid">
+          <article class="xg-card">
+            <h3>🪟 Blocked or closed vents</h3>
+            <p>Furniture, rugs and curtains over supply vents or return grilles are the easiest fix. Keep registers clear (<a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Maryland Energy Administration</a>). Closing lots of vents to &ldquo;push&rdquo; heat elsewhere can actually reduce airflow and strain the system.</p>
+          </article>
+          <article class="xg-card">
+            <h3>🧱 Leaky or undersized ducts</h3>
+            <p>Ducts running through attics, crawlspaces or garages can lose a lot of heat before it reaches the room. An <a href="../indoor-air/airflow-testing.html">airflow test</a> shows where the air is going, and <a href="../indoor-air/duct-modification.html">duct sealing or modification</a> can fix it.</p>
+          </article>
+          <article class="xg-card">
+            <h3>🏠 The room itself</h3>
+            <p>Rooms over garages, sunrooms and corner rooms with lots of windows lose heat faster. Sometimes the best answer is insulation or weatherstripping rather than more heating.</p>
+          </article>
+          <article class="xg-card">
+            <h3>🎛️ One thermostat, many floors</h3>
+            <p>Heat rises, so upstairs and downstairs can feel very different with one thermostat. <a href="../indoor-air/zone-control.html">Zone control</a> lets each area run on its own schedule.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
@@ -694,6 +832,30 @@
             <summary>Can I call 24/7 to connect with a local HVAC technician for heating repair?</summary>
             <p>Yes. Call <a href="tel:+18337262668">(833) 726-2668</a> anytime to check local HVAC availability in your U.S. ZIP code. Diagnostics, estimates, scheduling, and heating repairs are handled by independent local HVAC contractors.</p>
           </details>
+          <details>
+            <summary>Why is steam coming out of my heat pump in winter?</summary>
+            <p>That&rsquo;s almost always the defrost cycle. In cold, damp weather, frost builds up on the outdoor coil, and the heat pump briefly reverses to melt it, which sends up a cloud of steam. If the unit stays completely iced over for hours, call for service.</p>
+          </details>
+          <details>
+            <summary>Why are some rooms in my house colder than others?</summary>
+            <p>Common causes include blocked vents, leaky ducts in unheated spaces, rooms with lots of windows or over a garage, and a single thermostat serving several floors. An airflow test can pinpoint where the heat is being lost.</p>
+          </details>
+          <details>
+            <summary>Do I really need a heating tune-up every year?</summary>
+            <p>For gas, oil and propane systems it&rsquo;s strongly recommended. The CDC advises having heating systems and other fuel-burning appliances serviced by a qualified technician every year to reduce carbon monoxide risks, and a tune-up often catches small problems before they leave you without heat.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <div class="wrap">
+        <div class="sources">
+          <h2>Sources &amp; Further Reading</h2>
+          <ul>
+            <li><a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Energy Efficient Heating Systems</a>, Maryland Energy Administration</li>
+            <li><a href="https://www.cdc.gov/carbon-monoxide/about/index.html" target="_blank" rel="noopener">Carbon Monoxide Poisoning Basics</a>, Centers for Disease Control and Prevention (CDC)</li>
+          </ul>
         </div>
       </div>
     </section>

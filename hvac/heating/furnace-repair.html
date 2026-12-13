@@ -160,6 +160,32 @@
     /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
+    /* ===== added content blocks (Dec 2026 update) ===== */
+    .updated-note{font-size:12px;color:#9fb6c8;margin-top:10px}
+    .xg-alt{background:var(--paper)}
+    .xg-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .xg-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+    .xg-card h3{font-size:18px;color:var(--navy);margin:0 0 10px;line-height:1.3}
+    .xg-card p{font-size:14.5px;color:var(--muted);margin:0 0 10px}.xg-card p:last-child{margin-bottom:0}
+    .xg-card ul{margin:0;padding-left:18px;display:grid;gap:7px;font-size:14.5px;color:var(--muted)}
+    .xg-card a,.xg-prose a,.xg-table td a,.xg-note a{color:var(--blue);font-weight:700}
+    .xg-prose{max-width:860px;margin:0 auto}.xg-prose p{color:#45586b;font-size:15.5px;margin:0 0 14px}
+    .xg-table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:18px}
+    .xg-table{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px}
+    .xg-table th{background:var(--navy);color:#fff;padding:14px 16px;font-weight:750}
+    .xg-table td{padding:14px 16px;border-bottom:1px solid var(--line);color:#3a4c60;vertical-align:top}
+    .xg-table tr:last-child td{border-bottom:none}.xg-table strong{color:var(--navy)}
+    .xg-note{background:#fff8ed;border:1px solid #f5dfbd;border-radius:15px;padding:18px 20px;color:#74501f;font-size:14px;margin-top:22px;line-height:1.6}.xg-note strong{color:#694315}
+    .xg-fig{margin:26px auto 0}.xg-fig img{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--line);border-radius:16px}
+    .xg-fig figcaption{text-align:center;font-size:12.5px;color:var(--muted);margin-top:10px}
+    .xg-split{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+    .sources-section{padding:40px 0;border-top:1px solid var(--line)}
+    .sources{max-width:860px;margin:auto}.sources h2{font-size:20px;margin:0 0 12px;color:var(--navy)}
+    .sources ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:13.5px;color:var(--muted)}.sources a{color:var(--blue);font-weight:700}
+    .faq-group{max-width:860px;margin:30px auto 12px;font-size:19px;color:var(--navy)}
+    @media(max-width:850px){.xg-grid,.xg-split{grid-template-columns:1fr}}
+    .xg-card ul + p{margin-top:12px}
+    @media(max-width:620px){.xg-card{padding:20px}.xg-table th,.xg-table td{padding:11px 10px;font-size:13.5px}}
   </style>
   <script type="application/ld+json">
   {
@@ -175,6 +201,20 @@
           "@type": "WebSite",
           "name": "USA Home Services Dispatches",
           "url": "https://usaservicesdispatcher.site/"
+        },
+        "dateModified": "2026-12-13",
+        "author": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "url": "https://usaservicesdispatcher.site/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "USA Home Services Dispatches",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://usaservicesdispatcher.site/images/logo.webp"
+          }
         }
       },
       {
@@ -239,6 +279,30 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Yes. Call (833) 726-2668 anytime to check local HVAC availability in your U.S. ZIP code. Furnace diagnostics, estimates, scheduling, and repairs are handled by independent local HVAC contractors."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How often should I change my furnace filter?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "During heating season, check it every month and replace it whenever it looks dusty or gray. Thicker 4- or 5-inch media filters usually last longer, so follow the label. Homes with pets, smokers or construction dust need more frequent changes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do the blinking lights on my furnace mean?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They’re diagnostic codes from the control board. Count the pattern of flashes before turning off the power, then compare it to the chart on the inside of the furnace door. Share that code when you call; it helps the technician bring the right parts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it worth repairing a 15-year-old furnace?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sometimes. A small repair like a flame sensor or igniter is often worth it. For a major repair on a furnace in the 15–20 year range, compare the repair price with the cost of a new unit; if the repair is roughly a quarter of the replacement price or more, replacement may make more sense."
             }
           }
         ]
@@ -522,6 +586,7 @@
             <a class="btn btn-secondary" href="#furnace-repair-steps">Safe Furnace Checks</a>
           </div>
           <div class="hero-note">Independent local HVAC contractors · Coverage varies by ZIP code · Confirm pricing directly</div>
+          <div class="updated-note">Last updated: December 13, 2026 · Guidance based on the U.S. EPA, Maryland Energy Administration and Minnesota Department of Commerce</div>
         </div>
         <div class="hero-card">
           <img class="hero-visual-img" src="../../images/furnace-repair.webp" alt="Residential forced-air furnace repair and fault inspection" width="600" height="360" loading="eager">
@@ -649,6 +714,93 @@
       </div>
     </section>
 
+    <section id="furnace-filter" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">THE #1 DIY FIX</div>
+          <h2>How to Find and Change Your Furnace Filter</h2>
+          <p>A clogged filter is behind a lot of &ldquo;my furnace keeps shutting off&rdquo; calls. Changing it takes two minutes once you know where it is.</p>
+        </div>
+        <div class="xg-split">
+          <div>
+            <figure class="xg-fig" style="max-width:600px">
+          <img src="../../images/furnace-filter-location.svg" alt="Side view of an upflow furnace showing the filter slot between the return duct and the furnace, with the arrow on the filter frame pointing toward the furnace" width="600" height="440" loading="lazy">
+          <figcaption>Illustration: the most common filter location on an upflow furnace.</figcaption>
+        </figure>
+          </div>
+          <div class="xg-card">
+            <h3>Step by step</h3>
+            <ul>
+              <li><strong>Turn the furnace off</strong> at the thermostat or its power switch.</li>
+              <li><strong>Find the filter.</strong> It&rsquo;s usually in a slot where the big return duct meets the furnace, inside the lower blower door, or behind a return grille on a wall or ceiling.</li>
+              <li><strong>Note the size</strong> printed on the frame (for example 16&times;25&times;1) before you buy a new one.</li>
+              <li><strong>Slide the new filter in</strong> with the arrow on the frame pointing <em>toward the furnace</em>, in the direction the air flows.</li>
+              <li><strong>Close any door panel firmly</strong> and turn the heat back on.</li>
+            </ul>
+            <p>During heating season, check it monthly and replace it whenever it looks gray and dusty (<a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Maryland Energy Administration</a>). If you want cleaner air, the EPA suggests a filter rated at least MERV 13, or as high as your system can handle (<a href="https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" target="_blank" rel="noopener">EPA</a>). Some older blowers struggle with very dense filters, so ask your technician what your system can take.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="furnace-error-codes">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">READ THE BLINKING LIGHT</div>
+          <h2>What the Blinking Light on Your Furnace Is Telling You</h2>
+          
+        </div>
+        <div class="xg-prose">
+          <p>Most furnaces built in the last 20 years have a small control board with a status light, usually visible through a little window in the lower door. When something goes wrong, the light blinks in a pattern, such as three flashes, a pause, then three again.</p>
+          <p><strong>Before you turn the power off, count the flashes and write the pattern down.</strong> Turning off the power often clears the code, and that number is one of the most useful things you can give a technician. The meaning of each code is usually printed on a label inside the furnace door. Common ones point to a pressure switch problem (often a blocked vent or drain line), a flame sensor that needs cleaning, or the high-limit switch tripping because of poor airflow.</p>
+          <p>Don&rsquo;t keep cycling the power to &ldquo;reset&rdquo; a furnace that keeps locking out. Each failed start is a clue, and repeated restarts can hide the real problem or wear out parts.</p>
+        </div>
+        <div class="xg-table-wrap">
+          <table class="xg-table">
+            <thead><tr><th>Sound</th><th>What It Usually Means</th><th>What to Do</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Click, then a soft whoosh</strong> at startup</td><td>Normal ignition sequence</td><td>Nothing. That&rsquo;s a healthy start.</td></tr>
+              <tr><td><strong>Loud bang or boom</strong> when the burners light</td><td>Delayed ignition: gas builds up before it lights, often from dirty burners</td><td>Turn the furnace off and call. Don&rsquo;t keep running it.</td></tr>
+              <tr><td><strong>High-pitched squeal or screech</strong></td><td>Blower motor bearing or belt wearing out</td><td>Schedule a repair before the motor fails.</td></tr>
+              <tr><td><strong>Repeated clicking with no flame</strong></td><td>Igniter or gas valve problem</td><td>Note any blinking code and call for diagnostics.</td></tr>
+              <tr><td><strong>Rattling or banging metal</strong></td><td>Loose panel, duct or blower part</td><td>Check the door panel; if it continues, have it inspected.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="repair-or-replace" class="xg-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">MONEY DECISION</div>
+          <h2>Should You Repair or Replace an Older Furnace?</h2>
+          
+        </div>
+        <div class="xg-grid">
+          <article class="xg-card">
+            <h3>📅 Age matters</h3>
+            <p>Most furnaces last somewhere around 15 to 20 years, and units in drafty, poorly insulated homes tend to wear out sooner (<a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Minnesota Department of Commerce</a>). A furnace in that range with a big repair bill deserves a second look before you say yes.</p>
+          </article>
+          <article class="xg-card">
+            <h3>🧮 A simple rule of thumb</h3>
+            <p>One common guideline: if a repair would cost about 25% or more of the price of a new furnace and the unit is getting older, replacement may be the better value (<a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Minnesota Department of Commerce</a>). Ask for both a repair quote and a replacement estimate so you can compare.</p>
+          </article>
+          <article class="xg-card">
+            <h3>⚠️ Safety findings</h3>
+            <p>A cracked heat exchanger or a failed venting system is not something to patch and hope. If a technician finds one, ask them to show you the evidence and explain the options in writing.</p>
+          </article>
+          <article class="xg-card">
+            <h3>📖 Planning ahead</h3>
+            <p>If you&rsquo;re leaning toward a new unit, read our <a href="../../blog/new-furnace-installation.html">new furnace installation guide</a> and the <a href="./furnace-installation.html">furnace installation</a> page before you collect quotes.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
@@ -694,6 +846,31 @@
             <summary>Can I call 24/7 to connect with a local HVAC technician for furnace repair?</summary>
             <p>Yes. Call <a href="tel:+18337262668">(833) 726-2668</a> anytime to check local HVAC availability in your U.S. ZIP code. Furnace diagnostics, estimates, scheduling, and repairs are handled by independent local HVAC contractors.</p>
           </details>
+          <details>
+            <summary>How often should I change my furnace filter?</summary>
+            <p>During heating season, check it every month and replace it whenever it looks dusty or gray. Thicker 4- or 5-inch media filters usually last longer, so follow the label. Homes with pets, smokers or construction dust need more frequent changes.</p>
+          </details>
+          <details>
+            <summary>What do the blinking lights on my furnace mean?</summary>
+            <p>They&rsquo;re diagnostic codes from the control board. Count the pattern of flashes before turning off the power, then compare it to the chart on the inside of the furnace door. Share that code when you call; it helps the technician bring the right parts.</p>
+          </details>
+          <details>
+            <summary>Is it worth repairing a 15-year-old furnace?</summary>
+            <p>Sometimes. A small repair like a flame sensor or igniter is often worth it. For a major repair on a furnace in the 15&ndash;20 year range, compare the repair price with the cost of a new unit; if the repair is roughly a quarter of the replacement price or more, replacement may make more sense.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sources-section">
+      <div class="wrap">
+        <div class="sources">
+          <h2>Sources &amp; Further Reading</h2>
+          <ul>
+            <li><a href="https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" target="_blank" rel="noopener">Guide to Air Cleaners in the Home</a>, U.S. Environmental Protection Agency (EPA)</li>
+            <li><a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Energy Efficient Heating Systems</a>, Maryland Energy Administration</li>
+            <li><a href="https://mn.gov/commerce-stat/pdfs/furnace-replacement.pdf" target="_blank" rel="noopener">Furnace Replacement (Home Energy Guide)</a>, Minnesota Department of Commerce</li>
+          </ul>
         </div>
       </div>
     </section>
