@@ -11,3 +11,12 @@
 - [Blogs](https://usaservicesdispatcher.site/blogs.html): homeowner articles
 - [Heat pump vs furnace](https://usaservicesdispatcher.site/blog/heat-pump-vs-furnace-which-is-cheaper-to-run.html)
 - [New furnace installation](https://usaservicesdispatcher.site/blog/new-furnace-installation.html)
+
+## Service areas
+- [City guides](https://usaservicesdispatcher.site/locations/): local tips and numbers by city
+- [Dallas, TX](https://usaservicesdispatcher.site/locations/dallas-tx.html)
+- [Houston, TX](https://usaservicesdispatcher.site/locations/houston-tx.html)
+- [Phoenix, AZ](https://usaservicesdispatcher.site/locations/phoenix-az.html)
+- [Seattle, WA](https://usaservicesdispatcher.site/locations/seattle-wa.html)
+- [Raleigh, NC](https://usaservicesdispatcher.site/locations/raleigh-nc.html)
+- [Charlotte, NC](https://usaservicesdispatcher.site/locations/charlotte-nc.html)
