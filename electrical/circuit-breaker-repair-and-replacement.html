@@ -164,7 +164,8 @@
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
   .pg-section{background:#f6f9fc;padding:64px 0}.pg-head{text-align:center;max-width:760px;margin:0 auto 30px}.pg-kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#1769aa;text-transform:uppercase}.pg-head h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:#10243a;margin:10px 0 12px;letter-spacing:-.5px}.pg-head p{color:#617184;margin:0}.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.pg-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e3eaf0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(16,36,58,.06);transition:.2s ease;color:inherit;text-decoration:none}.pg-card:hover{border-color:#1769aa;transform:translateY(-2px)}.pg-icon{width:48px;height:48px;border-radius:12px;background:#eaf4fb;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}.pg-card h3{font-size:18px;line-height:1.35;color:#10243a;margin:0 0 8px}.pg-card p{font-size:14.5px;color:#617184;margin:0 0 18px;flex:1}.pg-more{font-weight:800;font-size:14px;color:#1769aa}
-.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}</style>
+.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}summary:after{content:"";flex:0 0 8px;width:8px;height:8px;margin:5px 4px 0 0;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .2s}details[open] summary:after{content:"";transform:rotate(-135deg);margin-top:9px}.caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}.nav-item:focus-within > .nav-trigger .caret,.nav-item.open > .nav-trigger .caret{transform:rotate(225deg);margin-bottom:-1px}.m-toggle:after,.sub-btn:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform .2s}.m-toggle:after{transform:rotate(45deg);margin-top:-3px}.m-toggle[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}.sub-btn:after{transform:rotate(-45deg)}.sub-btn[aria-expanded="true"]:after{transform:rotate(45deg);margin-top:-3px}.check{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--navy);margin-top:.6em;opacity:.55}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -265,12 +266,12 @@
       <nav class="links" aria-label="Main navigation">
         <a href="/">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../plumbing.html">Plumbing Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Plumbing Services sub-pages">
                 <a href="../plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
@@ -286,7 +287,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Drain and Sewer sub-pages">
                 <a href="../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
@@ -300,7 +301,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Water Quality sub-pages">
                 <a href="../plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
@@ -315,12 +316,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Air Conditioning sub-pages">
                 <a href="../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
@@ -336,7 +337,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Heating sub-pages">
                 <a href="../hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
@@ -352,7 +353,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Indoor Air sub-pages">
                 <a href="../hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
@@ -366,7 +367,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger active" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger active" href="../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
             <a href="../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
@@ -386,7 +387,7 @@
         <a href="../blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="tel:+18338591449">Call (833) 859-1449 <span aria-hidden="true">→</span></a>
+    <a class="nav-cta" href="tel:+18338591449">Call (833) 859-1449</a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -394,12 +395,12 @@
 
       <div class="m-link-row">
         <a href="../plumbing.html">Plumbing Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../plumbing/plumbing-services.html">Plumbing Services</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/plumbing-services/backflow-services.html">Backflow Services</a>
@@ -413,7 +414,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../plumbing/drain-and-sewer.html">Drain &amp; Sewer</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement</a>
@@ -425,7 +426,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../plumbing/water-quality.html">Water Quality</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/water-quality/water-filtration.html">Water Filtration</a>
@@ -440,12 +441,12 @@
 
       <div class="m-link-row">
         <a href="../hvac.html">HVAC Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../hvac/air-conditioning.html">Air Conditioning</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair</a>
@@ -459,7 +460,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../hvac/heating.html">Heating</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/heating/heating-repair.html">Heating Repair</a>
@@ -473,7 +474,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../hvac/indoor-air.html">Indoor Air</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/indoor-air/duct-modification.html">Duct Modification</a>
@@ -487,7 +488,7 @@
 
       <div class="m-link-row">
         <a class="active" href="../electrical.html">Electrician Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu"></button>
       </div>
       <div class="m-sub">
         <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
@@ -514,11 +515,10 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / <a href="../electrical.html">Electrician Near Me</a> / Circuit Breaker Repair &amp; Replacement</div>
-          <div class="eyebrow"><span class="dot"></span> CIRCUIT BREAKER REPAIR &amp; REPLACEMENT, TRIPS &amp; PANEL SAFETY</div>
           <h1>Circuit Breaker Repair &amp; Replacement: Trips, GFCI/AFCI &amp; 24/7 Help</h1>
           <p>A breaker that keeps tripping, won't stay on or feels warm is telling you something. Sometimes it's just too much plugged in. Sometimes the breaker or the wiring needs attention. Try the safe steps below, or call any time to find a local electrician in your ZIP code.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:+18338591449">Call 24/7 Electrician Dispatch <span>→</span></a>
+            <a class="btn btn-primary" href="tel:+18338591449">Call 24/7 Electrician Dispatch</a>
             <a class="btn btn-secondary" href="#breaker-steps">Safe Homeowner Checks</a>
           </div>
           <div class="hero-note">Independent local electricians · Coverage varies by ZIP code · Confirm pricing directly</div>
@@ -536,7 +536,6 @@
     <section id="breaker-steps">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">STEP-BY-STEP SAFE HOMEOWNER CHECKS</div>
           <h2>What to Do Safely When a Circuit Breaker Trips</h2>
           <p>Only use the breaker handles. Never take the metal cover off the panel yourself.</p>
         </div>
@@ -564,7 +563,6 @@
     <section id="breaker-table" class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">BREAKER FAULT SYMPTOM MATRIX</div>
           <h2>Diagnosing Common Circuit Breaker Problems</h2>
           <p>Find what your breaker is doing below to see the likely cause and what to do.</p>
         </div>
@@ -607,25 +605,24 @@
     <section id="breaker-areas">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">DETAILED REPAIR &amp; REPLACEMENT AREAS</div>
           <h2>What Licensed Electricians Check for Breaker Issues</h2>
           <p>See what an electrician evaluates when repairing or replacing circuit breakers and protecting your panel.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>⚡ Circuit Load, Faults &amp; Breaker Compatibility</h3>
+            <h3>Circuit Load, Faults &amp; Breaker Compatibility</h3>
             <p>The electrician figures out whether the circuit is overloaded, has a short, or the breaker is just worn out. Then they install the right breaker for your panel's brand, including on circuits for <a href="./ev-charging-station-installation.html">EV charging stations</a> or <a href="./home-generator-installation.html">home generators</a>.</p>
           </article>
           <article class="guide">
-            <h3>🛡️ GFCI &amp; AFCI Protection Diagnostics</h3>
+            <h3>GFCI &amp; AFCI Protection Diagnostics</h3>
             <p>GFCI and AFCI breakers trip to protect you from shocks and fires. When one keeps tripping, a good electrician finds the bad <a href="./outlets-and-switches.html">outlet or switch</a>, light or wire instead of swapping in a regular breaker.</p>
           </article>
           <article class="guide">
-            <h3>🔌 Busbar Contact, Lugs &amp; Thermal Wear</h3>
+            <h3>Busbar Contact, Lugs &amp; Thermal Wear</h3>
             <p>Heat where a breaker clips into the panel can damage both. The electrician checks those spots, fixes the wear and may suggest <a href="./home-surge-protectors.html">home surge protectors</a>.</p>
           </article>
           <article class="guide">
-            <h3>📋 Breaker Sizing, Labeling &amp; Code Compliance</h3>
+            <h3>Breaker Sizing, Labeling &amp; Code Compliance</h3>
             <p>Each breaker has to match the wire it protects, or the wire can overheat. The electrician checks every match, labels your circuits and keeps it all to code during <a href="./residential-electrical-repairs.html">residential electrical repairs</a> and <a href="./safety-inspection.html">safety inspections</a>.</p>
           </article>
         </div>
@@ -635,76 +632,64 @@
     <section class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">RELATED ELECTRICAL SERVICES</div>
           <h2>Explore All Electrical Pages</h2>
           <p>Direct links across all electrical guides and service pages.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <div class="card-icon">🔌</div>
             <h3>Residential Electrical Repairs</h3>
             <p>Troubleshoot outlets, switches, breakers, and residential wiring issues.</p>
-            <a class="btn btn-secondary" href="./residential-electrical-repairs.html">Open Residential Electrical Repairs →</a>
+            <a class="btn btn-secondary" href="./residential-electrical-repairs.html">Open Residential Electrical Repairs</a>
           </article>
           <article class="card">
-            <div class="card-icon">🎛️</div>
             <h3>Outlets and Switches</h3>
             <p>Wall receptacles, dimmers, switches, and circuit device checks.</p>
-            <a class="btn btn-secondary" href="./outlets-and-switches.html">Open Outlets and Switches →</a>
+            <a class="btn btn-secondary" href="./outlets-and-switches.html">Open Outlets and Switches</a>
           </article>
           <article class="card">
-            <div class="card-icon">⚡</div>
             <h3>Home Generator Installation</h3>
             <p>Standby backup power setup and transfer equipment planning.</p>
-            <a class="btn btn-secondary" href="./home-generator-installation.html">Open Home Generator Installation →</a>
+            <a class="btn btn-secondary" href="./home-generator-installation.html">Open Home Generator Installation</a>
           </article>
           <article class="card">
-            <div class="card-icon">🔋</div>
             <h3>Home Generator Repair</h3>
             <p>Backup generator diagnostics, maintenance, and fault troubleshooting.</p>
-            <a class="btn btn-secondary" href="./home-generator-repair.html">Open Home Generator Repair →</a>
+            <a class="btn btn-secondary" href="./home-generator-repair.html">Open Home Generator Repair</a>
           </article>
           <article class="card">
-            <div class="card-icon">🚗</div>
             <h3>EV Charging Station Installation</h3>
             <p>Dedicated circuit capacity and home electric vehicle charger setup.</p>
-            <a class="btn btn-secondary" href="./ev-charging-station-installation.html">Open EV Charging Station Installation →</a>
+            <a class="btn btn-secondary" href="./ev-charging-station-installation.html">Open EV Charging Station Installation</a>
           </article>
           <article class="card">
-            <div class="card-icon">🛡️</div>
             <h3>Home Surge Protectors</h3>
             <p>Panel and whole-home surge protection against voltage spikes.</p>
-            <a class="btn btn-secondary" href="./home-surge-protectors.html">Open Home Surge Protectors →</a>
+            <a class="btn btn-secondary" href="./home-surge-protectors.html">Open Home Surge Protectors</a>
           </article>
           <article class="card">
-            <div class="card-icon">💡</div>
             <h3>Jellyfish Lighting</h3>
             <p>Architectural permanent roofline lighting and control wiring.</p>
-            <a class="btn btn-secondary" href="./jellyfish-lighting.html">Open Jellyfish Lighting →</a>
+            <a class="btn btn-secondary" href="./jellyfish-lighting.html">Open Jellyfish Lighting</a>
           </article>
           <article class="card">
-            <div class="card-icon">☀️</div>
             <h3>Solar Panels</h3>
             <p>Residential solar electrical connections and system integration.</p>
-            <a class="btn btn-secondary" href="./solar-panels.html">Open Solar Panels →</a>
+            <a class="btn btn-secondary" href="./solar-panels.html">Open Solar Panels</a>
           </article>
           <article class="card">
-            <div class="card-icon">🏠</div>
             <h3>Home Automation Systems</h3>
             <p>Smart home electrical controls, switches, and connected devices.</p>
-            <a class="btn btn-secondary" href="./home-automation-systems.html">Open Home Automation Systems →</a>
+            <a class="btn btn-secondary" href="./home-automation-systems.html">Open Home Automation Systems</a>
           </article>
           <article class="card">
-            <div class="card-icon">🔍</div>
             <h3>Safety Inspection</h3>
             <p>Comprehensive home electrical and panel hazard inspections.</p>
-            <a class="btn btn-secondary" href="./safety-inspection.html">Open Safety Inspection →</a>
+            <a class="btn btn-secondary" href="./safety-inspection.html">Open Safety Inspection</a>
           </article>
           <article class="card">
-            <div class="card-icon">📂</div>
             <h3>Electrician Near Me Hub</h3>
             <p>Main electrical overview page and 24/7 local electrician connections.</p>
-            <a class="btn btn-secondary" href="../electrical.html">Open Electrician Near Me →</a>
+            <a class="btn btn-secondary" href="../electrical.html">Open Electrician Near Me</a>
           </article>
         </div>
       </div>
@@ -713,13 +698,12 @@
     <section>
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">HOMEOWNER HIRING &amp; SAFETY CHECKLIST</div>
           <h3>What to Confirm Before Authorizing Breaker Work</h3>
           <ul>
-            <li><span class="check">✓</span><span>Get the electrician's business name and make sure they work in your ZIP code.</span></li>
-            <li><span class="check">✓</span><span>Ask about the service call fee and after-hours rates, and get an itemized quote.</span></li>
-            <li><span class="check">✓</span><span>When you call, mention your panel brand if you can see it, which breaker tripped, and any heat, smell or sparks.</span></li>
-            <li><span class="check">✓</span><span>Check their license and insurance, and ask what the parts and labor warranties cover.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Get the electrician's business name and make sure they work in your ZIP code.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Ask about the service call fee and after-hours rates, and get an itemized quote.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>When you call, mention your panel brand if you can see it, which breaker tripped, and any heat, smell or sparks.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Check their license and insurance, and ask what the parts and labor warranties cover.</span></li>
           </ul>
         </div>
         <aside class="callout">
@@ -734,7 +718,6 @@
     <section class="faq">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
           <h2>Circuit Breaker Repair &amp; Replacement FAQ</h2>
           <p>Quick answers to what homeowners ask most about breakers.</p>
         </div>
@@ -765,35 +748,31 @@
           <h2>Dealing With a Tripping or Faulty Circuit Breaker?</h2>
           <p>Call 24/7 at <a href="tel:+18338591449">(833) 859-1449</a> to check local electrician availability in your U.S. ZIP code.</p>
         </div>
-        <a class="btn btn-primary" href="tel:+18338591449">Call (833) 859-1449 →</a>
+        <a class="btn btn-primary" href="tel:+18338591449">Call (833) 859-1449</a>
       </div>
     </section>
     <!-- problem-guides -->
     <section class="pg-section" id="problem-guides">
       <div class="wrap">
         <div class="pg-head">
-          <div class="pg-kicker">ELECTRICAL PROBLEM GUIDES</div>
           <h2>Common Electrical Problems: Safe First Checks</h2>
           <p>What homeowners can safely check before an electrician arrives.</p>
         </div>
         <div class="pg-grid">
           <a class="pg-card" href="/electrical/tripping-circuit-breaker-repair.html">
-            <span class="pg-icon" aria-hidden="true">⚡</span>
             <h3>Circuit Breaker Keeps Tripping</h3>
             <p>Safe reset steps and signs of an overloaded or faulty circuit.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/electrical/dead-outlet-gfci-not-resetting.html">
-            <span class="pg-icon" aria-hidden="true">🔌</span>
             <h3>Dead Outlet or GFCI Not Resetting</h3>
             <p>Find the tripped GFCI or breaker behind a dead outlet.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/electrical/flickering-lights-partial-power-loss.html">
-            <span class="pg-icon" aria-hidden="true">💡</span>
             <h3>Flickering Lights &amp; Partial Power Loss</h3>
             <p>When flickering is a bulb issue and when it is a wiring hazard.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
         </div>
       </div>
@@ -860,7 +839,7 @@
   </footer>
 
   <div class="mobile-sticky-call single" aria-label="24/7 Electrician Quick Call Button">
-    <a href="tel:+18338591449">⚡ Call Electrician<small>(833) 859-1449</small></a>
+    <a href="tel:+18338591449">Call Electrician<small>(833) 859-1449</small></a>
   </div>
 
   <script>

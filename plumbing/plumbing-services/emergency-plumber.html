@@ -178,7 +178,8 @@
     .embed-box textarea{width:100%;height:92px;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid #cbd8e4;border-radius:8px;padding:8px;margin-top:6px;resize:vertical;color:#2b3a4a;background:#f6f9fc}
     .embed-copy{margin-top:8px;padding:8px 14px;border-radius:8px;border:none;background:var(--navy);color:#fff;font-weight:800;font-size:13px;cursor:pointer}
   .pg-section{background:#f6f9fc;padding:64px 0}.pg-head{text-align:center;max-width:760px;margin:0 auto 30px}.pg-kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#1769aa;text-transform:uppercase}.pg-head h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:#10243a;margin:10px 0 12px;letter-spacing:-.5px}.pg-head p{color:#617184;margin:0}.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.pg-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e3eaf0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(16,36,58,.06);transition:.2s ease;color:inherit;text-decoration:none}.pg-card:hover{border-color:#1769aa;transform:translateY(-2px)}.pg-icon{width:48px;height:48px;border-radius:12px;background:#eaf4fb;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}.pg-card h3{font-size:18px;line-height:1.35;color:#10243a;margin:0 0 8px}.pg-card p{font-size:14.5px;color:#617184;margin:0 0 18px;flex:1}.pg-more{font-weight:800;font-size:14px;color:#1769aa}
-.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}</style>
+.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}summary:after{content:"";flex:0 0 8px;width:8px;height:8px;margin:5px 4px 0 0;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .2s}details[open] summary:after{content:"";transform:rotate(-135deg);margin-top:9px}.caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}.nav-item:focus-within > .nav-trigger .caret,.nav-item.open > .nav-trigger .caret{transform:rotate(225deg);margin-bottom:-1px}.m-toggle:after,.sub-btn:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform .2s}.m-toggle:after{transform:rotate(45deg);margin-top:-3px}.m-toggle[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}.sub-btn:after{transform:rotate(-45deg)}.sub-btn[aria-expanded="true"]:after{transform:rotate(45deg);margin-top:-3px}.check{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--navy);margin-top:.6em;opacity:.55}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -323,12 +324,12 @@
       <nav class="links" aria-label="Main navigation">
         <a href="/">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger active" href="../../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger active" href="../../plumbing.html">Plumbing Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Plumbing Services sub-pages">
                 <a href="../../plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
@@ -344,7 +345,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Drain and Sewer sub-pages">
                 <a href="../../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
@@ -358,7 +359,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Water Quality sub-pages">
                 <a href="../../plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
@@ -373,12 +374,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../../hvac.html">HVAC Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Air Conditioning sub-pages">
                 <a href="../../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
@@ -394,7 +395,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Heating sub-pages">
                 <a href="../../hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
@@ -410,7 +411,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Indoor Air sub-pages">
                 <a href="../../hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
@@ -424,7 +425,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
             <a href="../../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
@@ -444,7 +445,7 @@
         <a href="../../blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="tel:+18449872008">Call (844) 987-2008 <span aria-hidden="true">→</span></a>
+    <a class="nav-cta" href="tel:+18449872008">Call (844) 987-2008</a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -452,12 +453,12 @@
 
       <div class="m-link-row">
         <a class="active" href="../../plumbing.html">Plumbing Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../../plumbing/plumbing-services.html">Plumbing Services</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/plumbing-services/backflow-services.html">Backflow Services</a>
@@ -471,7 +472,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../plumbing/drain-and-sewer.html">Drain &amp; Sewer</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement</a>
@@ -483,7 +484,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../plumbing/water-quality.html">Water Quality</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/water-quality/water-filtration.html">Water Filtration</a>
@@ -498,12 +499,12 @@
 
       <div class="m-link-row">
         <a href="../../hvac.html">HVAC Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../../hvac/air-conditioning.html">Air Conditioning</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair</a>
@@ -517,7 +518,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../hvac/heating.html">Heating</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/heating/heating-repair.html">Heating Repair</a>
@@ -531,7 +532,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../hvac/indoor-air.html">Indoor Air</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/indoor-air/duct-modification.html">Duct Modification</a>
@@ -545,7 +546,7 @@
 
       <div class="m-link-row">
         <a href="../../electrical.html">Electrician Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu"></button>
       </div>
       <div class="m-sub">
         <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
@@ -572,11 +573,10 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / <a href="../../plumbing.html">Plumbing Near Me</a> / <a href="../plumbing-services.html">Plumbing Services</a> / Emergency Plumber</div>
-          <div class="eyebrow"><span class="dot"></span> 24/7 EMERGENCY PLUMBING GUIDE</div>
           <h1>Emergency Plumber: Burst Pipes, Leaks, Backups &amp; 24/7 Dispatch</h1>
           <p>Dealing with a burst pipe, active water leak, or drain/sewer backup? Take safe first steps—starting with water shutoff and staying clear of wet electrical areas—and call 24/7 to check local plumber availability in your U.S. ZIP code.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:+18449872008">Call 24/7 Emergency Line <span>→</span></a>
+            <a class="btn btn-primary" href="tel:+18449872008">Call 24/7 Emergency Line </a>
             <a class="btn btn-secondary" href="#emergency-steps">First-Step Safety Checks</a>
           </div>
           <div class="hero-note">Independent local plumbers · Coverage &amp; arrival times vary by ZIP code</div>
@@ -595,7 +595,6 @@
     <section id="emergency-steps">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FIRST-STEP EMERGENCY ACTIONS</div>
           <h2>What to Do First During a Plumbing Emergency</h2>
           <p>Prioritize personal safety and stopping active water flow before or while checking local dispatch.</p>
         </div>
@@ -624,7 +623,6 @@
     <section class="guide-section" id="emergency-or-wait">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">IS IT REALLY AN EMERGENCY?</div>
           <h2>Call Now or Wait Until Morning?</h2>
           <p>Not every plumbing problem needs a middle-of-the-night visit. Here&rsquo;s a quick way to tell the difference, so you&rsquo;re not paying after-hours rates for something that can wait.</p>
         </div>
@@ -667,25 +665,24 @@
     <section id="shutoff-valve">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">THE ONE THING TO KNOW BEFORE AN EMERGENCY</div>
           <h2>How to Find Your Main Water Shut-Off Valve</h2>
           <p>When a pipe bursts, every minute the water runs adds to the damage. Turning off the main valve stops it, and it&rsquo;s much easier if you&rsquo;ve found the valve before you actually need it.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>🏠 Homes With a Basement or Crawlspace</h3>
+            <h3>Homes With a Basement or Crawlspace</h3>
             <p>Look on the wall that faces the street, close to the floor. The main line usually comes through the foundation there, often near the water meter. You&rsquo;ll see either a round wheel handle (turn it clockwise until it stops) or a lever handle (turn it a quarter turn so it sits across the pipe).</p>
           </article>
           <article class="guide">
-            <h3>🧱 Slab Homes (No Basement)</h3>
+            <h3>Slab Homes (No Basement)</h3>
             <p>Check the garage, a utility closet, near the water heater, or under the kitchen sink. In warmer states the valve is sometimes outside, on the wall where the pipe enters the house or near an outdoor hose spigot.</p>
           </article>
           <article class="guide">
-            <h3>🔧 The Curb or Meter Box</h3>
+            <h3>The Curb or Meter Box</h3>
             <p>If you can&rsquo;t find a valve inside, there&rsquo;s usually one at the meter box near the street or sidewalk. Some of these need a special meter key, and some belong to the water utility, so check with your utility before you rely on it.</p>
           </article>
           <article class="guide">
-            <h3>🚿 Fixture &amp; Appliance Valves</h3>
+            <h3>Fixture &amp; Appliance Valves</h3>
             <p>Toilets, sinks, dishwashers and washing machines usually have their own small valves on the supply line. If the leak is coming from one fixture, closing that valve lets you keep water running to the rest of the house.</p>
           </article>
         </div>
@@ -720,7 +717,6 @@
     <section class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">URGENT PLUMBING SCENARIOS</div>
           <h2>Emergency Plumbing Triage Matrix</h2>
           <p>Common urgent household plumbing situations and typical immediate priorities.</p>
         </div>
@@ -764,25 +760,24 @@
     <section id="specific-emergencies">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">STEP-BY-STEP FOR COMMON EMERGENCIES</div>
           <h2>What to Do in the Most Common Plumbing Emergencies</h2>
           <p>Each of these situations calls for a slightly different first move. Here&rsquo;s what helps, and what to avoid, while you wait for a plumber.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>🔥 Water Heater Leaking</h3>
+            <h3>Water Heater Leaking</h3>
             <p>Close the cold-water valve on the pipe going into the top of the tank. Then cut the energy: for an electric heater, switch off its breaker; for a gas heater, turn the gas control knob to &ldquo;Off&rdquo; or &ldquo;Pilot.&rdquo; A leak from a fitting or the relief valve pipe can often be repaired. Water coming from the tank body usually means the tank has failed. See our <a href="../tank-style-water-heaters.html">tank water heater</a> and <a href="../tankless-water-heaters.html">tankless water heater</a> guides for what comes next.</p>
           </article>
           <article class="guide">
-            <h3>❄️ Frozen or Burst Pipes</h3>
+            <h3>Frozen or Burst Pipes</h3>
             <p>If only a trickle comes out of a faucet in freezing weather, a pipe is probably frozen. Leave that faucet open and warm the pipe gently with a hair dryer, a space heater kept away from anything that can burn, or towels soaked in hot water. Never use a blowtorch, propane heater or any open flame (<a href="https://www.maine.gov/mema/maine-prepares/home-preparedness/preventing-thawing-frozen-pipes" target="_blank" rel="noopener">Maine Emergency Management Agency</a>). If the pipe has already split, shut off the main valve before it thaws, or it will start spraying. Our <a href="./leak-repair.html">leak repair</a> page covers what a plumber does next.</p>
           </article>
           <article class="guide">
-            <h3>🚽 Sewer Backup or Toilet Overflow</h3>
+            <h3>Sewer Backup or Toilet Overflow</h3>
             <p>Stop using every sink, tub, toilet and appliance that drains into the line, because more water just adds to the backup. Keep kids and pets away from the water and wear rubber boots and waterproof gloves if you have to walk through it. Sewage can carry bacteria and viruses (<a href="https://dph.illinois.gov/topics-services/environmental-health-protection/toxicology/indoor-air-quality-healthy-homes/flood-sewer-overflow-cleanup" target="_blank" rel="noopener">Illinois Department of Public Health</a>). If backups keep coming back, a <a href="../drain-and-sewer/sewer-camera-inspection.html">sewer camera inspection</a> or <a href="../drain-and-sewer/drain-cleaning.html">drain cleaning</a> is usually the next step.</p>
           </article>
           <article class="guide">
-            <h3>⚠️ You Smell Gas</h3>
+            <h3>You Smell Gas</h3>
             <p>Leave the house right away and take everyone with you. On your way out, don&rsquo;t flip light switches, use the garage door opener or light anything. Once you&rsquo;re a safe distance away, call 911 and your gas utility (<a href="https://primis.phmsa.dot.gov/stakeholder-comms/emergencyresponse/" target="_blank" rel="noopener">PHMSA</a>). Don&rsquo;t go back in or try to find the leak yourself. Repairs to <a href="./water-drain-and-gas-lines.html">gas lines</a> come after the utility says the home is safe.</p>
           </article>
         </div>
@@ -792,24 +787,22 @@
     <section class="guide-section" id="before-you-call">
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">SAVE TIME ON THE PHONE</div>
           <h3>What to Have Ready When You Call</h3>
           <ul>
-            <li><span class="check">✓</span><span><strong>Your 5-digit ZIP code.</strong> Availability depends on which local plumbers cover your area.</span></li>
-            <li><span class="check">✓</span><span><strong>What&rsquo;s happening, in one sentence.</strong> For example: &ldquo;pipe burst in the basement, main is shut off.&rdquo;</span></li>
-            <li><span class="check">✓</span><span><strong>Whether the water is off.</strong> A plumber prioritizes very differently when water is still flowing.</span></li>
-            <li><span class="check">✓</span><span><strong>Rough age of the home and pipes</strong>, if you know them, along with anything you&rsquo;ve already tried.</span></li>
-            <li><span class="check">✓</span><span><strong>A photo or two on your phone.</strong> Some plumbers can give a better first estimate when they can see the problem.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Your 5-digit ZIP code.</strong> Availability depends on which local plumbers cover your area.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>What&rsquo;s happening, in one sentence.</strong> For example: &ldquo;pipe burst in the basement, main is shut off.&rdquo;</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Whether the water is off.</strong> A plumber prioritizes very differently when water is still flowing.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Rough age of the home and pipes</strong>, if you know them, along with anything you&rsquo;ve already tried.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>A photo or two on your phone.</strong> Some plumbers can give a better first estimate when they can see the problem.</span></li>
           </ul>
         </div>
         <div class="tips">
-          <div class="kicker">AFTER THE WATER STOPS</div>
           <h3>Cleanup &amp; Insurance Basics</h3>
           <ul>
-            <li><span class="check">✓</span><span><strong>Take photos and video before you clean up</strong>: the broken pipe or appliance, wet floors and walls, and damaged belongings. Keep the broken part if you can; your insurer may want to see it (<a href="https://www.thehartford.com/insights-center/home/water-damage-non-weather" target="_blank" rel="noopener">The Hartford</a>).</span></li>
-            <li><span class="check">✓</span><span><strong>Call your insurance company early.</strong> Sudden, accidental water damage like a burst pipe is often covered, but slow leaks and sewer backups may not be unless you have the right coverage.</span></li>
-            <li><span class="check">✓</span><span><strong>Dry things out fast.</strong> The CDC recommends cleaning up and drying out within 24 to 48 hours if possible to help prevent mold (<a href="https://www.cdc.gov/natural-disasters/safety/" target="_blank" rel="noopener">CDC</a>).</span></li>
-            <li><span class="check">✓</span><span><strong>Throw out drywall and insulation that sewage soaked into.</strong> It can&rsquo;t be properly cleaned and should be removed and discarded.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Take photos and video before you clean up</strong>: the broken pipe or appliance, wet floors and walls, and damaged belongings. Keep the broken part if you can; your insurer may want to see it (<a href="https://www.thehartford.com/insights-center/home/water-damage-non-weather" target="_blank" rel="noopener">The Hartford</a>).</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Call your insurance company early.</strong> Sudden, accidental water damage like a burst pipe is often covered, but slow leaks and sewer backups may not be unless you have the right coverage.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Dry things out fast.</strong> The CDC recommends cleaning up and drying out within 24 to 48 hours if possible to help prevent mold (<a href="https://www.cdc.gov/natural-disasters/safety/" target="_blank" rel="noopener">CDC</a>).</span></li>
+            <li><span class="check" aria-hidden="true"></span><span><strong>Throw out drywall and insulation that sewage soaked into.</strong> It can&rsquo;t be properly cleaned and should be removed and discarded.</span></li>
           </ul>
         </div>
       </div>
@@ -818,25 +811,24 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">AFTER-HOURS &amp; ESTIMATE CLARITY</div>
           <h2>What to Expect on Emergency Calls</h2>
           <p>Urgent after-hours service involves different scheduling and fee structures than routine daytime visits.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>🕒 After-Hours &amp; Dispatch Rates</h3>
+            <h3>After-Hours &amp; Dispatch Rates</h3>
             <p>Emergency, night, weekend, or holiday dispatches may carry separate dispatch or after-hours rates—always confirm before work begins.</p>
           </article>
           <article class="guide">
-            <h3>📍 ZIP Code &amp; Schedule Availability</h3>
+            <h3>ZIP Code &amp; Schedule Availability</h3>
             <p>Local plumber availability and estimated arrival windows depend on your ZIP code, traffic, weather, and current call volume.</p>
           </article>
           <article class="guide">
-            <h3>🔧 Temporary Shutoff vs. Full Repair</h3>
+            <h3>Temporary Shutoff vs. Full Repair</h3>
             <p>Depending on parts availability and damage extent, a technician may stabilize the situation first or complete a full repair on site.</p>
           </article>
           <article class="guide">
-            <h3>📄 Written Quote Before Major Work</h3>
+            <h3>Written Quote Before Major Work</h3>
             <p>Ask for clear pricing terms upfront and confirm what is included in any emergency service or repair quote.</p>
           </article>
         </div>
@@ -846,13 +838,12 @@
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">BEFORE YOU AUTHORIZE WORK</div>
           <h3>Smart Checklist for Emergency Plumber Calls</h3>
           <ul>
-            <li><span class="check">✓</span><span>Confirm the responding plumbing contractor&rsquo;s business name and ZIP code coverage.</span></li>
-            <li><span class="check">✓</span><span>Ask upfront about emergency/after-hours fees, diagnostic charges, and written repair quotes.</span></li>
-            <li><span class="check">✓</span><span>Share whether water is actively flowing, shut off at the main, or backing up from drains.</span></li>
-            <li><span class="check">✓</span><span>Verify applicable licensing, insurance, written quote terms, and warranty coverage.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Confirm the responding plumbing contractor&rsquo;s business name and ZIP code coverage.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Ask upfront about emergency/after-hours fees, diagnostic charges, and written repair quotes.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Share whether water is actively flowing, shut off at the main, or backing up from drains.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Verify applicable licensing, insurance, written quote terms, and warranty coverage.</span></li>
           </ul>
         </div>
         <aside class="callout">
@@ -867,64 +858,54 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">ALL PLUMBING SERVICES FOLDER PAGES</div>
           <h2>Browse All Pages in the Plumbing Services Folder</h2>
           <p>Direct links to every page inside <code>plumbing/plumbing-services/</code> plus the parent Plumbing Services and Plumbing Near Me pages.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <div class="card-icon">🛡️</div>
             <h3>Backflow Services</h3>
             <p>Backflow assembly testing, prevention checks, relief valve issues, and compliance guidance.</p>
-            <a class="btn btn-secondary" href="./backflow-services.html">Open Backflow Services →</a>
+            <a class="btn btn-secondary" href="./backflow-services.html">Open Backflow Services</a>
           </article>
           <article class="card">
-            <div class="card-icon">🔎</div>
             <h3>Plumbing Inspection</h3>
             <p>Whole-home and targeted plumbing inspections, leak/valve checks, and system condition reviews.</p>
-            <a class="btn btn-secondary" href="./plumbing-inspection.html">Open Plumbing Inspection →</a>
+            <a class="btn btn-secondary" href="./plumbing-inspection.html">Open Plumbing Inspection</a>
           </article>
           <article class="card">
-            <div class="card-icon">🚿</div>
             <h3>Plumbing Fixtures</h3>
             <p>Faucets, sinks, toilets, shutoff valves, and fixture repairs or replacements.</p>
-            <a class="btn btn-secondary" href="./plumbing-fixtures.html">Open Plumbing Fixtures →</a>
+            <a class="btn btn-secondary" href="./plumbing-fixtures.html">Open Plumbing Fixtures</a>
           </article>
           <article class="card">
-            <div class="card-icon">♻️</div>
             <h3>Garbage Disposal</h3>
             <p>Jammed or humming disposals, sink drain leaks, reset checks, and unit replacement.</p>
-            <a class="btn btn-secondary" href="./garbage-disposal.html">Open Garbage Disposal →</a>
+            <a class="btn btn-secondary" href="./garbage-disposal.html">Open Garbage Disposal</a>
           </article>
           <article class="card">
-            <div class="card-icon">💧</div>
             <h3>Leak Repair</h3>
             <p>First-step shutoff checks and repairs for under-sink, supply, valve, and wall/ceiling leaks.</p>
-            <a class="btn btn-secondary" href="./leak-repair.html">Open Leak Repair →</a>
+            <a class="btn btn-secondary" href="./leak-repair.html">Open Leak Repair</a>
           </article>
           <article class="card">
-            <div class="card-icon">🔧</div>
             <h3>Plumbing Repair</h3>
             <p>Everyday residential pipe, valve, fixture, and plumbing repair troubleshooting and dispatch.</p>
-            <a class="btn btn-secondary" href="./plumbing-repair.html">Open Plumbing Repair →</a>
+            <a class="btn btn-secondary" href="./plumbing-repair.html">Open Plumbing Repair</a>
           </article>
           <article class="card">
-            <div class="card-icon">🛠️</div>
             <h3>Water, Drain &amp; Gas Lines</h3>
             <p>Main water supply lines, household drains, gas line safety awareness, and line repair guidance.</p>
-            <a class="btn btn-secondary" href="./water-drain-and-gas-lines.html">Open Water, Drain &amp; Gas Lines →</a>
+            <a class="btn btn-secondary" href="./water-drain-and-gas-lines.html">Open Water, Drain &amp; Gas Lines</a>
           </article>
           <article class="card">
-            <div class="card-icon">📂</div>
             <h3>Plumbing Services Hub</h3>
             <p>Overview of core plumbing services, repairs, inspections, and 24/7 local dispatch.</p>
-            <a class="btn btn-secondary" href="../plumbing-services.html">Open Plumbing Services Hub →</a>
+            <a class="btn btn-secondary" href="../plumbing-services.html">Open Plumbing Services Hub</a>
           </article>
           <article class="card">
-            <div class="card-icon">🏠</div>
             <h3>Plumbing Near Me</h3>
             <p>Main Plumbing Near Me page covering all plumbing categories and 24/7 call connections.</p>
-            <a class="btn btn-secondary" href="../../plumbing.html">Open Plumbing Near Me →</a>
+            <a class="btn btn-secondary" href="../../plumbing.html">Open Plumbing Near Me</a>
           </article>
         </div>
       </div>
@@ -933,7 +914,6 @@
     <section class="faq">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
           <h2>Emergency Plumber FAQ</h2>
           <p>Quick answers to common questions about urgent plumbing situations, first safety steps, and 24/7 local call connections.</p>
         </div>
@@ -991,35 +971,31 @@
           <h2>Need 24/7 Emergency Plumber Availability in Your Area?</h2>
           <p>Call 24/7 at <a href="tel:+18449872008">(844) 987-2008</a> to check local plumbing availability in your U.S. ZIP code.</p>
         </div>
-        <a class="btn btn-primary" href="tel:+18449872008">Call (844) 987-2008 →</a>
+        <a class="btn btn-primary" href="tel:+18449872008">Call (844) 987-2008</a>
       </div>
     </section>
     <!-- problem-guides -->
     <section class="pg-section" id="problem-guides">
       <div class="wrap">
         <div class="pg-head">
-          <div class="pg-kicker">PLUMBING PROBLEM GUIDES</div>
           <h2>Common Plumbing Problems: What to Do First</h2>
           <p>Step-by-step first checks for the plumbing emergencies homeowners call about most.</p>
         </div>
         <div class="pg-grid">
           <a class="pg-card" href="/plumbing/clogged-drain-sewer-backup-help.html">
-            <span class="pg-icon" aria-hidden="true">🚿</span>
             <h3>Clogged Drain &amp; Sewer Backup</h3>
             <p>Stop the backup, protect your home and know when to call a plumber.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/plumbing/burst-pipe-shut-off-repair.html">
-            <span class="pg-icon" aria-hidden="true">💧</span>
             <h3>Burst Pipe Shut-Off &amp; Repair</h3>
             <p>Find the main shut-off valve fast and limit water damage.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/plumbing/water-heater-no-hot-water-leaking.html">
-            <span class="pg-icon" aria-hidden="true">🔥</span>
             <h3>Water Heater: No Hot Water or Leaking</h3>
             <p>First checks for pilot, breaker, thermostat and tank leaks.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
         </div>
       </div>
@@ -1086,7 +1062,7 @@
   </footer>
 
   <div class="mobile-sticky-call single" aria-label="24/7 Plumbing Quick Call Button">
-    <a href="tel:+18449872008">🔧 Call Plumber<small>(844) 987-2008</small></a>
+    <a href="tel:+18449872008">Call Plumber<small>(844) 987-2008</small></a>
   </div>
 
   <script>
