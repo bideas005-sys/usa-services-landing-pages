@@ -195,7 +195,8 @@
     .embed-box textarea{width:100%;height:92px;font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid #cbd8e4;border-radius:8px;padding:8px;margin-top:6px;resize:vertical;color:#2b3a4a;background:#f6f9fc}
     .embed-copy{margin-top:8px;padding:8px 14px;border-radius:8px;border:none;background:var(--navy);color:#fff;font-weight:800;font-size:13px;cursor:pointer}
   .pg-section{background:#f6f9fc;padding:64px 0}.pg-head{text-align:center;max-width:760px;margin:0 auto 30px}.pg-kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#1769aa;text-transform:uppercase}.pg-head h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:#10243a;margin:10px 0 12px;letter-spacing:-.5px}.pg-head p{color:#617184;margin:0}.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.pg-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e3eaf0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(16,36,58,.06);transition:.2s ease;color:inherit;text-decoration:none}.pg-card:hover{border-color:#1769aa;transform:translateY(-2px)}.pg-icon{width:48px;height:48px;border-radius:12px;background:#eaf4fb;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}.pg-card h3{font-size:18px;line-height:1.35;color:#10243a;margin:0 0 8px}.pg-card p{font-size:14.5px;color:#617184;margin:0 0 18px;flex:1}.pg-more{font-weight:800;font-size:14px;color:#1769aa}
-.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}</style>
+.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}summary:after{content:"";flex:0 0 8px;width:8px;height:8px;margin:5px 4px 0 0;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .2s}details[open] summary:after{content:"";transform:rotate(-135deg);margin-top:9px}.caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}.nav-item:focus-within > .nav-trigger .caret,.nav-item.open > .nav-trigger .caret{transform:rotate(225deg);margin-bottom:-1px}.m-toggle:after,.sub-btn:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform .2s}.m-toggle:after{transform:rotate(45deg);margin-top:-3px}.m-toggle[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}.sub-btn:after{transform:rotate(-45deg)}.sub-btn[aria-expanded="true"]:after{transform:rotate(45deg);margin-top:-3px}.check{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--navy);margin-top:.6em;opacity:.55}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -326,12 +327,12 @@
       <nav class="links" aria-label="Main navigation">
         <a href="/">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger active" href="../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger active" href="../plumbing.html">Plumbing Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Plumbing Services sub-pages">
                 <a href="../plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
@@ -347,7 +348,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Drain and Sewer sub-pages">
                 <a href="../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
@@ -361,7 +362,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Water Quality sub-pages">
                 <a href="../plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
@@ -376,12 +377,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../hvac.html">HVAC Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Air Conditioning sub-pages">
                 <a href="../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
@@ -397,7 +398,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Heating sub-pages">
                 <a href="../hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
@@ -413,7 +414,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Indoor Air sub-pages">
                 <a href="../hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
@@ -427,7 +428,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
             <a href="../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
@@ -447,7 +448,7 @@
         <a href="../blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="tel:+18449872008">Call (844) 987-2008 <span aria-hidden="true">→</span></a>
+    <a class="nav-cta" href="tel:+18449872008">Call (844) 987-2008</a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -455,12 +456,12 @@
 
       <div class="m-link-row">
         <a class="active" href="../plumbing.html">Plumbing Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../plumbing/plumbing-services.html">Plumbing Services</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/plumbing-services/backflow-services.html">Backflow Services</a>
@@ -474,7 +475,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../plumbing/drain-and-sewer.html">Drain &amp; Sewer</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement</a>
@@ -486,7 +487,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../plumbing/water-quality.html">Water Quality</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../plumbing/water-quality/water-filtration.html">Water Filtration</a>
@@ -501,12 +502,12 @@
 
       <div class="m-link-row">
         <a href="../hvac.html">HVAC Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../hvac/air-conditioning.html">Air Conditioning</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair</a>
@@ -520,7 +521,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../hvac/heating.html">Heating</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/heating/heating-repair.html">Heating Repair</a>
@@ -534,7 +535,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../hvac/indoor-air.html">Indoor Air</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../hvac/indoor-air/duct-modification.html">Duct Modification</a>
@@ -548,7 +549,7 @@
 
       <div class="m-link-row">
         <a href="../electrical.html">Electrician Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu"></button>
       </div>
       <div class="m-sub">
         <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
@@ -575,11 +576,10 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / <a href="../plumbing.html">Plumbing Near Me</a> / Water Heater No Hot Water &amp; Leaking</div>
-          <div class="eyebrow"><span class="dot"></span> WATER HEATER LEAK &amp; NO-HOT-WATER GUIDE</div>
           <h1>Water Heater No Hot Water or Leaking: First Checks &amp; Causes</h1>
           <p>When a tank or tankless water heater is leaking and has no hot water, stay clear of wet electrical hazards, note where moisture and heating symptoms appear, and call 24/7 to check local plumber availability in your U.S. ZIP code.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:+18449872008">Call 24/7 Plumbing Dispatch <span>→</span></a>
+            <a class="btn btn-primary" href="tel:+18449872008">Call 24/7 Plumbing Dispatch</a>
             <a class="btn btn-secondary" href="#wh-leak-steps">First-Step Safety Checks</a>
           </div>
           <div class="hero-note">Independent local plumbers · Coverage varies by ZIP code · Confirm pricing directly</div>
@@ -598,7 +598,6 @@
     <section id="wh-leak-steps">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FIRST-STEP HOMEOWNER CHECKS</div>
           <h2>What to Do First When a Water Heater Leaks &amp; Has No Hot Water</h2>
           <p>Focus on personal safety, moisture containment, and clear observations before touching controls.</p>
         </div>
@@ -626,7 +625,6 @@
     <section class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">COMMON LEAK + NO-HOT-WATER SCENARIOS</div>
           <h2>Water Heater Leak &amp; Heating Troubleshooting Matrix</h2>
           <p>How leak locations and heating symptoms often relate to tank or tankless issues.</p>
         </div>
@@ -669,25 +667,24 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">DECISION &amp; QUOTE FACTORS</div>
           <h2>What to Keep in Mind for Urgent Water Heater Calls</h2>
           <p>Unit age, leak source, and clear upfront quote details help you plan next steps.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>🔍 Leak Source vs. Tank Integrity</h3>
+            <h3>Leak Source vs. Tank Integrity</h3>
             <p>Leaks at external fittings or valves may be repairable, whereas leaks from a corroded storage tank body generally point toward replacement.</p>
           </article>
           <article class="guide">
-            <h3>⏳ Unit Age &amp; Condition</h3>
+            <h3>Unit Age &amp; Condition</h3>
             <p>Knowing whether a unit is newer or older (often 8–12+ years for standard tanks) helps weigh repair costs against full replacement.</p>
           </article>
           <article class="guide">
-            <h3>🔌 Electrical &amp; Gas Safety First</h3>
+            <h3>Electrical &amp; Gas Safety First</h3>
             <p>Combining water leaks with electricity or gas requires extra caution—leave electrical/gas diagnostics to qualified professionals.</p>
           </article>
           <article class="guide">
-            <h3>📄 Written Quotes &amp; Scope Clarity</h3>
+            <h3>Written Quotes &amp; Scope Clarity</h3>
             <p>Ask upfront whether quotes include diagnostic fees, repair parts, replacement equipment/installation, haul-away, and warranty terms.</p>
           </article>
         </div>
@@ -697,7 +694,6 @@
     <section id="water-heater-parts" class="xg-alt">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">KNOW THE PARTS</div>
           <h2>Water Heater Parts to Know Before You Touch Anything</h2>
           <p>When there&rsquo;s water on the floor, it helps to know which valve does what. Here&rsquo;s a quick map of a standard tank water heater.</p>
         </div>
@@ -715,19 +711,19 @@
         </details>
         <div class="xg-grid">
           <article class="xg-card">
-            <h3>🔵 Cold water shut-off</h3>
+            <h3>Cold water shut-off</h3>
             <p>The valve on the pipe that feeds cold water into the top of the tank. Closing it stops more water from entering a leaking tank. This is the first thing to turn off.</p>
           </article>
           <article class="xg-card">
-            <h3>🔥 Gas control or breaker</h3>
+            <h3>Gas control or breaker</h3>
             <p>On a gas heater, turn the control knob to <strong>Off</strong>. On an electric heater, switch off its breaker at the main panel. Don&rsquo;t touch either if you&rsquo;re standing in water.</p>
           </article>
           <article class="xg-card">
-            <h3>⚠️ T&amp;P relief valve</h3>
+            <h3>T&amp;P relief valve</h3>
             <p>A safety valve that opens if the tank gets too hot or the pressure gets too high. Water coming out of its pipe is a warning sign, not just a leak. <strong>Never cap, plug or remove it.</strong></p>
           </article>
           <article class="xg-card">
-            <h3>🚰 Drain valve</h3>
+            <h3>Drain valve</h3>
             <p>The spigot near the bottom, used to flush sediment. A slow drip here is often just a loose or worn valve, which is a much smaller problem than a leaking tank.</p>
           </article>
         </div>
@@ -738,7 +734,6 @@
     <section id="leak-source">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FIND THE SOURCE</div>
           <h2>Where Is the Water Coming From?</h2>
           <p>The location of a water heater leak tells you a lot about whether it can be repaired or the tank needs replacing.</p>
         </div>
@@ -761,17 +756,16 @@
     <section id="no-hot-water-checks" class="xg-alt">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">NO HOT WATER?</div>
           <h2>No Hot Water: Quick Checks for Gas and Electric Heaters</h2>
           
         </div>
         <div class="xg-grid">
           <article class="xg-card">
-            <h3>🔥 Gas water heaters</h3>
+            <h3>Gas water heaters</h3>
             <ul><li>Look through the small window near the bottom. No pilot flame or burner means it may have gone out.</li><li>Follow the relighting steps printed on the label on the tank. Never improvise.</li><li>If it won&rsquo;t stay lit, a worn thermocouple or gas control is a common cause.</li><li><strong>Smell gas? Don&rsquo;t relight anything.</strong> Leave and call your gas utility from outside.</li></ul>
           </article>
           <article class="xg-card">
-            <h3>⚡ Electric water heaters</h3>
+            <h3>Electric water heaters</h3>
             <ul><li>Check the electric panel for a tripped breaker labeled water heater.</li><li>Many units have a high-limit reset button behind an access panel. If it trips again soon after a reset, something is overheating, so leave it off and call.</li><li>Lukewarm water that runs out fast often points to a failed heating element.</li><li>Never open the panels with the power on.</li></ul>
           </article>
         </div>
@@ -782,25 +776,24 @@
     <section id="make-it-last">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">PREVENTION</div>
           <h2>Simple Habits That Help a Water Heater Last Longer</h2>
           
         </div>
         <div class="xg-grid">
           <article class="xg-card">
-            <h3>🌡️ Set it to about 120°F</h3>
+            <h3>Set it to about 120°F</h3>
             <p>The EPA recommends 120°F to prevent scalding, and each 10-degree reduction saves roughly 5% on water-heating energy (<a href="https://basc.pnnl.gov/diy-guides/check-water-heater-temperature" target="_blank" rel="noopener">Building America Solution Center</a>). If someone in the home has a weakened immune system, ask a professional what setting is right for you.</p>
           </article>
           <article class="xg-card">
-            <h3>🪣 Flush it once a year</h3>
+            <h3>Flush it once a year</h3>
             <p>Sediment settles at the bottom of the tank, wastes energy and can shorten the heater&rsquo;s life. Flushing through the drain valve at least once a year helps (<a href="https://dllr.state.md.us/labor/safety/boilhw.shtml" target="_blank" rel="noopener">Maryland Department of Labor</a>).</p>
           </article>
           <article class="xg-card">
-            <h3>✅ Test the relief valve yearly</h3>
+            <h3>Test the relief valve yearly</h3>
             <p>A relief valve that&rsquo;s stuck shut is dangerous. Testing it once a year makes sure it can do its job (<a href="https://dllr.state.md.us/labor/safety/boilhw.shtml" target="_blank" rel="noopener">Maryland Department of Labor</a>). If you&rsquo;re not comfortable doing it, add it to a <a href="./plumbing-services/plumbing-inspection.html">plumbing inspection</a>.</p>
           </article>
           <article class="xg-card">
-            <h3>📅 Keep an eye on age</h3>
+            <h3>Keep an eye on age</h3>
             <p>Look for the manufacture date on the label. An older tank with rust at the base or around the fittings is worth replacing on your schedule rather than after it floods the basement. Compare <a href="./tank-style-water-heaters.html">tank</a> and <a href="./tankless-water-heaters.html">tankless</a> options when it&rsquo;s time.</p>
           </article>
         </div>
@@ -811,13 +804,12 @@
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">BEFORE YOU AUTHORIZE WORK</div>
           <h3>Smart Checklist for Water Heater Leak Calls</h3>
           <ul>
-            <li><span class="check">✓</span><span>Confirm the responding plumbing contractor&rsquo;s business name and ZIP code coverage.</span></li>
-            <li><span class="check">✓</span><span>Ask upfront about diagnostic fees, repair quotes, and written replacement estimates.</span></li>
-            <li><span class="check">✓</span><span>Share where water is leaking, whether you have any hot water, and the unit&rsquo;s type, size, and age.</span></li>
-            <li><span class="check">✓</span><span>Verify applicable licensing, insurance, written quote terms, and warranty coverage.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Confirm the responding plumbing contractor&rsquo;s business name and ZIP code coverage.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Ask upfront about diagnostic fees, repair quotes, and written replacement estimates.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Share where water is leaking, whether you have any hot water, and the unit&rsquo;s type, size, and age.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Verify applicable licensing, insurance, written quote terms, and warranty coverage.</span></li>
           </ul>
         </div>
         <aside class="callout">
@@ -832,70 +824,59 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">ALL PLUMBING FOLDER PAGES</div>
           <h2>Browse All Pages in the Plumbing Folder</h2>
           <p>Direct links to every page inside the <code>plumbing/</code> folder plus the main Plumbing Near Me page.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <div class="card-icon">🔧</div>
             <h3>Plumbing Services</h3>
             <p>Everyday pipe and valve repairs, leak fixes, plumbing fixtures, disposals, and inspections.</p>
-            <a class="btn btn-secondary" href="./plumbing-services.html">Open Plumbing Services →</a>
+            <a class="btn btn-secondary" href="./plumbing-services.html">Open Plumbing Services</a>
           </article>
           <article class="card">
-            <div class="card-icon">🌀</div>
             <h3>Drain &amp; Sewer</h3>
             <p>Household drains, drain cleaning, hydro jetting, camera inspections, and sewer line guides.</p>
-            <a class="btn btn-secondary" href="./drain-and-sewer.html">Open Drain &amp; Sewer →</a>
+            <a class="btn btn-secondary" href="./drain-and-sewer.html">Open Drain &amp; Sewer</a>
           </article>
           <article class="card">
-            <div class="card-icon">💧</div>
             <h3>Water Quality</h3>
             <p>Whole-home and point-of-use water filtration, water softeners, and water treatment options.</p>
-            <a class="btn btn-secondary" href="./water-quality.html">Open Water Quality →</a>
+            <a class="btn btn-secondary" href="./water-quality.html">Open Water Quality</a>
           </article>
           <article class="card">
-            <div class="card-icon">🔥</div>
             <h3>Tank Style Water Heaters</h3>
             <p>Standard storage tank water heaters, heating elements/burners, recovery, and replacement guidance.</p>
-            <a class="btn btn-secondary" href="./tank-style-water-heaters.html">Open Tank Style Water Heaters →</a>
+            <a class="btn btn-secondary" href="./tank-style-water-heaters.html">Open Tank Style Water Heaters</a>
           </article>
           <article class="card">
-            <div class="card-icon">⚡</div>
             <h3>Tankless Water Heaters</h3>
             <p>On-demand tankless heating, error codes, descaling, flow-rate sizing, and utility checks.</p>
-            <a class="btn btn-secondary" href="./tankless-water-heaters.html">Open Tankless Water Heaters →</a>
+            <a class="btn btn-secondary" href="./tankless-water-heaters.html">Open Tankless Water Heaters</a>
           </article>
           <article class="card">
-            <div class="card-icon">🛁</div>
             <h3>Kitchen &amp; Bath</h3>
             <p>Kitchen and bathroom sinks, faucets, toilets, tubs/showers, disposals, and remodel rough-ins.</p>
-            <a class="btn btn-secondary" href="./kitchen-and-bath.html">Open Kitchen &amp; Bath →</a>
+            <a class="btn btn-secondary" href="./kitchen-and-bath.html">Open Kitchen &amp; Bath</a>
           </article>
           <article class="card">
-            <div class="card-icon">🌊</div>
             <h3>Sump Pumps</h3>
             <p>Basement and crawlspace sump pumps, float switches, check valves, and battery backups.</p>
-            <a class="btn btn-secondary" href="./sump-pumps.html">Open Sump Pumps →</a>
+            <a class="btn btn-secondary" href="./sump-pumps.html">Open Sump Pumps</a>
           </article>
           <article class="card">
-            <div class="card-icon">🛑</div>
             <h3>Burst Pipe Shut-Off &amp; Repair</h3>
             <p>First-step shut-off guidance, valve safety checks, and burst supply line repair options.</p>
-            <a class="btn btn-secondary" href="./burst-pipe-shut-off-repair.html">Open Burst Pipe Shut-Off &amp; Repair →</a>
+            <a class="btn btn-secondary" href="./burst-pipe-shut-off-repair.html">Open Burst Pipe Shut-Off &amp; Repair</a>
           </article>
           <article class="card">
-            <div class="card-icon">🚰</div>
             <h3>Clogged Drain &amp; Sewer Backup Help</h3>
             <p>Immediate steps for slow drains, gurgling fixtures, and drain or sewer line backups.</p>
-            <a class="btn btn-secondary" href="./clogged-drain-sewer-backup-help.html">Open Clogged Drain &amp; Sewer Backup Help →</a>
+            <a class="btn btn-secondary" href="./clogged-drain-sewer-backup-help.html">Open Clogged Drain &amp; Sewer Backup Help</a>
           </article>
           <article class="card">
-            <div class="card-icon">🏠</div>
             <h3>Plumbing Near Me</h3>
             <p>Main Plumbing Near Me overview page and 24/7 local plumbing dispatch hub.</p>
-            <a class="btn btn-secondary" href="../plumbing.html">Open Plumbing Near Me →</a>
+            <a class="btn btn-secondary" href="../plumbing.html">Open Plumbing Near Me</a>
           </article>
         </div>
       </div>
@@ -904,7 +885,6 @@
     <section class="faq">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
           <h2>Water Heater No Hot Water &amp; Leaking FAQ</h2>
           <p>Quick answers to common questions about leaking water heaters with no hot water and 24/7 local call connections.</p>
         </div>
@@ -955,29 +935,26 @@
           <h2>Water Heater Leaking With No Hot Water?</h2>
           <p>Call 24/7 at <a href="tel:+18449872008">(844) 987-2008</a> to check local plumbing availability in your U.S. ZIP code.</p>
         </div>
-        <a class="btn btn-primary" href="tel:+18449872008">Call (844) 987-2008 →</a>
+        <a class="btn btn-primary" href="tel:+18449872008">Call (844) 987-2008</a>
       </div>
     </section>
     <!-- problem-guides -->
     <section class="pg-section" id="problem-guides">
       <div class="wrap">
         <div class="pg-head">
-          <div class="pg-kicker">PLUMBING PROBLEM GUIDES</div>
           <h2>Common Plumbing Problems: What to Do First</h2>
           <p>Step-by-step first checks for the plumbing emergencies homeowners call about most.</p>
         </div>
         <div class="pg-grid">
           <a class="pg-card" href="/plumbing/clogged-drain-sewer-backup-help.html">
-            <span class="pg-icon" aria-hidden="true">🚿</span>
             <h3>Clogged Drain &amp; Sewer Backup</h3>
             <p>Stop the backup, protect your home and know when to call a plumber.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/plumbing/burst-pipe-shut-off-repair.html">
-            <span class="pg-icon" aria-hidden="true">💧</span>
             <h3>Burst Pipe Shut-Off &amp; Repair</h3>
             <p>Find the main shut-off valve fast and limit water damage.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
         </div>
       </div>
@@ -1043,7 +1020,7 @@
   </footer>
 
   <div class="mobile-sticky-call single" aria-label="24/7 Plumbing Quick Call Button">
-    <a href="tel:+18449872008">🔧 Call Plumber<small>(844) 987-2008</small></a>
+    <a href="tel:+18449872008">Call Plumber<small>(844) 987-2008</small></a>
   </div>
 
   <script>

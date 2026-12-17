@@ -189,7 +189,8 @@
     .xg-card ul + p{margin-top:12px}
     @media(max-width:620px){.xg-card{padding:20px}.xg-table th,.xg-table td{padding:11px 10px;font-size:13.5px}}
   .pg-section{background:#f6f9fc;padding:64px 0}.pg-head{text-align:center;max-width:760px;margin:0 auto 30px}.pg-kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#1769aa;text-transform:uppercase}.pg-head h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:#10243a;margin:10px 0 12px;letter-spacing:-.5px}.pg-head p{color:#617184;margin:0}.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.pg-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e3eaf0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(16,36,58,.06);transition:.2s ease;color:inherit;text-decoration:none}.pg-card:hover{border-color:#1769aa;transform:translateY(-2px)}.pg-icon{width:48px;height:48px;border-radius:12px;background:#eaf4fb;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}.pg-card h3{font-size:18px;line-height:1.35;color:#10243a;margin:0 0 8px}.pg-card p{font-size:14.5px;color:#617184;margin:0 0 18px;flex:1}.pg-more{font-weight:800;font-size:14px;color:#1769aa}
-.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}</style>
+.foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}summary:after{content:"";flex:0 0 8px;width:8px;height:8px;margin:5px 4px 0 0;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .2s}details[open] summary:after{content:"";transform:rotate(-135deg);margin-top:9px}.caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}.nav-item:focus-within > .nav-trigger .caret,.nav-item.open > .nav-trigger .caret{transform:rotate(225deg);margin-bottom:-1px}.m-toggle:after,.sub-btn:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform .2s}.m-toggle:after{transform:rotate(45deg);margin-top:-3px}.m-toggle[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}.sub-btn:after{transform:rotate(-45deg)}.sub-btn[aria-expanded="true"]:after{transform:rotate(45deg);margin-top:-3px}.check{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--navy);margin-top:.6em;opacity:.55}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -334,12 +335,12 @@
       <nav class="links" aria-label="Main navigation">
         <a href="/">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger" href="../../plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../../plumbing.html">Plumbing Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Plumbing Services sub-pages">
                 <a href="../../plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
@@ -355,7 +356,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Drain and Sewer sub-pages">
                 <a href="../../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
@@ -369,7 +370,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Water Quality sub-pages">
                 <a href="../../plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
@@ -384,12 +385,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger active" href="../../hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger active" href="../../hvac.html">HVAC Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Air Conditioning sub-pages">
                 <a href="../../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
@@ -405,7 +406,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Heating sub-pages">
                 <a href="../../hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
@@ -421,7 +422,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="../../hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Indoor Air sub-pages">
                 <a href="../../hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
@@ -435,7 +436,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="../../electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="../../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
             <a href="../../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
@@ -455,7 +456,7 @@
         <a href="../../blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668 <span aria-hidden="true">→</span></a>
+    <a class="nav-cta" href="tel:+18337262668">Call (833) 726-2668</a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -463,12 +464,12 @@
 
       <div class="m-link-row">
         <a href="../../plumbing.html">Plumbing Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../../plumbing/plumbing-services.html">Plumbing Services</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/plumbing-services/backflow-services.html">Backflow Services</a>
@@ -482,7 +483,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../plumbing/drain-and-sewer.html">Drain &amp; Sewer</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement</a>
@@ -494,7 +495,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../plumbing/water-quality.html">Water Quality</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../plumbing/water-quality/water-filtration.html">Water Filtration</a>
@@ -509,12 +510,12 @@
 
       <div class="m-link-row">
         <a class="active" href="../../hvac.html">HVAC Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="../../hvac/air-conditioning.html">Air Conditioning</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair</a>
@@ -528,7 +529,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../hvac/heating.html">Heating</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/heating/heating-repair.html">Heating Repair</a>
@@ -542,7 +543,7 @@
         </div>
         <div class="m-sub-label">
           <a href="../../hvac/indoor-air.html">Indoor Air</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="../../hvac/indoor-air/duct-modification.html">Duct Modification</a>
@@ -556,7 +557,7 @@
 
       <div class="m-link-row">
         <a href="../../electrical.html">Electrician Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu"></button>
       </div>
       <div class="m-sub">
         <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
@@ -583,11 +584,10 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / <a href="../../hvac.html">HVAC Near Me</a> / <a href="../heating.html">Heating</a> / Heating Repair</div>
-          <div class="eyebrow"><span class="dot"></span> HEATING REPAIR, NO HEAT &amp; SYSTEM TROUBLESHOOTING</div>
           <h1>Heating Repair: No Heat &amp; System Faults | 24/7 Help</h1>
           <p>Heating repair addresses no-heat situations, weak or uneven warmth, short cycling, fault codes, and electrical, ignition, airflow, or hydronic problems across furnaces, heat pumps, and boilers. Follow these safe homeowner checks first, or call 24/7 to check availability with an independent local HVAC technician in your U.S. ZIP code.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="tel:+18337262668">Call 24/7 HVAC Dispatch <span>→</span></a>
+            <a class="btn btn-primary" href="tel:+18337262668">Call 24/7 HVAC Dispatch</a>
             <a class="btn btn-secondary" href="#heating-repair-steps">Safe Homeowner Checks</a>
           </div>
           <div class="hero-note">Independent local HVAC contractors · Coverage varies by ZIP code · Confirm pricing directly</div>
@@ -606,7 +606,6 @@
     <section id="heating-repair-steps">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">STEP-BY-STEP SAFE HOMEOWNER CHECKS</div>
           <h2>What to Check Safely Before Calling for Heating Repair</h2>
           <p>Start with simple, non-invasive thermostat, filter, airflow, and breaker checks before scheduling a repair technician.</p>
         </div>
@@ -634,7 +633,6 @@
     <section id="heating-repair-table" class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">HEATING SYMPTOMS &amp; SYSTEM TROUBLESHOOTING TABLE</div>
           <h2>Common Heating Symptoms &amp; Likely Causes</h2>
           <p>Use this reference table to match heating symptoms with common causes and specialized service pages.</p>
         </div>
@@ -677,13 +675,11 @@
     <section id="heating-repair-areas">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">RELATED HEATING &amp; MAINTENANCE GUIDES</div>
           <h2>Explore Specific Heating Systems, Urgent Help &amp; Care</h2>
           <p>Jump directly to furnace and boiler pages, heat pump diagnostics, urgent no-heat help, or routine service and installation.</p>
         </div>
         <div class="cards">
           <article class="card">
-            <div class="card-icon">🔥</div>
             <h3>Furnaces, Boilers &amp; Heat Pumps</h3>
             <p>Troubleshoot forced-air furnaces, hydronic boilers, or heat pump heating faults across system types.</p>
             <div class="card-links">
@@ -691,10 +687,9 @@
               <a href="./boilers.html">Boilers</a>
               <a href="../air-conditioning/heat-pumps-repair.html">Heat Pumps Repair</a>
             </div>
-            <a class="btn btn-secondary" href="./furnace-repair.html">Explore System Diagnostics →</a>
+            <a class="btn btn-secondary" href="./furnace-repair.html">Explore System Diagnostics</a>
           </article>
           <article class="card">
-            <div class="card-icon">🚨</div>
             <h3>Emergency &amp; Routine Heating Care</h3>
             <p>Get urgent cold-weather no-heat assistance, book routine checkups, or schedule annual furnace maintenance.</p>
             <div class="card-links">
@@ -702,10 +697,9 @@
               <a href="./heating-service.html">Heating Service</a>
               <a href="./furnace-maintenance.html">Furnace Maintenance</a>
             </div>
-            <a class="btn btn-secondary" href="./emergency-heating-repair.html">View Urgent &amp; Care Options →</a>
+            <a class="btn btn-secondary" href="./emergency-heating-repair.html">View Urgent &amp; Care Options</a>
           </article>
           <article class="card">
-            <div class="card-icon">🛠️</div>
             <h3>New System Setup &amp; Heating Hub</h3>
             <p>Plan a full heating system replacement or browse all residential heating resources in one place.</p>
             <div class="card-links">
@@ -713,7 +707,7 @@
               <a href="./furnace-installation.html">Furnace Installation</a>
               <a href="../heating.html">Heating Hub</a>
             </div>
-            <a class="btn btn-secondary" href="../heating.html">All Heating Pages →</a>
+            <a class="btn btn-secondary" href="../heating.html">All Heating Pages</a>
           </article>
         </div>
       </div>
@@ -722,7 +716,6 @@
     <section id="which-system" class="xg-alt">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">KNOW YOUR SYSTEM</div>
           <h2>Which Heating System Do You Have?</h2>
           <p>Telling the dispatcher what kind of system you have helps the right technician show up with the right parts. Here&rsquo;s a quick way to tell.</p>
         </div>
@@ -744,17 +737,16 @@
     <section id="heat-pump-winter">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">HEAT PUMP OWNERS</div>
           <h2>Heat Pump Behavior That&rsquo;s Normal in Winter, and What Isn&rsquo;t</h2>
           
         </div>
         <div class="xg-grid">
           <article class="xg-card">
-            <h3>👍 Usually normal</h3>
+            <h3>Usually normal</h3>
             <ul><li><strong>Steam or a cloud</strong> rising from the outdoor unit for a few minutes: that&rsquo;s the defrost cycle melting frost off the coil.</li><li><strong>A whoosh</strong> when it switches into or out of defrost.</li><li><strong>Air from the vents that feels lukewarm</strong> compared with a furnace. Heat pumps deliver gentler, steadier heat.</li><li><strong>&ldquo;Aux heat&rdquo; showing</strong> on very cold days or after you raise the thermostat a lot.</li></ul>
           </article>
           <article class="xg-card">
-            <h3>👎 Time to call</h3>
+            <h3>Time to call</h3>
             <ul><li><strong>The outdoor unit is a solid block of ice</strong> and stays that way for hours.</li><li><strong>The fan or compressor won&rsquo;t start</strong>, or it hums without running.</li><li><strong>Emergency heat is the only thing keeping you warm</strong>. That&rsquo;s fine for a day or two, but it&rsquo;s expensive to run.</li><li><strong>The house can&rsquo;t reach the setpoint</strong> even in mild weather.</li></ul>
           </article>
         </div>
@@ -766,25 +758,24 @@
     <section id="uneven-heat" class="xg-alt">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">HOT &amp; COLD ROOMS</div>
           <h2>Why Some Rooms Stay Colder Than Others</h2>
           
         </div>
         <div class="xg-grid">
           <article class="xg-card">
-            <h3>🪟 Blocked or closed vents</h3>
+            <h3>Blocked or closed vents</h3>
             <p>Furniture, rugs and curtains over supply vents or return grilles are the easiest fix. Keep registers clear (<a href="https://energy.maryland.gov/residential/Pages/technicalassistance/heating.aspx" target="_blank" rel="noopener">Maryland Energy Administration</a>). Closing lots of vents to &ldquo;push&rdquo; heat elsewhere can actually reduce airflow and strain the system.</p>
           </article>
           <article class="xg-card">
-            <h3>🧱 Leaky or undersized ducts</h3>
+            <h3>Leaky or undersized ducts</h3>
             <p>Ducts running through attics, crawlspaces or garages can lose a lot of heat before it reaches the room. An <a href="../indoor-air/airflow-testing.html">airflow test</a> shows where the air is going, and <a href="../indoor-air/duct-modification.html">duct sealing or modification</a> can fix it.</p>
           </article>
           <article class="xg-card">
-            <h3>🏠 The room itself</h3>
+            <h3>The room itself</h3>
             <p>Rooms over garages, sunrooms and corner rooms with lots of windows lose heat faster. Sometimes the best answer is insulation or weatherstripping rather than more heating.</p>
           </article>
           <article class="xg-card">
-            <h3>🎛️ One thermostat, many floors</h3>
+            <h3>One thermostat, many floors</h3>
             <p>Heat rises, so upstairs and downstairs can feel very different with one thermostat. <a href="../indoor-air/zone-control.html">Zone control</a> lets each area run on its own schedule.</p>
           </article>
         </div>
@@ -795,13 +786,12 @@
     <section class="guide-section">
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">HOMEOWNER HIRING &amp; SAFETY CHECKLIST</div>
           <h3>What to Confirm Before Authorizing Heating Repair</h3>
           <ul>
-            <li><span class="check">✓</span><span>Confirm the responding HVAC contractor business name and active service coverage in your ZIP code.</span></li>
-            <li><span class="check">✓</span><span>Ask upfront about diagnostic or after-hours service-call fees, and whether diagnostic charges apply toward approved repairs.</span></li>
-            <li><span class="check">✓</span><span>Request an itemized repair quote before authorizing parts/labor work, and ask about parts and labor warranty terms.</span></li>
-            <li><span class="check">✓</span><span>Verify applicable state or municipal HVAC/mechanical licensing and liability insurance before work begins.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Confirm the responding HVAC contractor business name and active service coverage in your ZIP code.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Ask upfront about diagnostic or after-hours service-call fees, and whether diagnostic charges apply toward approved repairs.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Request an itemized repair quote before authorizing parts/labor work, and ask about parts and labor warranty terms.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Verify applicable state or municipal HVAC/mechanical licensing and liability insurance before work begins.</span></li>
           </ul>
         </div>
         <aside class="callout">
@@ -816,7 +806,6 @@
     <section class="faq">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
           <h2>Heating Repair FAQ</h2>
           <p>Direct answers to common questions about heating troubleshooting, safety hazards, equipment types, and local dispatch.</p>
         </div>
@@ -871,59 +860,51 @@
           <h2>Need Heating Repair or No-Heat Help?</h2>
           <p>Call 24/7 at <a href="tel:+18337262668">(833) 726-2668</a> to check local HVAC availability in your U.S. ZIP code.</p>
         </div>
-        <a class="btn btn-primary" href="tel:+18337262668">Call (833) 726-2668 →</a>
+        <a class="btn btn-primary" href="tel:+18337262668">Call (833) 726-2668</a>
       </div>
     </section>
     <!-- problem-guides -->
     <section class="pg-section" id="problem-guides">
       <div class="wrap">
         <div class="pg-head">
-          <div class="pg-kicker">HVAC PROBLEM GUIDES</div>
           <h2>Common Heating &amp; Cooling Problems</h2>
           <p>Safe homeowner checks and planning guides before you call an HVAC technician.</p>
         </div>
         <div class="pg-grid">
           <a class="pg-card" href="/hvac/ac-blowing-warm-air-frozen-coil.html">
-            <span class="pg-icon" aria-hidden="true">❄️</span>
             <h3>AC Blowing Warm Air or Frozen Coil</h3>
             <p>Filter, thermostat and airflow checks for an AC that won't cool.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/hvac/furnace-not-heating-clicking-no-ignition.html">
-            <span class="pg-icon" aria-hidden="true">🔥</span>
             <h3>Furnace Not Heating or Clicking</h3>
             <p>Safe checks when the furnace clicks, won't ignite or blows cold air.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/hvac/air-conditioning-system-maintenance.html">
-            <span class="pg-icon" aria-hidden="true">📋</span>
             <h3>AC Maintenance Checklist</h3>
             <p>Monthly, seasonal and annual air conditioner care.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/hvac/hvac-tune-up-vs-system-replacement-cost.html">
-            <span class="pg-icon" aria-hidden="true">💲</span>
             <h3>Repair or Replace Your HVAC System?</h3>
             <p>How to compare tune-up, repair and replacement costs.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/blog/why-is-my-ac-not-turning-on.html">
-            <span class="pg-icon" aria-hidden="true">🔌</span>
             <h3>Why Is My AC Not Turning On?</h3>
             <p>8 quick checks before you call a pro.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/blog/heat-pump-vs-furnace-which-is-cheaper-to-run.html">
-            <span class="pg-icon" aria-hidden="true">⚖️</span>
             <h3>Heat Pump vs Furnace Running Costs</h3>
             <p>Which one is cheaper to run in winter.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
           <a class="pg-card" href="/blog/new-furnace-installation.html">
-            <span class="pg-icon" aria-hidden="true">🏠</span>
             <h3>New Furnace Installation Guide</h3>
             <p>What to plan before upgrading your furnace.</p>
-            <span class="pg-more">Read the Guide →</span>
+            <span class="pg-more">Read the guide</span>
           </a>
         </div>
       </div>
@@ -990,7 +971,7 @@
   </footer>
 
   <div class="mobile-sticky-call single" aria-label="24/7 HVAC Quick Call Button">
-    <a href="tel:+18337262668">❄️ Call HVAC Pro<small>(833) 726-2668</small></a>
+    <a href="tel:+18337262668">Call HVAC Pro<small>(833) 726-2668</small></a>
   </div>
 
   <script>

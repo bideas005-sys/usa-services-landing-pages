@@ -153,7 +153,8 @@
       .brand > span{max-width:150px}
       .copyright{display:block}
     }
-  .foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}</style>
+  .foot-problems{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}.foot-problems .foot-links{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));column-gap:24px}summary:after{content:"";flex:0 0 8px;width:8px;height:8px;margin:5px 4px 0 0;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);transition:transform .2s}details[open] summary:after{content:"";transform:rotate(-135deg);margin-top:9px}.caret{display:inline-block;width:6px;height:6px;margin:0 0 3px 6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.7}.nav-item:focus-within > .nav-trigger .caret,.nav-item.open > .nav-trigger .caret{transform:rotate(225deg);margin-bottom:-1px}.m-toggle:after,.sub-btn:after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform .2s}.m-toggle:after{transform:rotate(45deg);margin-top:-3px}.m-toggle[aria-expanded="true"]:after{transform:rotate(225deg);margin-top:3px}.sub-btn:after{transform:rotate(-45deg)}.sub-btn[aria-expanded="true"]:after{transform:rotate(45deg);margin-top:-3px}.check{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--navy);margin-top:.6em;opacity:.55}
+  </style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -229,12 +230,12 @@
       <nav class="links" aria-label="Main navigation">
         <a href="/">Home</a>
         <div class="nav-item">
-          <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="./plumbing.html">Plumbing Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Plumbing sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./plumbing/plumbing-services.html">Plumbing Services<small>Repairs, leaks, fixtures &amp; inspections</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Plumbing Services sub-pages">
                 <a href="./plumbing/plumbing-services/backflow-services.html">Backflow Services<span>Testing, prevention &amp; assembly checks</span></a>
@@ -250,7 +251,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./plumbing/drain-and-sewer.html">Drain &amp; Sewer<small>Drains, hydro jetting &amp; sewer lines</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Drain and Sewer sub-pages">
                 <a href="./plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement<span>Trench &amp; line replacement options</span></a>
@@ -264,7 +265,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./plumbing/water-quality.html">Water Quality<small>Filtration, softeners &amp; treatment</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Water Quality sub-pages">
                 <a href="./plumbing/water-quality/water-filtration.html">Water Filtration<span>Whole-home &amp; point-of-use filters</span></a>
@@ -279,12 +280,12 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="./hvac.html">HVAC Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="HVAC sub-services">
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./hvac/air-conditioning.html">Air Conditioning<small>AC cooling, heat pumps &amp; thermostats</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Air Conditioning sub-pages">
                 <a href="./hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair<span>Warm air &amp; cooling troubleshooting</span></a>
@@ -300,7 +301,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./hvac/heating.html">Heating<small>Furnaces, boilers &amp; heating care</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Heating sub-pages">
                 <a href="./hvac/heating/heating-repair.html">Heating Repair<span>No heat &amp; heating system faults</span></a>
@@ -316,7 +317,7 @@
             <div class="sub-item">
               <div class="sub-row">
                 <a href="./hvac/indoor-air.html">Indoor Air<small>Ducts, airflow, zones &amp; UV air</small></a>
-                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+                <button type="button" class="sub-btn" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
               </div>
               <div class="flyout" aria-label="Indoor Air sub-pages">
                 <a href="./hvac/indoor-air/duct-modification.html">Duct Modification<span>Ductwork adjustments &amp; sealing</span></a>
@@ -330,7 +331,7 @@
           </div>
         </div>
         <div class="nav-item">
-          <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret">▾</span></a>
+          <a class="nav-trigger" href="./electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
             <a href="./electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
@@ -350,7 +351,7 @@
         <a href="./blogs.html">Blogs</a>
     </nav>
     <div class="nav-actions">
-    <a class="nav-cta" href="/#services">Explore Services <span aria-hidden="true">→</span></a>
+    <a class="nav-cta" href="/#services">Explore Services</a>
       </div>
     </div>
     <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
@@ -358,12 +359,12 @@
 
       <div class="m-link-row">
         <a href="./plumbing.html">Plumbing Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="./plumbing/plumbing-services.html">Plumbing Services</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Plumbing Services sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./plumbing/plumbing-services/backflow-services.html">Backflow Services</a>
@@ -377,7 +378,7 @@
         </div>
         <div class="m-sub-label">
           <a href="./plumbing/drain-and-sewer.html">Drain &amp; Sewer</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Drain and Sewer sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./plumbing/drain-and-sewer/sewer-line-replacement.html">Sewer Line Replacement</a>
@@ -389,7 +390,7 @@
         </div>
         <div class="m-sub-label">
           <a href="./plumbing/water-quality.html">Water Quality</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Water Quality sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./plumbing/water-quality/water-filtration.html">Water Filtration</a>
@@ -404,12 +405,12 @@
 
       <div class="m-link-row">
         <a href="./hvac.html">HVAC Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle HVAC menu"></button>
       </div>
       <div class="m-sub">
         <div class="m-sub-label">
           <a href="./hvac/air-conditioning.html">Air Conditioning</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Air Conditioning sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./hvac/air-conditioning/ac-not-cooling-repair.html">AC Not Cooling Repair</a>
@@ -423,7 +424,7 @@
         </div>
         <div class="m-sub-label">
           <a href="./hvac/heating.html">Heating</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Heating sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./hvac/heating/heating-repair.html">Heating Repair</a>
@@ -437,7 +438,7 @@
         </div>
         <div class="m-sub-label">
           <a href="./hvac/indoor-air.html">Indoor Air</a>
-          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages">▸</button>
+          <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Indoor Air sub-pages"></button>
         </div>
         <div class="m-sub-nested">
           <a href="./hvac/indoor-air/duct-modification.html">Duct Modification</a>
@@ -451,7 +452,7 @@
 
       <div class="m-link-row">
         <a href="./electrical.html">Electrician Near Me</a>
-        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu">▾</button>
+        <button type="button" class="m-toggle" aria-expanded="false" aria-label="Toggle Electrician menu"></button>
       </div>
       <div class="m-sub">
         <a href="./electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
@@ -478,11 +479,10 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / About Us</div>
-          <div class="eyebrow"><span class="dot"></span> PRACTICAL HOME GUIDES &amp; SERVICE CONNECTIONS</div>
           <h1>A Clear Starting Point When Something at Home Breaks</h1>
           <p>Most household headaches never happen at a convenient time. One evening the air conditioner starts blowing warm air, a bathroom outlet stops working right before guests arrive, or a breaker trips while dinner is cooking. USA Home Services Dispatches is built to give homeowners calm, plain-English checklists first—and clear service connections when local help is needed.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="./contact.html">See Service Lines &amp; Contact <span>→</span></a>
+            <a class="btn btn-primary" href="./contact.html">See Service Lines &amp; Contact </a>
             <a class="btn btn-secondary" href="./#how-it-works">How It Works</a>
           </div>
           <div class="hero-note">Informational resource &amp; service directory · Availability varies by ZIP code</div>
@@ -500,7 +500,6 @@
     <section>
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">HOW IT WORKS</div>
           <h2>Three Calm Steps From Symptom to Local Help</h2>
           <p>Designed so you can take sensible basic checks first and know what to ask before anyone starts work.</p>
         </div>
@@ -527,28 +526,27 @@
     <section class="guide-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">SERVICE CATEGORIES &amp; LINES</div>
           <h2>Home Systems We Cover</h2>
           <p>Practical troubleshooting resources and separate service lines across core residential trades.</p>
         </div>
         <div class="guide-grid">
           <article class="guide">
-            <h3>❄️ HVAC &amp; Air Conditioning</h3>
+            <h3>HVAC &amp; Air Conditioning</h3>
             <p>Helpful guides for warm air coming from vents, frozen coils, weak airflow, seasonal tune-ups, and urgent cooling trouble when comfort in the house drops fast.</p>
             <div class="guide-meta">Dedicated HVAC &amp; Air Conditioning Line: (833) 726-2668</div>
           </article>
           <article class="guide">
-            <h3>🔧 Plumbing Services</h3>
+            <h3>Plumbing Services</h3>
             <p>Plain-language guidance for active water leaks, burst or dripping supply lines, slow or clogged drains, sewer backups, and water heater issues around the home.</p>
             <div class="guide-meta">Dedicated Plumbing Services Line: (844) 987-2008</div>
           </article>
           <article class="guide">
-            <h3>⚡ Residential Electrical</h3>
+            <h3>Residential Electrical</h3>
             <p>Step-by-step checks for repeatedly tripping circuit breakers, dead wall outlets, GFCI outlets that won&rsquo;t reset, flickering lights, and partial power loss in a room.</p>
             <div class="guide-meta">Dedicated Residential Electrical Line: (833) 859-1449</div>
           </article>
           <article class="guide">
-            <h3>🤝 Honest Expectations</h3>
+            <h3>Honest Expectations</h3>
             <p>We never claim to be a repair company or guarantee identical response times in every neighborhood. Availability, scheduling, and pricing always depend on independent local providers.</p>
             <div class="guide-meta">Always confirm rates &amp; availability directly with the provider</div>
           </article>
@@ -559,7 +557,6 @@
     <section class="scenarios-band">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">REAL-LIFE HOME SITUATIONS</div>
           <h2>How Homeowners Typically Use This Site</h2>
           <p>Different situations call for different checks and questions before booking local help.</p>
         </div>
@@ -598,13 +595,12 @@
     <section>
       <div class="wrap callout-grid">
         <div class="tips">
-          <div class="kicker">GOOD HABITS FOR HOMEOWNERS</div>
           <h3>A Practical Checklist Before Hiring Any Contractor</h3>
           <ul>
-            <li><span class="check">✓</span><span>Ask upfront about service-call, diagnostic, or after-hours fees before booking a visit.</span></li>
-            <li><span class="check">✓</span><span>Confirm the contractor&rsquo;s business name, ZIP code coverage, and arrival window clearly.</span></li>
-            <li><span class="check">✓</span><span>Check local licensing and insurance requirements for electrical, HVAC, or plumbing work.</span></li>
-            <li><span class="check">✓</span><span>Keep a written estimate and itemized invoice once repairs are completed.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Ask upfront about service-call, diagnostic, or after-hours fees before booking a visit.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Confirm the contractor&rsquo;s business name, ZIP code coverage, and arrival window clearly.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Check local licensing and insurance requirements for electrical, HVAC, or plumbing work.</span></li>
+            <li><span class="check" aria-hidden="true"></span><span>Keep a written estimate and itemized invoice once repairs are completed.</span></li>
           </ul>
         </div>
         <aside class="callout">
@@ -619,7 +615,6 @@
     <section class="faq-section">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">COMMON QUESTIONS</div>
           <h2>Quick Answers for Homeowners</h2>
           <p>Straightforward answers about how our guides and service connections work.</p>
         </div>
@@ -642,7 +637,7 @@
           <h2>Looking for a Specific Home Service Line?</h2>
           <p>Visit our <a href="./contact.html" style="font-weight:700;color:var(--blue)">Contact Us</a> page to see each service number alongside its details or submit a callback request.</p>
         </div>
-        <a class="btn btn-primary" href="./contact.html">View Service Details →</a>
+        <a class="btn btn-primary" href="./contact.html">View Service Details</a>
       </div>
     </section>
   </main>
@@ -707,9 +702,9 @@
   </footer>
 
   <div class="mobile-sticky-call" aria-label="24/7 Service Quick Call Buttons">
-    <a href="tel:+18449872008">🔧 Plumbing<small>(844) 987-2008</small></a>
-    <a href="tel:+18337262668">❄️ HVAC<small>(833) 726-2668</small></a>
-    <a href="tel:+18338591449">⚡ Electrical<small>(833) 859-1449</small></a>
+    <a href="tel:+18449872008">Plumbing<small>(844) 987-2008</small></a>
+    <a href="tel:+18337262668">HVAC<small>(833) 726-2668</small></a>
+    <a href="tel:+18338591449">Electrical<small>(833) 859-1449</small></a>
   </div>
 
   <script>
