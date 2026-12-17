@@ -164,7 +164,8 @@
     /* this page's header button is a phone number (wider than "Explore Services"): keep menu text on one line */
     @media(min-width:1200px){.links > a,.nav-trigger,.nav-cta{white-space:nowrap}}
     @media(min-width:1200px) and (max-width:1440px){.links{gap:13px;font-size:13.5px}.nav{gap:14px}}
-  </style>
+  .pg-section{background:#f6f9fc;padding:64px 0}.pg-head{text-align:center;max-width:760px;margin:0 auto 30px}.pg-kicker{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#1769aa;text-transform:uppercase}.pg-head h2{font-size:clamp(26px,3.4vw,36px);line-height:1.2;color:#10243a;margin:10px 0 12px;letter-spacing:-.5px}.pg-head p{color:#617184;margin:0}.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.pg-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e3eaf0;border-radius:18px;padding:24px;box-shadow:0 10px 28px rgba(16,36,58,.06);transition:.2s ease;color:inherit;text-decoration:none}.pg-card:hover{border-color:#1769aa;transform:translateY(-2px)}.pg-icon{width:48px;height:48px;border-radius:12px;background:#eaf4fb;display:flex;align-items:center;justify-content:center;font-size:24px;margin-bottom:16px}.pg-card h3{font-size:18px;line-height:1.35;color:#10243a;margin:0 0 8px}.pg-card p{font-size:14.5px;color:#617184;margin:0 0 18px;flex:1}.pg-more{font-weight:800;font-size:14px;color:#1769aa}
+</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -784,6 +785,30 @@
           <p>Call 24/7 at <a href="tel:+18338591449">(833) 859-1449</a> to check local electrician availability in your U.S. ZIP code.</p>
         </div>
         <a class="btn btn-primary" href="tel:+18338591449">Call (833) 859-1449 →</a>
+      </div>
+    </section>
+    <!-- problem-guides -->
+    <section class="pg-section" id="problem-guides">
+      <div class="wrap">
+        <div class="pg-head">
+          <div class="pg-kicker">ELECTRICAL PROBLEM GUIDES</div>
+          <h2>Common Electrical Problems: Safe First Checks</h2>
+          <p>What homeowners can safely check before an electrician arrives.</p>
+        </div>
+        <div class="pg-grid">
+          <a class="pg-card" href="/electrical/tripping-circuit-breaker-repair.html">
+            <span class="pg-icon" aria-hidden="true">⚡</span>
+            <h3>Circuit Breaker Keeps Tripping</h3>
+            <p>Safe reset steps and signs of an overloaded or faulty circuit.</p>
+            <span class="pg-more">Read the Guide →</span>
+          </a>
+          <a class="pg-card" href="/electrical/flickering-lights-partial-power-loss.html">
+            <span class="pg-icon" aria-hidden="true">💡</span>
+            <h3>Flickering Lights &amp; Partial Power Loss</h3>
+            <p>When flickering is a bulb issue and when it is a wiring hazard.</p>
+            <span class="pg-more">Read the Guide →</span>
+          </a>
+        </div>
       </div>
     </section>
   </main>
