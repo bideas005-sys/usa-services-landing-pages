@@ -3,10 +3,36 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/electrical/jellyfish-lighting.html",
+      "destination": "/electrical/permanent-holiday-lighting.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/jellyfish-lighting",
+      "destination": "/electrical/permanent-holiday-lighting.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/images/jellyfish-lighting.webp",
+      "destination": "/images/permanent-holiday-lighting.webp",
+      "statusCode": 301
     }
   ]
 }
