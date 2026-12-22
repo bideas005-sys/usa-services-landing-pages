@@ -211,6 +211,15 @@
     ]
   }
   </script>
+  <style>
+    /* The full menu needs 1200px; below that, use the mobile menu */
+    @media(min-width:621px) and (max-width:1199.98px){
+      .links{display:none}
+      .nav{display:flex}
+      .menu-btn{display:inline-flex;order:-1}
+      .brand{margin-right:auto}
+    }
+  </style>
 </head>
 <body>
   <div class="topbar">
