@@ -37,6 +37,206 @@
       "source": "/images/jellyfish-lighting.webp",
       "destination": "/images/permanent-holiday-lighting.webp",
       "statusCode": 301
+    },
+    {
+      "source": "/electrical/circuit breaker repair and replacement.html",
+      "destination": "/electrical/circuit-breaker-repair-and-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/circuit%20breaker%20repair%20and%20replacement.html",
+      "destination": "/electrical/circuit-breaker-repair-and-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/circuit-breaker-repair-and-replacement-updated.html",
+      "destination": "/electrical/circuit-breaker-repair-and-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/ev charging station installation.html",
+      "destination": "/electrical/ev-charging-station-installation.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/ev%20charging%20station%20installation.html",
+      "destination": "/electrical/ev-charging-station-installation.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home automation systems.html",
+      "destination": "/electrical/home-automation-systems.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home%20automation%20systems.html",
+      "destination": "/electrical/home-automation-systems.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home generator installation.html",
+      "destination": "/electrical/home-generator-installation.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home%20generator%20installation.html",
+      "destination": "/electrical/home-generator-installation.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home generator repair.html",
+      "destination": "/electrical/home-generator-repair.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home%20generator%20repair.html",
+      "destination": "/electrical/home-generator-repair.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home surge protectors.html",
+      "destination": "/electrical/home-surge-protectors.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/home%20surge%20protectors.html",
+      "destination": "/electrical/home-surge-protectors.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/jellyfish lighting.html",
+      "destination": "/electrical/permanent-holiday-lighting.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/jellyfish%20lighting.html",
+      "destination": "/electrical/permanent-holiday-lighting.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/safety inspection.html",
+      "destination": "/electrical/safety-inspection.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/safety%20inspection.html",
+      "destination": "/electrical/safety-inspection.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/solar panels.html",
+      "destination": "/electrical/solar-panels.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical/solar%20panels.html",
+      "destination": "/electrical/solar-panels.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/hvac/Air Conditioning.html",
+      "destination": "/hvac/air-conditioning.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/hvac/Air%20Conditioning.html",
+      "destination": "/hvac/air-conditioning.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain & sewer.html",
+      "destination": "/plumbing/drain-and-sewer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain%20&%20sewer.html",
+      "destination": "/plumbing/drain-and-sewer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain%20%26%20sewer.html",
+      "destination": "/plumbing/drain-and-sewer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain-sewer.html",
+      "destination": "/plumbing/drain-and-sewer.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain-sewer/drain-cleaning.html",
+      "destination": "/plumbing/drain-and-sewer/drain-cleaning.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain-sewer/sewer-camera-inspection.html",
+      "destination": "/plumbing/drain-and-sewer/sewer-camera-inspection.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/drain-sewer/sewer-line-replacement.html",
+      "destination": "/plumbing/drain-and-sewer/sewer-line-replacement.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/kitchen & bath.html",
+      "destination": "/plumbing/kitchen-and-bath.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/kitchen%20&%20bath.html",
+      "destination": "/plumbing/kitchen-and-bath.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/kitchen%20%26%20bath.html",
+      "destination": "/plumbing/kitchen-and-bath.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/plumbing/clogged-drain-sewer-backup-help.html",
+      "destination": "/plumbing/clogged-drain-sewer-backup-help.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/sump pumps.html",
+      "destination": "/plumbing/sump-pumps.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/sump%20pumps.html",
+      "destination": "/plumbing/sump-pumps.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/tank less water heaters.html",
+      "destination": "/plumbing/tankless-water-heaters.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/tank%20less%20water%20heaters.html",
+      "destination": "/plumbing/tankless-water-heaters.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/tank style water heaters.html",
+      "destination": "/plumbing/tank-style-water-heaters.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/tank%20style%20water%20heaters.html",
+      "destination": "/plumbing/tank-style-water-heaters.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/water quality.html",
+      "destination": "/plumbing/water-quality.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/plumbing/water%20quality.html",
+      "destination": "/plumbing/water-quality.html",
+      "statusCode": 301
     }
   ]
 }
