@@ -367,6 +367,7 @@
           <a class="nav-trigger" href="../../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
+            <a href="../../electrical/emergency-electrician.html">Emergency Electrician<span>Burning smells, sparks &amp; power loss</span></a>
             <a href="../../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
             <a href="../../electrical/home-generator-installation.html">Home Generator Installation<span>Standby backup power setup</span></a>
             <a href="../../electrical/home-generator-repair.html">Home Generator Repair<span>Generator diagnostics &amp; upkeep</span></a>
@@ -489,6 +490,7 @@
       </div>
       <div class="m-sub">
         <a href="../../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
+        <a href="../../electrical/emergency-electrician.html">Emergency Electrician</a>
         <a href="../../electrical/outlets-and-switches.html">Outlets and Switches</a>
         <a href="../../electrical/home-generator-installation.html">Home Generator Installation</a>
         <a href="../../electrical/home-generator-repair.html">Home Generator Repair</a>
@@ -852,9 +854,12 @@
       document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
         link.addEventListener('click', function () {
           if (typeof gtag === 'function') {
+            var num = link.getAttribute('href').replace('tel:', '');
             gtag('event', 'phone_call_click', {
-              phone_number: link.getAttribute('href').replace('tel:', ''),
-              page_path: window.location.pathname
+              phone_number: num,
+              page_path: window.location.pathname,
+              service: {'+18449872008': 'plumbing', '+18337262668': 'hvac', '+18338591449': 'electrical'}[num] || 'other',
+              click_location: link.closest('.mobile-sticky-call') ? 'sticky_bar' : link.closest('header') ? 'header' : link.closest('.hero') ? 'hero' : link.closest('footer') ? 'footer' : 'content'
             });
           }
         });

@@ -22,14 +22,14 @@
   <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
   <link rel="shortcut icon" href="/favicon.ico">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>No Hot Water or Leaking Water Heater? What to Check</title>
-  <meta name="description" content="Water heater no hot water and leaking guide—first-step safety checks, tank &amp; tankless leak/heating troubleshooting &amp; 24/7 local U.S. plumbing dispatch.">
+  <title>Water Heater Repair: No Hot Water or a Leaking Tank</title>
+  <meta name="description" content="Water heater repair starts with safe checks: no hot water, a leaking tank, pilot or breaker problems, tank vs tankless, and when to call a plumber 24/7.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="geo.region" content="US">
   <link rel="canonical" href="https://usaservicesdispatcher.site/plumbing/water-heater-no-hot-water-leaking.html">
   <meta property="og:locale" content="en_US">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="No Hot Water or Leaking Water Heater? What to Check">
+  <meta property="og:title" content="Water Heater Repair: No Hot Water or a Leaking Tank">
   <meta property="og:description" content="Check immediate water and electrical safety when a water heater has no hot water and is leaking, review common causes, and check 24/7 local plumber availability.">
   <meta property="og:url" content="https://usaservicesdispatcher.site/plumbing/water-heater-no-hot-water-leaking.html">
   <meta property="og:site_name" content="USA Home Services Dispatches">
@@ -204,11 +204,11 @@
       {
         "@type": "Article",
         "datePublished": "2026-11-20",
-        "dateModified": "2026-12-14",
-        "headline": "Water Heater No Hot Water & Leaking: First Checks, Causes & 24/7 Dispatch",
+        "dateModified": "2026-12-22",
+        "headline": "Water Heater Repair: No Hot Water or a Leaking Tank",
         "url": "https://usaservicesdispatcher.site/plumbing/water-heater-no-hot-water-leaking.html",
         "image": "https://usaservicesdispatcher.site/images/water-heater-no-hot-water-leaking.webp",
-        "description": "Water heater no hot water and leaking guide—first-step safety checks, tank & tankless leak/heating troubleshooting & 24/7 local U.S. plumbing dispatch.",
+        "description": "Water heater repair starts with safe checks: no hot water, a leaking tank, pilot or breaker problems, tank vs tankless, and when to call a plumber 24/7.",
         "isPartOf": {
           "@type": "WebSite",
           "name": "USA Home Services Dispatches",
@@ -431,6 +431,7 @@
           <a class="nav-trigger" href="../electrical.html">Electrician Near Me <span class="caret" aria-hidden="true"></span></a>
           <div class="dropdown" aria-label="Electrical sub-services">
             <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs<span>Outlets, switches, breakers &amp; wiring</span></a>
+            <a href="../electrical/emergency-electrician.html">Emergency Electrician<span>Burning smells, sparks &amp; power loss</span></a>
             <a href="../electrical/outlets-and-switches.html">Outlets and Switches<span>Wall receptacles, dimmers &amp; switches</span></a>
             <a href="../electrical/home-generator-installation.html">Home Generator Installation<span>Standby backup power setup</span></a>
             <a href="../electrical/home-generator-repair.html">Home Generator Repair<span>Generator diagnostics &amp; upkeep</span></a>
@@ -553,6 +554,7 @@
       </div>
       <div class="m-sub">
         <a href="../electrical/residential-electrical-repairs.html">Residential Electrical Repairs</a>
+        <a href="../electrical/emergency-electrician.html">Emergency Electrician</a>
         <a href="../electrical/outlets-and-switches.html">Outlets and Switches</a>
         <a href="../electrical/home-generator-installation.html">Home Generator Installation</a>
         <a href="../electrical/home-generator-repair.html">Home Generator Repair</a>
@@ -576,7 +578,7 @@
       <div class="wrap hero-grid">
         <div>
           <div class="breadcrumb"><a href="/">Home</a> / <a href="../plumbing.html">Plumbing Near Me</a> / Water Heater No Hot Water &amp; Leaking</div>
-          <h1>Water Heater No Hot Water or Leaking: First Checks &amp; Causes</h1>
+          <h1>Water Heater Repair: No Hot Water, Leaks &amp; First Checks</h1>
           <p>When a tank or tankless water heater is leaking and has no hot water, stay clear of wet electrical hazards, note where moisture and heating symptoms appear, and call 24/7 to check local plumber availability in your U.S. ZIP code.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="tel:+18449872008">Call 24/7 Plumbing Dispatch</a>
@@ -1079,9 +1081,12 @@
       document.querySelectorAll('a[href^="tel:"]').forEach(function (link) {
         link.addEventListener('click', function () {
           if (typeof gtag === 'function') {
+            var num = link.getAttribute('href').replace('tel:', '');
             gtag('event', 'phone_call_click', {
-              phone_number: link.getAttribute('href').replace('tel:', ''),
-              page_path: window.location.pathname
+              phone_number: num,
+              page_path: window.location.pathname,
+              service: {'+18449872008': 'plumbing', '+18337262668': 'hvac', '+18338591449': 'electrical'}[num] || 'other',
+              click_location: link.closest('.mobile-sticky-call') ? 'sticky_bar' : link.closest('header') ? 'header' : link.closest('.hero') ? 'hero' : link.closest('footer') ? 'footer' : 'content'
             });
           }
         });
