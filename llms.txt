@@ -6,6 +6,7 @@
 - [Plumbing](https://usaservicesdispatcher.site/plumbing.html): plumbing services and guides
 - [HVAC](https://usaservicesdispatcher.site/hvac.html): heating and air conditioning
 - [Electrical](https://usaservicesdispatcher.site/electrical.html): electrical services
+- [Emergency electrician](https://usaservicesdispatcher.site/electrical/emergency-electrician.html): burning smells, sparks, power loss
 
 ## Guides
 - [Blogs](https://usaservicesdispatcher.site/blogs.html): homeowner articles
